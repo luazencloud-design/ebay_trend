@@ -1,0 +1,601 @@
+cat_slug,rank,name,country,change,initials
+kpop-goods,1,Weverse Shop,KR,0,위버스
+kpop-goods,2,YG SELECT,KR,0,YG
+kpop-goods,3,SMTOWN &STORE,KR,0,SM
+kpop-goods,4,Ktown4u,KR,0,케이
+kpop-goods,5,Music Korea,KR,0,뮤직
+kpop-goods,6,MAKESTAR,KR,0,메스
+kpop-goods,7,EVERLINE,KR,0,에버
+kpop-goods,8,SOUNDWAVE,KR,0,사웨
+kpop-goods,9,Dear My Muse,KR,0,디마
+kpop-goods,10,WITHMUU,KR,0,위드
+kpop-goods,11,Apple Music Korea,KR,0,애플
+kpop-goods,12,Beatroad,KR,0,비트
+kpop-goods,13,Music Plant,KR,0,뮤플
+kpop-goods,14,COPAN GLOBAL,KR,0,코팬
+kpop-goods,15,Joeun Music,KR,0,조은
+kpop-goods,16,Wonderwall,KR,0,원더
+kpop-goods,17,JYP SHOP,KR,0,JY
+kpop-goods,18,Mokket Shop,KR,0,모켓
+kpop-goods,19,Whosfan Store,KR,0,후즈
+kpop-goods,20,MyMusicTaste,KR,0,마뮤
+trading-cards,1,Pokémon Korea,KR/JP,0,포켓
+trading-cards,2,Daewon Media,KR,0,대원
+trading-cards,3,KREAM,KR,0,크림
+trading-cards,4,Card Kingdom,KR,0,카킹
+trading-cards,5,Sonokong,KR,0,손오
+trading-cards,6,Korea Board Games,KR,0,코보
+trading-cards,7,TCG Shop,KR,0,티씨
+trading-cards,8,Card Square,KR,0,카스
+trading-cards,9,TCG Mart,KR,0,티마
+trading-cards,10,Card Holic,KR,0,카홀
+trading-cards,11,Academy Plastic Model,KR,0,아카
+trading-cards,12,TCG Box,KR,0,티박
+trading-cards,13,Card Castle,KR,0,카캐
+trading-cards,14,Red Dice,KR,0,레다
+trading-cards,15,Card Naru,KR,0,카나
+trading-cards,16,Dual Mall,KR,0,듀몰
+trading-cards,17,Hwasung Store TCG,KR,0,화성
+trading-cards,18,Card Village,KR,0,카빌
+trading-cards,19,Nivel Arena,KR,0,니벨
+trading-cards,20,TCG Korea,KR,0,티코
+k-beauty-skincare,1,Sulwhasoo,KR,0,설화
+k-beauty-skincare,2,Innisfree,KR,0,이니스
+k-beauty-skincare,3,Dr.Jart+,KR/US,0,닥자
+k-beauty-skincare,4,LANEIGE,KR,0,라네
+k-beauty-skincare,5,COSRX,KR,0,코스
+k-beauty-skincare,6,Round Lab,KR,0,라운
+k-beauty-skincare,7,HERA,KR,0,헤라
+k-beauty-skincare,8,AESTURA,KR,0,에스
+k-beauty-skincare,9,IOPE,KR,0,아이
+k-beauty-skincare,10,Torriden,KR,0,토리
+k-beauty-skincare,11,Anua,KR,0,아누
+k-beauty-skincare,12,Manyo Factory,KR,0,마녀
+k-beauty-skincare,13,Mediheal,KR,0,메디
+k-beauty-skincare,14,numbuzin,KR,0,넘버
+k-beauty-skincare,15,Hanyul,KR,0,한율
+k-beauty-skincare,16,SKINFOOD,KR,0,스킨
+k-beauty-skincare,17,Goodal,KR,0,구달
+k-beauty-skincare,18,Abib,KR,0,아비
+k-beauty-skincare,19,ISA KNOX,KR,0,이자
+k-beauty-skincare,20,Sooryehan,KR,0,수려
+auto-parts,1,Hyundai MOBIS,KR,0,모비
+auto-parts,2,Hyundai WIA,KR,0,위아
+auto-parts,3,HL Mando,KR,0,만도
+auto-parts,4,Hanon Systems,KR,0,한온
+auto-parts,5,Hankook Tire,KR,0,한국
+auto-parts,6,SL Corporation,KR,0,에스
+auto-parts,7,Hyundai Transys,KR,0,트랜
+auto-parts,8,Kumho Tire,KR,0,금호
+auto-parts,9,Nexen Tire,KR,0,넥센
+auto-parts,10,Bullsone,KR,0,불스
+auto-parts,11,Sangsin Brake,KR,0,상신
+auto-parts,12,CTR,KR,0,씨티
+auto-parts,13,Valeo Pyeong Hwa,KR/FR,0,평화
+auto-parts,14,Yura Corporation,KR,0,유라
+auto-parts,15,Kyungshin,KR,0,경신
+auto-parts,16,Sebang Global Battery,KR,0,세방
+auto-parts,17,Hwashin,KR,0,화신
+auto-parts,18,Bosch Korea,KR/DE,0,보쉬
+auto-parts,19,KAPOS,KR,0,카포
+auto-parts,20,Denso Korea,KR/JP,0,덴소
+lego-blocks,1,Oxford,KR,0,옥스
+lego-blocks,2,LEGO Korea,KR/DK,0,레고
+lego-blocks,3,Magformers,KR,0,맥포
+lego-blocks,4,LEGOLAND Korea Resort,KR,0,레랜
+lego-blocks,5,BrickNara,KR,0,브릭
+lego-blocks,6,Morphun Korea,KR,0,몰펀
+lego-blocks,7,Blockpang,KR,0,블럭
+lego-blocks,8,Tok-Tok Block,KR,0,톡톡
+lego-blocks,9,Brick Dongne,KR,0,브동
+lego-blocks,10,iRingo,KR,0,아이
+lego-blocks,11,Coko Block,KR,0,코코
+lego-blocks,12,Bricks Park,KR,0,브팍
+lego-blocks,13,Brickinside,KR,0,브인
+lego-blocks,14,Geni-Mag,KR,0,지니
+lego-blocks,15,Clix,KR,0,클릭
+lego-blocks,16,Korea Brick Party,KR,0,코브
+lego-blocks,17,Brick Campus,KR,0,브캠
+lego-blocks,18,Hobby Brick,KR,0,하비
+lego-blocks,19,The-Block,KR,0,더블
+lego-blocks,20,Formers,KR,0,포머
+k-fashion,1,Gentle Monster,KR,0,젠몬
+k-fashion,2,ADER Error,KR,0,아더
+k-fashion,3,Wooyoungmi,KR,0,우영
+k-fashion,4,Mardi Mercredi,KR,0,마르
+k-fashion,5,Matin Kim,KR,0,마뗑
+k-fashion,6,thisisneverthat,KR,0,디네
+k-fashion,7,COVERNAT,KR,0,커버
+k-fashion,8,Andersson Bell,KR,0,앤더
+k-fashion,9,LMC,KR,-1,엘엠
+k-fashion,10,emis,KR,0,이미
+k-fashion,11,INSILENCE,KR,0,인사
+k-fashion,12,KIRSH,KR,0,키르
+k-fashion,13,coor,KR,0,쿠어
+k-fashion,14,MUSINSA STANDARD,KR,0,무탠
+k-fashion,15,NERDY,KR,0,널디
+k-fashion,16,OIOI,KR,0,오아
+k-fashion,17,MSCHF,KR,0,미스
+k-fashion,18,Kijun,KR,0,기준
+k-fashion,19,87MM,KR,0,팔칠
+k-fashion,20,Rest & Recreation,KR,0,레레
+k-food,1,Nongshim,KR,0,농심
+k-food,2,Orion,KR,0,오리
+k-food,3,Lotte Wellfood,KR,0,롯데
+k-food,4,Samyang Foods,KR,0,삼양
+k-food,5,CJ CheilJedang,KR,0,CJ
+k-food,6,Ottogi,KR,0,오뚜
+k-food,7,Haitai,KR,0,해태
+k-food,8,Crown,KR,0,크라
+k-food,9,Binggrae,KR,0,빙그
+k-food,10,Dongwon F&B,KR,0,동원
+k-food,11,Pulmuone,KR,0,풀무
+k-food,12,Daesang,KR,0,대상
+k-food,13,Paldo,KR,0,팔도
+k-food,14,Sajo,KR,0,사조
+k-food,15,Chungwoo Food,KR,0,청우
+k-food,16,Harim,KR,0,하림
+k-food,17,Maeil Dairies,KR,0,매일
+k-food,18,Samyuk Foods,KR,0,삼육
+k-food,19,Namyang,KR,0,남양
+k-food,20,No Brand,KR,0,노브
+character-goods,1,Kakao Friends,KR,0,카카
+character-goods,2,LINE Friends,KR/JP,0,라인
+character-goods,3,BT21,KR,0,BT
+character-goods,4,Pinkfong,KR,0,핑크
+character-goods,5,Pororo,KR,0,뽀로
+character-goods,6,ARTBOX,KR,0,아트
+character-goods,7,Tayo the Little Bus,KR,0,타요
+character-goods,8,WEBTOON Friends,KR,0,웹툰
+character-goods,9,Butter,KR,0,버터
+character-goods,10,Robocar Poli,KR,0,폴리
+character-goods,11,Morning Glory,KR,0,모닝
+character-goods,12,Bread Barbershop,KR,0,브레
+character-goods,13,Yumi's Cells,KR,0,유미
+character-goods,14,10x10,KR,0,텐텐
+character-goods,15,Object,KR,0,오브
+character-goods,16,Hottracks,KR,0,핫트
+character-goods,17,Sanrio Korea,KR/JP,0,산리
+character-goods,18,Pokémon Korea,KR/JP,0,포켓
+character-goods,19,Cocomong,KR,0,코코
+character-goods,20,Studio Ghibli (Daewon Shop),KR/JP,0,지브
+esports-merch,1,T1,KR,0,T1
+esports-merch,2,LCK Store,KR,0,LC
+esports-merch,3,Gen.G,KR/US,-1,젠지
+esports-merch,4,Riot Store Korea,KR/US,0,라이
+esports-merch,5,Hanwha Life Esports,KR,0,한화
+esports-merch,6,KT Rolster,KR,0,KT
+esports-merch,7,DRX,KR,-4,DR
+esports-merch,8,Super Play,KR,0,슈플
+esports-merch,9,Dplus KIA,KR,0,디플
+esports-merch,10,Nongshim RedForce,KR,0,농심
+esports-merch,11,PUBG Esports,KR,0,펍지
+esports-merch,12,Kwangdong Freecs,KR,0,광동
+esports-merch,13,FearX,KR,0,피어
+esports-merch,14,OKSavingsBank BRION,KR,0,브리
+esports-merch,15,Overwatch League (KR),KR/US,0,오버
+esports-merch,16,VALORANT Store (KR),KR/US,0,발로
+esports-merch,17,Oz's Factory,KR,0,오즈
+esports-merch,18,Laina Sports,KR,0,라이
+esports-merch,19,FC Online Store,KR,0,FC
+esports-merch,20,KLEVV,KR,0,클레
+k-beauty-makeup,1,CLIO,KR,0,클리
+k-beauty-makeup,2,rom&nd,KR,0,롬앤
+k-beauty-makeup,3,peripera,KR,0,페리
+k-beauty-makeup,4,3CE,KR,1,3C
+k-beauty-makeup,5,ETUDE,KR,0,에뛰
+k-beauty-makeup,6,HERA,KR,0,헤라
+k-beauty-makeup,7,JUNGSAEMMOOL,KR,0,정샘
+k-beauty-makeup,8,espoir,KR,0,에스
+k-beauty-makeup,9,AMUSE,KR,0,어뮤
+k-beauty-makeup,10,dasique,KR,0,데이지
+k-beauty-makeup,11,hince,KR,0,힌스
+k-beauty-makeup,12,WAKEMAKE,KR,0,웨메
+k-beauty-makeup,13,lilybyred,KR,0,릴바
+k-beauty-makeup,14,Too Cool For School,KR,0,투쿨
+k-beauty-makeup,15,LAKA,KR,0,라카
+k-beauty-makeup,16,MUZIGAE MANSION,KR,0,무지
+k-beauty-makeup,17,BANILA CO,KR,0,바닐
+k-beauty-makeup,18,the SAEM,KR,0,더샘
+k-beauty-makeup,19,TONYMOLY,KR,0,토니
+k-beauty-makeup,20,NATURE REPUBLIC,KR,0,네리
+computer-parts,1,삼성전자,KR,0,삼전
+computer-parts,2,LG전자,KR,1,LG
+computer-parts,3,SK하이닉스,KR,-1,SK
+computer-parts,4,Pulsar Gaming Gears,KR,0,펄사
+computer-parts,5,잘만,KR,-1,잘만
+computer-parts,6,아이리버,KR,0,아이
+computer-parts,7,한성컴퓨터,KR,0,한성
+computer-parts,8,앱코,KR,0,앱코
+computer-parts,9,커세어,KR/US,0,커세
+computer-parts,10,Razer,KR/US,0,레
+computer-parts,11,로지텍,KR/CH,0,로지
+computer-parts,12,emTek,KR,0,이엠
+computer-parts,13,3RSYS,KR,-1,쓰리
+computer-parts,14,darkFlash,KR,0,다크
+computer-parts,15,마이크로닉스,KR,-6,마닉
+computer-parts,16,프리플로우,KR,0,프리
+computer-parts,17,제닉스,KR,-7,제닉
+computer-parts,18,COX,KR,-2,콕스
+computer-parts,19,NCORE,KR,0,엔코
+computer-parts,20,FANTECH,KR,0,팬텍
+figures-collectibles,1,팝마트,KR/CN,3,팝마
+figures-collectibles,2,카카오프렌즈,KR,-1,카카
+figures-collectibles,3,라인프렌즈,KR,-1,라인
+figures-collectibles,4,쿨레인,KR,2,쿨레
+figures-collectibles,5,킨키로봇,KR,7,킨키
+figures-collectibles,6,티토이스튜디오,KR,0,티토
+figures-collectibles,7,만상사,KR,0,만상
+figures-collectibles,8,클로스업,KR,0,클로
+figures-collectibles,9,케이스타피규어,KR,0,케스
+figures-collectibles,10,도플피규어,KR,0,도플
+figures-collectibles,11,해이원코리아,KR,0,해이
+figures-collectibles,12,스티키몬스터랩,KR,-7,스티
+figures-collectibles,13,토이콘,KR,0,토이
+figures-collectibles,14,피규어팜,KR,0,피팜
+figures-collectibles,15,피규어프레소,KR,0,피프
+figures-collectibles,16,건담베이스,KR/JP,0,건베
+figures-collectibles,17,코믹스아트,KR,0,코믹
+figures-collectibles,18,애니플러스,KR,0,애플
+figures-collectibles,19,굿스마일컴퍼니,KR/JP,0,굿스
+figures-collectibles,20,리멘트,KR/JP,0,리멘
+drones,1,프리뉴,KR,0,프리
+drones,2,엑스드론,KR,7,엑스
+drones,3,피앤유드론,KR,0,피앤
+drones,4,보라스카이,KR,0,보라
+drones,5,네온테크,KR,-2,네온
+drones,6,유콘시스템,KR,-4,유콘
+drones,7,파블로항공,KR,-6,파블
+drones,8,한빛드론,KR,-2,한빛
+drones,9,두산모빌리티이노베이션,KR,-4,두산
+drones,10,LIG넥스원,KR,0,LI
+drones,11,한국항공우주산업,KR,0,한항
+drones,12,숨비,KR,0,숨비
+drones,13,에어콤,KR,0,에어
+drones,14,드로젠,KR,0,드로
+drones,15,바이로봇,KR,-11,바이
+drones,16,유비파이,KR,1,유비
+drones,17,그리폰다이나믹스,KR,0,그리
+drones,18,이랩코리아,KR,0,이랩
+drones,19,볼트라인,KR,0,볼트
+drones,20,디브레인,KR,0,디브
+inner-beauty,1,비비랩,KR,1,비비
+inner-beauty,2,종근당건강,KR,5,종근
+inner-beauty,3,LG생활건강,KR,0,LG
+inner-beauty,4,정관장,KR,-3,정관
+inner-beauty,5,고려은단,KR,0,고려
+inner-beauty,6,뉴트리원,KR,0,뉴트
+inner-beauty,7,유한양행,KR,0,유한
+inner-beauty,8,홀리데이즈,KR,0,홀리
+inner-beauty,9,콜마비앤에이치,KR,0,콜마
+inner-beauty,10,일동제약,KR,0,일동
+inner-beauty,11,에버콜라겐,KR,-2,에버
+inner-beauty,12,CJ웰케어,KR,0,CJ
+inner-beauty,13,안국건강,KR,0,안국
+inner-beauty,14,프롬바이오,KR,0,프롬
+inner-beauty,15,덴프스,KR,-3,덴프
+inner-beauty,16,세노비스,KR/AU,-8,세노
+inner-beauty,17,네추럴라이즈,KR,0,네추
+inner-beauty,18,오쏘몰,KR/DE,0,오쏘
+inner-beauty,19,grn+,KR,-8,지알
+inner-beauty,20,바이탈뷰티,KR,-17,바이
+kdrama-goods,1,스튜디오드래곤,KR,0,스드
+kdrama-goods,2,메이크스타,KR,8,메스
+kdrama-goods,3,위드드라마,KR,0,위드
+kdrama-goods,4,아이코닉스,KR,0,아이
+kdrama-goods,5,카카오프렌즈,KR,11,카카
+kdrama-goods,6,라인프렌즈,KR,11,라인
+kdrama-goods,7,YG SELECT,KR,0,YG
+kdrama-goods,8,SMTOWN &STORE,KR,0,SM
+kdrama-goods,9,위플리,KR,0,위플
+kdrama-goods,10,코코다이브,KR,3,코코
+kdrama-goods,11,KT알파 쇼핑,KR,0,KT
+kdrama-goods,12,텐바이텐,KR,0,텐바
+kdrama-goods,13,1300K,KR,0,천삼
+kdrama-goods,14,글림,KR,5,글림
+kdrama-goods,15,스위트몬스터,KR,0,스몬
+kdrama-goods,16,티빙몰,KR,0,티빙
+kdrama-goods,17,네이버 웹툰 프렌즈,KR,0,네웹
+kdrama-goods,18,스튜디오 쉘터,KR,0,스쉘
+kdrama-goods,19,플레이리스트 스토어,KR,0,플리
+kdrama-goods,20,콘텐츠랩 VIVO,KR,0,비보
+auto-accessories,1,현대모비스,KR,1,현모
+auto-accessories,2,불스원,KR,-1,불스
+auto-accessories,3,메이튼,KR,2,메이
+auto-accessories,4,벤딕트,KR,0,벤딕
+auto-accessories,5,카비스,KR,0,카비
+auto-accessories,6,더클래스,KR,-3,더클
+auto-accessories,7,아이로드,KR,0,아이
+auto-accessories,8,만도,KR,2,만도
+auto-accessories,9,차량용품 큐레이션 스토어 우파몰,KR,0,우파
+auto-accessories,10,JB자동차용품,KR,0,JB
+auto-accessories,11,카자몰,KR,0,카자
+auto-accessories,12,본투로드,KR,0,본투
+auto-accessories,13,핏츠몰,KR,0,핏츠
+auto-accessories,14,루젠,KR,0,루젠
+auto-accessories,15,차팡,KR,0,차팡
+auto-accessories,16,안녕하십니카,KR,0,안녕
+auto-accessories,17,차덕후,KR,0,차덕
+auto-accessories,18,하이글로씨,KR,0,하이
+auto-accessories,19,가온,KR,0,가온
+auto-accessories,20,오토반,KR,-8,오토
+smartphone-acc,1,삼성모바일액세서리,KR,0,삼성
+smartphone-acc,2,슈피겐,KR/US,0,슈피
+smartphone-acc,3,링케,KR,0,링케
+smartphone-acc,4,케이스티파이,KR/HK,4,케티
+smartphone-acc,5,아라리,KR,6,아라
+smartphone-acc,6,신지모루,KR,-4,신지
+smartphone-acc,7,UAG,KR/US,-1,유에
+smartphone-acc,8,빅쏘,KR,7,빅쏘
+smartphone-acc,9,엘라고,KR/US,0,엘라
+smartphone-acc,10,만렙,KR,0,만렙
+smartphone-acc,11,베루스,KR,-4,베루
+smartphone-acc,12,구스페리,KR,0,구스
+smartphone-acc,13,디자인스킨,KR,-3,디스
+smartphone-acc,14,팝소켓,KR/US,-2,팝소
+smartphone-acc,15,모모스틱,KR,0,모모
+smartphone-acc,16,아이페이스,KR,0,아이
+smartphone-acc,17,스키니피그,KR,0,스키
+smartphone-acc,18,슬래시,KR,1,슬래
+smartphone-acc,19,케이스뮤지엄,KR,0,케뮤
+smartphone-acc,20,폰뿌,KR,0,폰뿌
+k-stationery,1,모닝글로리,KR,0,모닝
+k-stationery,2,카카오프렌즈,KR,1,카카
+k-stationery,3,라인프렌즈,KR,1,라인
+k-stationery,4,아트박스,KR,-2,아트
+k-stationery,5,모나미,KR,3,모나
+k-stationery,6,텐바이텐,KR,0,텐바
+k-stationery,7,핫트랙스,KR,-2,핫트
+k-stationery,8,1300K,KR,-1,천삼
+k-stationery,9,데일리라이크,KR,3,데라
+k-stationery,10,라이브워크,KR,1,라워
+k-stationery,11,인디고,KR,-1,인디
+k-stationery,12,비온디,KR,2,비온
+k-stationery,13,어프어프,KR,3,어프
+k-stationery,14,루카랩,KR,1,루카
+k-stationery,15,아이코닉,KR,-2,아이
+k-stationery,16,세컨드맨션,KR,0,세컨
+k-stationery,17,리훈,KR,2,리훈
+k-stationery,18,밤토리상점,KR,0,밤토
+k-stationery,19,쥬뜰리에,KR,0,쥬뜰
+k-stationery,20,멜리팩토리,KR,0,멜리
+camping-gear,1,코베아,KR,0,코베
+camping-gear,2,헬리녹스,KR,0,헬리
+camping-gear,3,카즈미,KR,1,카즈
+camping-gear,4,미니멀웍스,KR,2,미니
+camping-gear,5,스노우라인,KR,-2,스노
+camping-gear,6,코오롱스포츠,KR,3,코오
+camping-gear,7,K2,KR,3,K2
+camping-gear,8,블랙야크,KR,0,블랙
+camping-gear,9,네파,KR,0,네파
+camping-gear,10,아이더,KR,0,아이
+camping-gear,11,제드,KR,-6,제드
+camping-gear,12,노스피크,KR,0,노스
+camping-gear,13,아이두젠,KR,-2,아이
+camping-gear,14,프리즘,KR,0,프리
+camping-gear,15,크레모아,KR,1,크레
+camping-gear,16,마운트리버,KR,-1,마운
+camping-gear,17,위오,KR,-4,위오
+camping-gear,18,800도씨,KR,2,팔백
+camping-gear,19,어반사이드,KR,0,어반
+camping-gear,20,아베나키,KR,-6,아베
+mens-fashion,1,솔리드옴므,KR,0,솔옴
+mens-fashion,2,우영미,KR,0,우영
+mens-fashion,3,무신사 스탠다드,KR,0,무탠
+mens-fashion,4,커버낫,KR,0,커버
+mens-fashion,5,앤더슨벨,KR,1,앤더
+mens-fashion,6,LMC,KR,0,엘엠
+mens-fashion,7,디스이즈네버댓,KR,0,디네
+mens-fashion,8,비슬로우,KR,5,비슬
+mens-fashion,9,드로우핏,KR,0,드로
+mens-fashion,10,쿠어,KR,4,쿠어
+mens-fashion,11,인사일런스,KR,7,인사
+mens-fashion,12,예일,KR,0,예일
+mens-fashion,13,코드그라피,KR,0,코드
+mens-fashion,14,수아레,KR,0,수아
+mens-fashion,15,라퍼지스토어,KR,0,라퍼
+mens-fashion,16,토니웩,KR,0,토니
+mens-fashion,17,에이징씨씨씨,KR,0,에이
+mens-fashion,18,퍼스트플로어,KR,0,퍼플
+mens-fashion,19,스테디 에브리웨어,KR,0,스테
+mens-fashion,20,애습,KR,0,애습
+golf-gear,1,볼빅 (Volvik),KR,0,볼빅
+golf-gear,2,JDX,KR,0,JD
+golf-gear,3,어뉴 (Anew),KR,0,어뉴
+golf-gear,4,왁 (WAAC),KR,0,왁
+golf-gear,5,보이스캐디 (Voice Caddie),KR,0,보캐
+golf-gear,6,파인캐디 (FineCaddie),KR,0,파캐
+golf-gear,7,카카오프렌즈 골프 (Kakao Friends Golf),KR,0,카골
+golf-gear,8,빈폴 골프 (Beanpole Golf),KR,0,빈골
+golf-gear,9,팬텀 (Fantom),KR,0,팬텀
+golf-gear,10,까스텔바작 (Castelbajac),KR,0,까스
+golf-gear,11,다이아윙스 (Diawings),KR,0,다윙
+golf-gear,12,세인트나인 (Saint Nine),KR,0,세나
+golf-gear,13,낫소 (Nassau),KR,0,낫소
+golf-gear,14,닥스골프 (DAKS GOLF),KR,0,닥골
+golf-gear,15,레노마골프 (renoma golf),KR,0,레골
+golf-gear,16,클리브랜드 골프웨어 (Cleveland Golfwear),KR,0,클골
+golf-gear,17,엠지캐디 (MGCADDY),KR,0,엠캐
+golf-gear,18,알투지 (R2G),KR,0,알투
+golf-gear,19,골든베어 (Golden Bear),KR,0,골베
+golf-gear,20,브라마 (BRAMA),KR,0,브라
+kitchen-ware,1,락앤락 (LocknLock),KR,0,락앤
+kitchen-ware,2,글라스락 (Glasslock),KR,0,글락
+kitchen-ware,3,해피콜 (Happycall),KR,0,해피
+kitchen-ware,4,쿠쿠 (Cuckoo),KR,0,쿠쿠
+kitchen-ware,5,한국도자기 (Hankook Chinaware),KR,0,한도
+kitchen-ware,6,PN풍년 (PN Poongnyun),KR,0,풍년
+kitchen-ware,7,키친아트 (Kitchen-Art),KR,0,키친
+kitchen-ware,8,네오플램 (Neoflam),KR,0,네오
+kitchen-ware,9,한샘 (Hanssem),KR,0,한샘
+kitchen-ware,10,오덴세 (Odense),KR,0,오덴
+kitchen-ware,11,모던하우스 (Modern House),KR,0,모던
+kitchen-ware,12,JAJU (자주),KR,0,자주
+kitchen-ware,13,광주요 (Kwangjuyo),KR,0,광주
+kitchen-ware,14,도루코 (Dorco),KR,0,도루
+kitchen-ware,15,쓰임 (Sseim),KR,0,쓰임
+kitchen-ware,16,실리쿡 (SiliCook),KR,0,실리
+kitchen-ware,17,퀸센스 (Queensense),KR,0,퀸센
+kitchen-ware,18,리한 (LIHAN),KR,0,리한
+kitchen-ware,19,트루쿡 (Truecook),KR,0,트루
+kitchen-ware,20,에버홈 (Everhome),KR,0,에버
+pet-supplies,1,하림펫푸드 (Harim Pet Food),KR,0,하림
+pet-supplies,2,페스룸 (Pethroom),KR,0,페스
+pet-supplies,3,바잇미 (Bite Me),KR,0,바잇
+pet-supplies,4,도란도란 (Doran Doran),KR,0,도란
+pet-supplies,5,우리와 (wooriwa),KR,0,우리
+pet-supplies,6,대주산업 (캐츠랑),KR,0,대주
+pet-supplies,7,닥터독 (Dr. Dog),KR,0,닥독
+pet-supplies,8,핏펫 (Fitpet),KR,0,핏펫
+pet-supplies,9,바비숑 (Babichon),KR,0,바비
+pet-supplies,10,딩동펫 (Dingdongpet),KR,0,딩동
+pet-supplies,11,웰츠 (Wealtz),KR,0,웰츠
+pet-supplies,12,이글벳 (Egle Vet),KR,0,이글
+pet-supplies,13,마이펫닥터 (My Pet Doctor),KR,0,마펫
+pet-supplies,14,아로펫 (Aropet),KR,0,아로
+pet-supplies,15,버기랩 (Buggy Lab),KR,0,버기
+pet-supplies,16,디자인포도그 (Design for Dog),KR,0,디포
+pet-supplies,17,네츄럴랩 (Natural Lab),KR,0,네랩
+pet-supplies,18,미유박스 (Meeyu Box),KR,0,미유
+pet-supplies,19,어바웃펫 (About Pet),KR,0,어펫
+pet-supplies,20,라이프펫 (LIFEPET),KR,0,라펫
+k-beauty-devices,1,메디큐브 에이지알 (Medicube AGE-R),KR/US,0,메큐
+k-beauty-devices,2,LG 프라엘 (LG Pra.L),KR,0,프엘
+k-beauty-devices,3,메이크온 (MakeON),KR,0,메온
+k-beauty-devices,4,바나브 (Vanav),KR,0,바나
+k-beauty-devices,5,셀리턴 (Cellreturn),KR,0,셀리
+k-beauty-devices,6,페이스팩토리 (Face Factory),KR,0,페팩
+k-beauty-devices,7,파마리서치 리쥬리프 (PharmaResearch Rejureef),KR,0,리쥬
+k-beauty-devices,8,클래시스 (Classys),KR,0,클래
+k-beauty-devices,9,펄케어 (Pearlcare),KR,0,펄케
+k-beauty-devices,10,보탬 (Botem),KR,0,보탬
+k-beauty-devices,11,반코르 (Vancor),KR,0,반코
+k-beauty-devices,12,비타그램 (Vitagram),KR,0,비타
+k-beauty-devices,13,미샤 (Missha),KR,0,미샤
+k-beauty-devices,14,에이뷰티 (A.BEAUTY),KR,0,에뷰
+k-beauty-devices,15,달바 (d'Alba),KR,0,달바
+k-beauty-devices,16,아티스트리 (Artistry),KR,0,아티
+k-beauty-devices,17,굿플 (Goodpl),KR,0,굿플
+k-beauty-devices,18,미랑 (Mirang),KR,0,미랑
+k-beauty-devices,19,멜리언스 (Mellience),KR,0,멜리
+k-beauty-devices,20,쥬베라 (Juvera),KR,0,쥬베
+webtoon-goods,1,웹툰프렌즈 (Webtoon Friends),KR,0,웹프
+webtoon-goods,2,웹툰샵 (Webtoon Shop),KR,0,웹샵
+webtoon-goods,3,카카오프렌즈 (Kakao Friends),KR,0,카프
+webtoon-goods,4,리디샵 (Ridi Shop),KR,0,리디
+webtoon-goods,5,재이미샵 (JAEMI SHOP),KR,0,재이
+webtoon-goods,6,마코샵 (Maco Shop),KR,0,마코
+webtoon-goods,7,디앤씨웹툰 (D&C WEBTOON),KR,0,디앤
+webtoon-goods,8,서울미디어코믹스 (Seoul Media Comics),KR,0,서미
+webtoon-goods,9,굿즈모먼트 (Goods Moment),KR,0,굿모
+webtoon-goods,10,위즈덤하우스 (Wisdom House),KR,0,위덤
+webtoon-goods,11,코믹스아트 (Comics Art),KR,0,코아
+webtoon-goods,12,모펀 (Mofun),KR,0,모펀
+webtoon-goods,13,애니플러스 (ANIPLUS),KR,0,애플
+webtoon-goods,14,만상사 (Mansangsa),KR,0,만상
+webtoon-goods,15,모댄띵즈 (Modern Things),KR,0,모띵
+webtoon-goods,16,영컴 (Young Com),KR,0,영컴
+webtoon-goods,17,코믹팝 (Comic Pop),KR,0,코팝
+webtoon-goods,18,굿즈마인 (Goods Mine),KR,0,굿마
+webtoon-goods,19,굿즈24 (Goods24),KR,0,굿2
+webtoon-goods,20,손수기획 (Sonsu Print),KR,0,손수
+fishing-gear,1,바낙스 (Banax),KR,0,바낙
+fishing-gear,2,엔에스 (NS),KR,0,엔에
+fishing-gear,3,은성실스타 (Silstar),KR,0,은성
+fishing-gear,4,제이에스컴퍼니 (JS Company),KR,0,제에
+fishing-gear,5,도요 (Doyo),KR,0,도요
+fishing-gear,6,천류 (Chunryu),KR,0,천류
+fishing-gear,7,HDF (해동조구),KR,0,해동
+fishing-gear,8,아피스 (APIS),KR,0,아피
+fishing-gear,9,용성 (Yong Sung),KR,0,용성
+fishing-gear,10,디아이에프 (DIF),KR,0,디아
+fishing-gear,11,유정낚시 (Yujung Fishing),KR,0,유정
+fishing-gear,12,강원산업 (Kangwon),KR,0,강원
+fishing-gear,13,기간산업 (Kigan),KR,0,기간
+fishing-gear,14,영규산업 (YGF),KR,1,영규
+fishing-gear,15,금호조침 (Kumho),KR,0,금호
+fishing-gear,16,동와 (Dongwa),KR,0,동와
+fishing-gear,17,잔카 (ZANCA),KR,0,잔카
+fishing-gear,18,원다 (Wonda),KR,0,원다
+fishing-gear,19,쿠로시오 (Kuroshio),KR,0,쿠로
+fishing-gear,20,하이테나 (Hitena),KR,0,하이
+k-beauty-haircare,1,어노브 (UNOVE),KR,0,어노
+k-beauty-haircare,2,미쟝센 (Mise-en-scène),KR,0,미쟝
+k-beauty-haircare,3,려 (Ryo),KR,0,려
+k-beauty-haircare,4,라보에이치 (Labo-H),KR,0,라보
+k-beauty-haircare,5,닥터포헤어 (Dr. Forhair),KR,0,닥포
+k-beauty-haircare,6,아로마티카 (Aromatica),KR,0,아로
+k-beauty-haircare,7,TS샴푸 (TS Shampoo),KR,0,TS
+k-beauty-haircare,8,헤어플러스 (Hair Plus),KR,0,헤플
+k-beauty-haircare,9,쿤달 (KUNDAL),KR,0,쿤달
+k-beauty-haircare,10,모레모 (Moremo),KR,0,모레
+k-beauty-haircare,11,프롬랩스 (FROM LABS),KR,0,프롬
+k-beauty-haircare,12,댕기머리 (Daeng Gi Meo Ri),KR,0,댕기
+k-beauty-haircare,13,제이숲 (J-Soop),KR,0,제이
+k-beauty-haircare,14,힐링버드 (Healing Bird),KR,0,힐버
+k-beauty-haircare,15,아윤채 (AYUNCHE),KR,0,아윤
+k-beauty-haircare,16,커리쉴 (Curlyshyll),KR,0,커리
+k-beauty-haircare,17,블랙포레 (Black Foret),KR,0,블포
+k-beauty-haircare,18,박준뷰티랩 (Park Jun Beauty Lab),KR,0,박준
+k-beauty-haircare,19,엘릭 (Ellick),KR,0,엘릭
+k-beauty-haircare,20,어덴비 (AthanBe),KR,0,어덴
+home-decor,1,오늘의집 (O-House),KR,0,오집
+home-decor,2,모던하우스 (Modern House),KR,0,모하
+home-decor,3,까사미아 (Casamia),KR,0,까사
+home-decor,4,자주 (JAJU),KR,0,자주
+home-decor,5,한샘 (Hanssem),KR,0,한샘
+home-decor,6,데코뷰 (Decoview),KR,0,데뷰
+home-decor,7,텐바이텐 (10x10),KR,0,텐텐
+home-decor,8,리바트 (LIVART),KR,0,리바
+home-decor,9,일룸 (iloom),KR,0,일룸
+home-decor,10,챕터원 (Chapter One),KR,0,챕원
+home-decor,11,루밍 (Rooming),KR,0,루밍
+home-decor,12,웜그레이테일 (Warm Greytail),KR,0,웜그
+home-decor,13,이노메싸 (Innometsa),KR,0,이노
+home-decor,14,오이뮤 (OIMU),KR,0,오이
+home-decor,15,마켓비 (Market B),KR,0,마비
+home-decor,16,잼머의집 (Jammer's House),KR,0,잼머
+home-decor,17,이소품 (esopoom),KR,0,이소
+home-decor,18,비믹스 (Bmix),KR,0,비믹
+home-decor,19,코코로박스 (Cocoro-box),KR,0,코코
+home-decor,20,한스데코 (Hansdeco),KR,0,한데
+modern-hanbok,1,리슬 (Leesle),KR,0,리슬
+modern-hanbok,2,차이킴 (Tchaikim),KR,0,차이
+modern-hanbok,3,더고은 (TheGoeun),KR,0,더고
+modern-hanbok,4,웨이유 (Way-yu),KR,0,웨이
+modern-hanbok,5,다래원 (Daraewon),KR,0,다래
+modern-hanbok,6,신서울 (SHEEN:SEOUL),KR,0,신서
+modern-hanbok,7,하플리 (Happly),KR,0,하플
+modern-hanbok,8,서리나래 (Seorinarae),KR,0,서리
+modern-hanbok,9,한땀한땀 (Hanttamx2),KR,0,한땀
+modern-hanbok,10,꼬마크 (CCOMAC),KR,0,꼬마
+modern-hanbok,11,다함 (Daham),KR,0,다함
+modern-hanbok,12,조선클로젯 (Joseon Closet),KR,0,조선
+modern-hanbok,13,단아한의 (Danhanui),KR,0,단아
+modern-hanbok,14,뽀뿌리 (Bbobboori),KR,0,뽀뿌
+modern-hanbok,15,지장사 (Zijangsa),KR,0,지장
+modern-hanbok,16,하랑한복 (Harang Hanbok),KR,0,하랑
+modern-hanbok,17,윤슬 (Yunseul),KR,0,윤슬
+modern-hanbok,18,한작 (Hanjak),KR,0,한작
+modern-hanbok,19,시크라인 (Chicline),KR,0,시크
+modern-hanbok,20,나뷔 (NABI),KR,0,나뷔
+traditional-craft,1,광주요 (Kwangjuyo),KR,0,광주
+traditional-craft,2,이도 (Yido),KR,0,이도
+traditional-craft,3,놋담 (Notdam),KR,0,놋담
+traditional-craft,4,한국도자기 (Hankook Chinaware),KR,0,한도
+traditional-craft,5,손대현 명장 (Master Son Dae-hyeon),KR,0,손대
+traditional-craft,6,행남자기 (Haengnam Chinaware),KR,0,행남
+traditional-craft,7,율아트 (Yulart),KR,0,율아
+traditional-craft,8,오이뮤 (OIMU),KR,0,오이
+traditional-craft,9,장이 (Jang-i),KR,0,장이
+traditional-craft,10,놋반 (Notban),KR,0,놋반
+traditional-craft,11,오부자공방 (Obuja Workshop),KR,0,오부
+traditional-craft,12,젠한국 (ZEN Hankook),KR,0,젠한
+traditional-craft,13,샵오브코리아 (Shop of Korea),KR,0,샵오
+traditional-craft,14,무자기 (Muzagi),KR,0,무자
+traditional-craft,15,해달자개 (Haedal Jagae),KR,0,해달
+traditional-craft,16,유기담 (Yugidam),KR,0,유기
+traditional-craft,17,이악크래프트 (iaac),KR,0,이악
+traditional-craft,18,호수상점 (Hosoo Store),KR,0,호수
+traditional-craft,19,나전칠기 코리아 (Najeonchilgi Korea),KR,0,나전
+traditional-craft,20,한국민예사 (Hankuk Minyesa),KR,0,한민

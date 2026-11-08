@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-09",
+  "generated_at": "2026-11-08T20:06:37.135Z",
+  "source_models": {
+    "categories": "gemini-2.5-pro + grounding",
+    "brands": "gemini-2.5-pro + grounding",
+    "sourcing": "gemini-2.5-pro + grounding",
+    "products": "gemini-2.5-pro + grounding"
+  }
+}
