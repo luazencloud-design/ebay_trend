@@ -1,0 +1,901 @@
+cat_slug,rank,name,name_en,brand,ebay_usd,krw,margin,weight_g,ebay_cat_id,seo_tags,change,source_slugs
+kpop-goods,1,BTS 위버스샵 공식 포토카드 세트,BTS Weverse Shop Official Photocards Set,위버스샵 (Weverse Shop),25.99,10500,55,80,18460,kpop;photocard;bts,0,domeggook-com;ownerclan-com;supercat-co-kr
+kpop-goods,2,BLACKPINK YG SELECT 공식 응원봉,BLACKPINK YG SELECT Official Lightstick,YG SELECT,65,28000,48,350,18460,kpop;lightstick;blackpink,0,domeggook-com;dometopia-com;sellmoa-com
+kpop-goods,3,EXO SMTOWN &STORE 공식 앨범,EXO SMTOWN &STORE Official Album,SMTOWN &STORE,35.5,15000,50,400,18460,kpop;album;exo,0,ownerclan-com;domemae-com;onchannel-co-kr
+kpop-goods,4,TWICE JYP SHOP 공식 굿즈 세트,TWICE JYP SHOP Official Goods Set,JYP SHOP,48,20000,45,280,18460,kpop;goods;twice,0,domeggook-com;supercat-co-kr;biz-wemakeprice-com
+kpop-goods,5,Stray Kids 케이타운포유 앨범,Stray Kids Ktown4u Album,케이타운포유 (Ktown4u),32,13500,52,380,18460,kpop;straykids;album,0,dometopia-com;sellmoa-com;gmarket-co-kr
+kpop-goods,6,IVE 메이크스타 독점 포토카드,IVE Makestar Exclusive Photocards,메이크스타 (Makestar),28.99,12000,50,70,18460,kpop;ive;photocard,0,domeggook-com;ownerclan-com;domemae-com
+kpop-goods,7,NewJeans 사운드웨이브 앨범,NewJeans Soundwave Album,사운드웨이브 (Soundwave),30,12500,53,320,18460,kpop;newjeans;album,0,supercat-co-kr;onchannel-co-kr;b2b-coupang-com
+kpop-goods,8,SEVENTEEN 위드뮤 미공개 포토카드,SEVENTEEN Withmuu Unreleased Photocards,위드뮤 (Withmuu),22.5,9000,58,60,18460,kpop;seventeen;photocard,0,domeggook-com;sellmoa-com;gmarket-co-kr
+kpop-goods,9,ATEEZ 뮤직코리아 앨범,ATEEZ Music Korea Album,뮤직코리아 (Music Korea),31,13000,51,390,18460,kpop;ateez;album,0,ownerclan-com;dometopia-com;domemae-com
+kpop-goods,10,NCT 애플뮤직 독점 앨범,NCT Apple Music Exclusive Album,애플뮤직 (Apple Music),38,16000,49,420,18460,kpop;nct;album,0,domeggook-com;supercat-co-kr;biz-wemakeprice-com
+kpop-goods,11,TXT 에버라인 포토카드,TXT Everline Photocards,에버라인 (Everline),20,8500,57,65,18460,kpop;txt;photocard,0,sellmoa-com;onchannel-co-kr;gmarket-co-kr
+kpop-goods,12,ENHYPEN 디어마이뮤즈 앨범,ENHYPEN Dear My Muse Album,디어마이뮤즈 (Dear My Muse),33,14000,50,370,18460,kpop;enhypen;album,0,domeggook-com;ownerclan-com;domemae-com
+kpop-goods,13,LE SSERAFIM 뮤직플랜트 앨범,LE SSERAFIM Music Plant Album,뮤직플랜트 (Music Plant),29.5,12500,52,360,18460,kpop;lesserafim;album,0,dometopia-com;supercat-co-kr;b2b-coupang-com
+kpop-goods,14,ITZY 비트로드 앨범,ITZY Beatroad Album,비트로드 (Beatroad),28,11500,54,340,18460,kpop;itzy;album,0,sellmoa-com;onchannel-co-kr;biz-wemakeprice-com
+kpop-goods,15,TREASURE 조은뮤직 앨범,TREASURE Joeun Music Album,조은뮤직,27,11000,55,330,18460,kpop;treasure;album,0,domeggook-com;ownerclan-com;gmarket-co-kr
+kpop-goods,16,K-POP 아이돌 공식 응원봉,K-POP Idol Official Lightstick,SMTOWN &STORE,55,23000,49,300,18460,kpop;lightstick;official,0,domeggook-com;dometopia-com;sellmoa-com
+kpop-goods,17,K-POP 그룹 포토카드 세트,K-POP Group Photocards Set,위버스샵 (Weverse Shop),20,8500,57,70,18460,kpop;photocard;collection,0,ownerclan-com;supercat-co-kr;domemae-com
+kpop-goods,18,K-POP 아이돌 미니 앨범,K-POP Idol Mini Album,케이타운포유 (Ktown4u),28,12000,50,300,18460,kpop;album;mini,0,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+kpop-goods,19,K-POP 공식 키링 굿즈,K-POP Official Keychain Goods,JYP SHOP,15,6000,60,50,18460,kpop;keychain;merch,0,domeggook-com;dometopia-com;sellmoa-com
+kpop-goods,20,K-POP 아이돌 시즌 그리팅,K-POP Idol Season's Greetings,YG SELECT,45,19000,48,500,18460,kpop;seasonsgreetings;calendar,0,ownerclan-com;domemae-com;supercat-co-kr
+kpop-goods,21,K-POP 아이돌 포스터 세트,K-POP Idol Poster Set,메이크스타 (Makestar),18,7500,58,100,18460,kpop;poster;idol,0,onchannel-co-kr;b2b-coupang-com;gmarket-co-kr
+kpop-goods,22,K-POP 그룹 슬로건,K-POP Group Slogan,위드뮤 (Withmuu),22,9000,59,120,18460,kpop;slogan;fanmerch,0,domeggook-com;sellmoa-com;biz-wemakeprice-com
+kpop-goods,23,K-POP 아이돌 배지 세트,K-POP Idol Badge Set,뮤직코리아 (Music Korea),12,4800,60,40,18460,kpop;badge;pin,2,ownerclan-com;dometopia-com;supercat-co-kr
+kpop-goods,24,K-POP 아티스트 스티커 팩,K-POP Artist Sticker Pack,애플뮤직 (Apple Music),8,3000,62,30,18460,kpop;stickers;deco,0,domemae-com;onchannel-co-kr;gmarket-co-kr
+kpop-goods,25,K-POP 아이돌 포토북,K-POP Idol Photobook,에버라인 (Everline),35,14500,55,450,18460,kpop;photobook;collection,0,domeggook-com;ownerclan-com;sellmoa-com
+kpop-goods,26,K-POP 그룹 엽서 세트,K-POP Group Postcard Set,디어마이뮤즈 (Dear My Muse),10,4000,60,50,18460,kpop;postcard;fanart,0,dometopia-com;supercat-co-kr;biz-wemakeprice-com
+kpop-goods,27,K-POP 아이돌 담요,K-POP Idol Blanket,뮤직플랜트 (Music Plant),40,17000,49,480,18460,kpop;blanket;merchandise,0,onchannel-co-kr;domemae-com;gmarket-co-kr
+kpop-goods,28,K-POP 그룹 티셔츠,K-POP Group T-Shirt,비트로드 (Beatroad),29,12000,52,200,18460,kpop;tshirt;apparel,0,domeggook-com;ownerclan-com;sellmoa-com
+kpop-goods,29,K-POP 아이돌 에코백,K-POP Idol Eco Bag,조은뮤직,20,8000,60,150,18460,kpop;ecobag;fashion,0,dometopia-com;supercat-co-kr;biz-wemakeprice-com
+kpop-goods,30,K-POP 그룹 폰케이스,K-POP Group Phone Case,사운드웨이브 (Soundwave),25,10000,55,80,18460,kpop;phonecase;accessory,0,onchannel-co-kr;domemae-com;gmarket-co-kr
+trading-cards,1,포켓몬코리아 포켓몬스터 카드 박스,Pokemon Korea Pokemon Card Box,포켓몬코리아,75,30000,50,250,183454,pokemon;tradingcards;korean,0,domeggook-com;ownerclan-com;supercat-co-kr
+trading-cards,2,유희왕 OCG 한국판 부스터 팩,Yu-Gi-Oh! OCG Korean Booster Pack,유희왕 OCG,15,6000,55,50,183454,yugioh;ocg;korean,0,dometopia-com;sellmoa-com;domemae-com
+trading-cards,3,대원미디어 디지몬 카드 게임 스타터 덱,Daewon Media Digimon Card Game Starter Deck,대원미디어,28,11500,54,180,183454,digimon;cardgame;daewon,0,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+trading-cards,4,코리아보드게임즈 보드게임 카드 확장팩,Korea Boardgames Board Game Card Expansion,코리아보드게임즈,22,9000,59,100,183454,boardgame;expansion;korean,0,domeggook-com;ownerclan-com;supercat-co-kr
+trading-cards,5,미카엘 매직 더 개더링 한국어 부스터,Mikael Magic The Gathering Korean Booster,미카엘,12,4800,60,40,183454,mtg;korean;booster,0,dometopia-com;sellmoa-com;domemae-com
+trading-cards,6,카드캐슬 포켓몬 카드 컬렉션 박스,Card Castle Pokemon Card Collection Box,카드캐슬,60,24000,50,200,183454,pokemon;collection;korean,0,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+trading-cards,7,TCG샵 유희왕 한국판 싱글 카드,TCG Shop Yu-Gi-Oh! Korean Single Card,TCG샵,8,3000,62,10,183454,yugioh;singlecard;korean,0,domeggook-com;ownerclan-com;supercat-co-kr
+trading-cards,8,카드킹덤 매직 더 개더링 플레이 매트,Card Kingdom Magic The Gathering Playmat,카드킹덤,25,10000,55,200,183454,mtg;playmat;accessories,0,dometopia-com;sellmoa-com;domemae-com
+trading-cards,9,별의 커비 트레이딩 카드 게임 부스터 팩,Kirby Trading Card Game Booster Pack,별의 커비 트레이딩 카드 게임,10,4000,60,30,183454,kirby;tcg;booster,0,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+trading-cards,10,레드샵 포켓몬 카드 슬리브 100매,Red Shop Pokemon Card Sleeves 100pcs,레드샵,7,2800,60,30,183454,pokemon;sleeves;cardprotection,0,domeggook-com;ownerclan-com;supercat-co-kr
+trading-cards,11,카드홀릭 유희왕 카드 앨범,Card Holic Yu-Gi-Oh! Card Album,카드홀릭,20,8000,60,150,183454,yugioh;cardalbum;storage,0,dometopia-com;sellmoa-com;domemae-com
+trading-cards,12,듀얼존 매직 더 개더링 한국어 덱,Duel Zone Magic The Gathering Korean Deck,듀얼존,30,12000,55,250,183454,mtg;deck;korean,0,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+trading-cards,13,롤러즈 포켓몬 카드 프로텍터,Rollers Pokemon Card Protector,롤러즈,5,2000,60,20,183454,pokemon;protector;cards,0,domeggook-com;ownerclan-com;supercat-co-kr
+trading-cards,14,카드매니아 유희왕 공식 토큰 카드,Card Mania Yu-Gi-Oh! Official Token Card,카드매니아,3,1200,60,5,183454,yugioh;token;official,0,dometopia-com;sellmoa-com;domemae-com
+trading-cards,15,인터하비 매직 더 개더링 선물 세트,Interhobby Magic The Gathering Gift Set,인터하비,40,16000,50,300,183454,mtg;giftset;korean,0,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+trading-cards,16,한국판 애니메이션 트레이딩 카드,Korean Anime Trading Cards,대원미디어,18,7500,58,80,183454,anime;tradingcards;korean,0,domeggook-com;ownerclan-com;supercat-co-kr
+trading-cards,17,K-POP 아이돌 트레이딩 카드,K-POP Idol Trading Cards,케이타운포유 (Ktown4u),25,10000,55,60,183454,kpop;tradingcards;idol,0,dometopia-com;sellmoa-com;domemae-com
+trading-cards,18,한국 스포츠 스타 트레이딩 카드,Korean Sports Star Trading Cards,코리아보드게임즈,15,6000,55,70,183454,sports;tradingcards;korean,4,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+trading-cards,19,한국 영화/드라마 트레이딩 카드,Korean Movie/Drama Trading Cards,미카엘,12,4800,60,50,183454,koreandrama;movie;tradingcards,0,domeggook-com;ownerclan-com;supercat-co-kr
+trading-cards,20,한국 웹툰 캐릭터 트레이딩 카드,Korean Webtoon Character Trading Cards,카드캐슬,10,4000,60,40,183454,webtoon;character;tradingcards,0,dometopia-com;sellmoa-com;domemae-com
+trading-cards,21,한국 역사 인물 트레이딩 카드,Korean Historical Figure Trading Cards,TCG샵,8,3000,62,30,183454,history;korean;tradingcards,5,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+trading-cards,22,한국 전통 문화 트레이딩 카드,Korean Traditional Culture Trading Cards,카드킹덤,9,3500,61,35,183454,culture;korean;tradingcards,5,domeggook-com;ownerclan-com;supercat-co-kr
+trading-cards,23,한국 음식 트레이딩 카드,Korean Food Trading Cards,레드샵,7,2800,60,25,183454,koreanfood;tradingcards;cuisine,5,dometopia-com;sellmoa-com;domemae-com
+trading-cards,24,한국 동물 트레이딩 카드,Korean Animal Trading Cards,카드홀릭,6,2400,60,20,183454,animals;korean;tradingcards,5,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+trading-cards,25,한국 도시 풍경 트레이딩 카드,Korean Cityscape Trading Cards,듀얼존,8,3200,60,30,183454,cityscape;korean;tradingcards,0,domeggook-com;ownerclan-com;supercat-co-kr
+trading-cards,26,한국 자연 풍경 트레이딩 카드,Korean Nature Landscape Trading Cards,롤러즈,8,3200,60,30,183454,nature;korean;tradingcards,0,dometopia-com;sellmoa-com;domemae-com
+trading-cards,27,한국 신화/전설 트레이딩 카드,Korean Mythology/Legend Trading Cards,카드매니아,10,4000,60,40,183454,mythology;korean;tradingcards,0,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+trading-cards,28,한국 민속놀이 트레이딩 카드,Korean Folk Game Trading Cards,인터하비,9,3600,60,35,183454,folkgames;korean;tradingcards,0,domeggook-com;ownerclan-com;supercat-co-kr
+trading-cards,29,한국 건축물 트레이딩 카드,Korean Architecture Trading Cards,포켓몬코리아,8,3200,60,30,183454,architecture;korean;tradingcards,0,dometopia-com;sellmoa-com;domemae-com
+trading-cards,30,한국 세계유산 트레이딩 카드,Korean World Heritage Trading Cards,유희왕 OCG,11,4400,60,45,183454,worldheritage;korean;tradingcards,0,onchannel-co-kr;biz-wemakeprice-com;gmarket-co-kr
+k-beauty-skincare,1,설화수 윤조 에센스,Sulwhasoo First Care Activating Serum,설화수,75,30000,50,200,11233,sulwhasoo;koreanskincare;antiaging,0,koreacosmetic-co-kr;beautyandb-com;domeggook-com
+k-beauty-skincare,2,이니스프리 그린티 씨드 세럼,Innisfree Green Tea Seed Serum,이니스프리,25,10000,55,150,11233,innisfree;greentea;hydrating,0,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-skincare,3,라네즈 워터 슬리핑 마스크,Laneige Water Sleeping Mask,라네즈,28,11500,54,220,11233,laneige;sleepingmask;hydration,1,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+k-beauty-skincare,4,닥터자르트 시카페어 크림,Dr. Jart+ Cicapair Cream,닥터자르트,38,16000,49,180,11233,drjart;cicapair;soothing,-1,koreacosmetic-co-kr;beautyandb-com;domeggook-com
+k-beauty-skincare,5,코스알엑스 아크네 핌플 마스터 패치,COSRX Acne Pimple Master Patch,코스알엑스,8,3000,62,30,11233,cosrx;pimplepatch;acne,0,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-skincare,6,아비브 어성초 스팟 패드 카밍 터치,Abib Heartleaf Spot Pad Calming Touch,아비브,20,8000,60,120,11233,abib;heartleaf;calming,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+k-beauty-skincare,7,넘버즈인 3번 보들보들 결 세럼,Numbuzin No.3 Skin Softening Serum,넘버즈인,27,11000,55,100,11233,numbuzin;serum;texturecare,0,koreacosmetic-co-kr;beautyandb-com;domeggook-com
+k-beauty-skincare,8,라운드랩 1025 독도 토너,Round Lab 1025 Dokdo Toner,라운드랩,18,7500,58,250,11233,roundlab;dokdo;toner,-2,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-skincare,9,토리든 다이브인 저분자 히알루론산 세럼,Torriden DIVE-IN Low Molecular Hyaluronic Acid Serum,토리든,22,9000,59,100,11233,torriden;hyaluronicacid;hydrating,1,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+k-beauty-skincare,10,아누아 어성초 77 수딩 토너,Anua Heartleaf 77% Soothing Toner,아누아,24,9800,59,280,11233,anua;heartleaf;soothingtoner,1,koreacosmetic-co-kr;beautyandb-com;domeggook-com
+k-beauty-skincare,11,메디힐 티트리 케어 솔루션 에센셜 마스크,Mediheal Tea Tree Care Solution Essential Mask,메디힐,15,6000,55,100,11233,mediheal;teatree;sheetmask,2,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-skincare,12,에스트라 아토베리어365 크림,Aestura Atobarrier 365 Cream,에스트라,32,13000,52,180,11233,aestura;atobarrier;moisturizer,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+k-beauty-skincare,13,헤라 블랙 쿠션,Hera Black Cushion Foundation,헤라,45,19000,48,100,11233,hera;cushion;foundation,-6,koreacosmetic-co-kr;beautyandb-com;domeggook-com
+k-beauty-skincare,14,아이오페 바이오 에센스,IOPE Bio Essence Intensive Conditioning,아이오페,40,17000,49,150,11233,iope;bioessence;antiaging,-5,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-skincare,15,마녀공장 퓨어 클렌징 오일,Manyo Factory Pure Cleansing Oil,마녀공장,23,9500,55,200,11233,manyofactory;cleansingoil;kbeauty,-3,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+k-beauty-skincare,16,진정 시카 크림,Soothing Cica Cream,닥터자르트,30,12500,53,150,11233,cica;koreanskincare;sensitive,0,koreacosmetic-co-kr;beautyandb-com;domeggook-com
+k-beauty-skincare,17,수분 충전 세럼,Hydrating Booster Serum,라네즈,25,10000,55,100,11233,hydrating;serum;kbeauty,0,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-skincare,18,모공 케어 토너,Pore Care Toner,이니스프리,18,7500,58,200,11233,porecare;toner;koreanskincare,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+k-beauty-skincare,19,미백 기능성 앰플,Brightening Ampoule,설화수,60,25000,48,80,11233,brightening;ampoule;antiaging,0,koreacosmetic-co-kr;beautyandb-com;domeggook-com
+k-beauty-skincare,20,저자극 클렌징 폼,Low pH Cleansing Foam,코스알엑스,12,5000,58,150,11233,cleansingfoam;lowph;gentle,0,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-skincare,21,탄력 강화 크림,Firming & Lifting Cream,헤라,50,21000,48,180,11233,firming;lifting;antiaging,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+k-beauty-skincare,22,선크림 SPF50+ PA++++,Sunscreen SPF50+ PA++++,아누아,20,8000,60,100,11233,sunscreen;spf50;uvprotection,0,koreacosmetic-co-kr;beautyandb-com;domeggook-com
+k-beauty-skincare,23,수분 진정 마스크팩,Hydrating Soothing Mask Pack,메디힐,10,4000,60,80,11233,maskpack;soothing;hydration,0,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-skincare,24,각질 케어 패드,Exfoliating Pad,아비브,18,7200,60,120,11233,exfoliating;pad;skincare,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+k-beauty-skincare,25,눈가 주름 개선 아이크림,Anti-Wrinkle Eye Cream,아이오페,35,14000,55,50,11233,eyecream;antiwrinkle;koreanskincare,0,koreacosmetic-co-kr;beautyandb-com;domeggook-com
+k-beauty-skincare,26,피부 장벽 강화 세럼,Skin Barrier Strengthening Serum,에스트라,28,11500,54,100,11233,skinbarrier;serum;sensitive,0,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-skincare,27,비타민 C 브라이트닝 세럼,Vitamin C Brightening Serum,넘버즈인,26,10500,55,80,11233,vitaminc;brightening;serum,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+k-beauty-skincare,28,병풀 추출물 진정 앰플,Centella Asiatica Soothing Ampoule,토리든,22,9000,59,90,11233,centella;soothing;ampoule,0,koreacosmetic-co-kr;beautyandb-com;domeggook-com
+k-beauty-skincare,29,약산성 클렌징 워터,Low pH Cleansing Water,마녀공장,17,7000,58,250,11233,cleansingwater;lowph;micellar,0,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-skincare,30,수분 젤 크림,Hydrating Gel Cream,라운드랩,20,8000,60,150,11233,gelcream;hydration;lightweight,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+auto-parts,1,현대모비스 순정 에어 필터,Hyundai Mobis Genuine Air Filter,현대모비스,25,10000,55,200,33612,hyundai;airfilter;genuine,0,auton-kr;carpos-or-kr;domeggook-com
+auto-parts,2,만도 브레이크 패드 세트,Mando Brake Pad Set,만도,60,25000,48,1500,33612,mando;brakepads;korean,0,ownerclan-com;dometopia-com;sellmoa-com
+auto-parts,3,한국타이어 벤투스 S1 에보3,Hankook Ventus S1 evo3 Tire,한국타이어,120,50000,45,10000,33612,hankook;tire;ventus,2,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+auto-parts,4,불스원샷 연료 첨가제,Bullsone Shot Fuel Additive,불스원,18,7500,58,300,33612,bullsone;fueladditive;carcare,0,auton-kr;carpos-or-kr;domeggook-com
+auto-parts,5,보쉬 코리아 와이퍼 블레이드,Bosch Korea Wiper Blade,보쉬 코리아,22,9000,59,150,33612,bosch;wiperblade;korean,0,ownerclan-com;dometopia-com;sellmoa-com
+auto-parts,6,금호타이어 솔루스 TA31,Kumho Solus TA31 Tire,금호타이어,100,42000,47,9000,33612,kumho;tire;solus,2,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+auto-parts,7,넥센타이어 엔프리즈 AH5,Nexen N'Priz AH5 Tire,넥센타이어,95,40000,47,8500,33612,nexen;tire;npriz,2,auton-kr;carpos-or-kr;domeggook-com
+auto-parts,8,한온시스템 에어컨 필터,Hanon Systems AC Filter,한온시스템,30,12000,55,250,33612,hanon;acfilter;automotive,-4,ownerclan-com;dometopia-com;sellmoa-com
+auto-parts,9,SL 헤드램프 어셈블리,SL Headlamp Assembly,SL,150,60000,50,2000,33612,sl;headlamp;lighting,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+auto-parts,10,현대위아 엔진 오일 필터,Hyundai Wia Engine Oil Filter,현대위아,15,6000,55,100,33612,hyundaiwia;oilfilter;engine,0,auton-kr;carpos-or-kr;domeggook-com
+auto-parts,11,카포스 차량용 방향제,Carpos Car Air Freshener,카포스,10,4000,60,50,33612,carpos;airfreshener;carinterior,0,ownerclan-com;dometopia-com;sellmoa-com
+auto-parts,12,모트렉스 차량용 내비게이션,Motrex Car Navigation System,모트렉스,150,60000,50,800,33612,motrex;navigation;cartech,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+auto-parts,13,경창산업 파워 윈도우 스위치,Kyung Chang Power Window Switch,경창산업,40,16000,50,100,33612,kyungchang;windowswitch;electrical,0,auton-kr;carpos-or-kr;domeggook-com
+auto-parts,14,세방전지 로케트 배터리,Sebang Global Rocket Battery,세방전지,80,32000,50,15000,33612,sebanggloval;battery;rocket,0,ownerclan-com;dometopia-com;sellmoa-com
+auto-parts,15,인지컨트롤스 엔진 컨트롤 유닛,Inzi Controls Engine Control Unit,인지컨트롤스,150,60000,50,500,33612,inzicontrols;ecu;enginecontrol,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+auto-parts,16,자동차 엔진 오일 필터,Car Engine Oil Filter,현대모비스,18,7500,58,120,33612,oilfilter;engine;automotive,0,auton-kr;carpos-or-kr;domeggook-com
+auto-parts,17,차량용 에어컨 필터,Car AC Cabin Filter,한온시스템,25,10000,55,180,33612,cabinfilter;acfilter;carparts,0,ownerclan-com;dometopia-com;sellmoa-com
+auto-parts,18,자동차 브레이크 디스크,Car Brake Disc Rotor,만도,70,29000,49,5000,33612,brakedisc;rotor;automotive,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+auto-parts,19,차량용 LED 헤드라이트 전구,Car LED Headlight Bulb,SL,45,18000,50,100,33612,ledheadlight;carbulb;lighting,0,auton-kr;carpos-or-kr;domeggook-com
+auto-parts,20,자동차 배터리 터미널,Car Battery Terminal,세방전지,12,4800,60,80,33612,batteryterminal;carbattery;electrical,0,ownerclan-com;dometopia-com;sellmoa-com
+auto-parts,21,차량용 블랙박스,Car Dash Cam Black Box,모트렉스,80,32000,50,300,33612,dashcam;blackbox;carcamera,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+auto-parts,22,자동차 퓨즈 세트,Car Fuse Assortment Kit,경창산업,10,4000,60,50,33612,carfuse;electrical;automotive,0,auton-kr;carpos-or-kr;domeggook-com
+auto-parts,23,차량용 스마트폰 거치대,Car Smartphone Holder Mount,카포스,15,6000,55,100,33612,carholder;smartphone;accessories,0,ownerclan-com;dometopia-com;sellmoa-com
+auto-parts,24,자동차 시트 커버,Car Seat Cover Set,불스원,50,20000,50,1000,33612,seatcover;carinterior;protection,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+auto-parts,25,차량용 공기청정기,Car Air Purifier,보쉬 코리아,40,16000,50,400,33612,airpurifier;carair;cleanair,0,auton-kr;carpos-or-kr;domeggook-com
+auto-parts,26,자동차 유리 발수 코팅제,Car Glass Water Repellent Coating,불스원,20,8000,60,150,33612,waterrepellent;glasscoating;carcare,0,ownerclan-com;dometopia-com;sellmoa-com
+auto-parts,27,차량용 타이어 공기압 측정기,Car Tire Pressure Gauge,한국타이어,15,6000,55,100,33612,tirepressure;gauge;carmaintenance,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+auto-parts,28,자동차 휠 클리너,Car Wheel Cleaner,금호타이어,18,7200,60,300,33612,wheelcleaner;carwash;detailing,0,auton-kr;carpos-or-kr;domeggook-com
+auto-parts,29,차량용 휴대폰 충전기,Car Phone Charger,넥센타이어,12,4800,60,50,33612,carcharger;phonecharger;usb,0,ownerclan-com;dometopia-com;sellmoa-com
+auto-parts,30,자동차 트렁크 정리함,Car Trunk Organizer,현대모비스,30,12000,55,500,33612,trunkorganizer;carstorage;accessories,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+figures-collectibles,1,블리츠웨이 스파이더맨 1/6 스케일 피규어,Blitzway Spider-Man 1/6 Scale Figure,블리츠웨이,250,100000,50,1500,246,blitzway;spiderman;figure,0,lottemart-com-toysrus;domeggook-com;ownerclan-com
+figures-collectibles,2,팝마트 몰리 피규어 블라인드 박스,Pop Mart Molly Figure Blind Box,팝마트,15,6000,55,100,246,popmart;molly;blindbox,0,dometopia-com;sellmoa-com
+figures-collectibles,3,피규어프레소 애니메이션 캐릭터 피규어,Figurepresso Anime Character Figure,피규어프레소,40,16000,50,300,246,animefigure;figurepresso;collectible,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+figures-collectibles,4,코코미카 K-POP 아이돌 인형,Cocomika K-POP Idol Doll,코코미카,30,12000,55,200,246,kpopdoll;cocomika;idolmerch,0,lottemart-com-toysrus;domeggook-com;ownerclan-com
+figures-collectibles,5,히어로타임 마블 코믹스 스태츄,Hero Time Marvel Comics Statue,히어로타임,100,40000,50,800,246,marvel;statue;herotime,0,dometopia-com;sellmoa-com
+figures-collectibles,6,애니플러스 애니메이션 굿즈 세트,Aniplus Anime Goods Set,애니플러스,25,10000,55,150,246,aniplus;animegoods;merchandise,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+figures-collectibles,7,건담베이스 한정판 건프라 모델 키트,Gundam Base Limited Gunpla Model Kit,건담베이스,80,32000,50,600,246,gundam;gunpla;modelkit,0,lottemart-com-toysrus;domeggook-com;ownerclan-com
+figures-collectibles,8,토이마루 캐릭터 미니 피규어,Toymaru Character Mini Figure,토이마루,10,4000,60,50,246,minifigure;toymaru;character,0,dometopia-com;sellmoa-com
+figures-collectibles,9,피규어팜 영화 캐릭터 액션 피규어,Figure Farm Movie Character Action Figure,피규어팜,60,24000,50,400,246,actionfigure;moviecharacter;figurefarm,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+figures-collectibles,10,논노21 게임 캐릭터 넨도로이드,Nonno21 Game Character Nendoroid,논노21,55,22000,50,250,246,nendoroid;gamecharacter;nonno21,0,lottemart-com-toysrus;domeggook-com;ownerclan-com
+figures-collectibles,11,쿠키하우스 봉제 인형 컬렉션,Cookie House Plush Doll Collection,쿠키하우스,20,8000,60,150,246,plushdoll;cookiehouse;softtoy,0,dometopia-com;sellmoa-com
+figures-collectibles,12,매니아하우스 한정판 스케일 피규어,Mania House Limited Scale Figure,매니아하우스,120,48000,50,1000,246,scalefigure;limitededition;maniahouse,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+figures-collectibles,13,오라오라 아트토이 컬렉션,Oraora Art Toy Collection,오라오라,35,14000,55,200,246,arttoy;oraora;designer toy,0,lottemart-com-toysrus;domeggook-com;ownerclan-com
+figures-collectibles,14,텐바이텐 캐릭터 미니어처 세트,10x10 Character Miniature Set,텐바이텐,18,7200,60,80,246,miniature;character;10x10,0,dometopia-com;sellmoa-com
+figures-collectibles,15,하비팩토리 프라모델 도색 도구 세트,Hobby Factory Plastic Model Painting Tool Set,하비팩토리,45,18000,50,300,246,plamodel;paintingtools;hobby,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+figures-collectibles,16,한국 애니메이션 캐릭터 피규어,Korean Animation Character Figure,피규어프레소,30,12000,55,200,246,koreananime;characterfigure;collectible,0,lottemart-com-toysrus;domeggook-com;ownerclan-com
+figures-collectibles,17,K-POP 아이돌 스탠딩 피규어,K-POP Idol Standing Figure,코코미카,25,10000,55,150,246,kpopfigure;idolmerch;standingfigure,0,dometopia-com;sellmoa-com
+figures-collectibles,18,한국 전통 의상 인형,Korean Traditional Costume Doll,토이마루,35,14000,55,250,246,koreandoll;hanbok;traditional,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+figures-collectibles,19,한국 웹툰 캐릭터 미니 피규어,Korean Webtoon Character Mini Figure,팝마트,12,4800,60,60,246,webtoon;minifigure;korean,0,lottemart-com-toysrus;domeggook-com;ownerclan-com
+figures-collectibles,20,한국 게임 캐릭터 액션 피규어,Korean Game Character Action Figure,피규어팜,50,20000,50,350,246,gamefigure;koreangame;actionfigure,0,dometopia-com;sellmoa-com
+figures-collectibles,21,한국 영화 캐릭터 스태츄,Korean Movie Character Statue,블리츠웨이,180,72000,50,1200,246,koreanmovie;statue;collectible,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+figures-collectibles,22,한국 드라마 캐릭터 인형,Korean Drama Character Doll,쿠키하우스,28,11000,55,180,246,koreandrama;doll;character,0,lottemart-com-toysrus;domeggook-com;ownerclan-com
+figures-collectibles,23,한국 역사 인물 피규어,Korean Historical Figure Figurine,히어로타임,40,16000,50,250,246,koreanhistory;figure;historical,0,dometopia-com;sellmoa-com
+figures-collectibles,24,한국 전통 신화 캐릭터 피규어,Korean Mythology Character Figure,오라오라,32,13000,52,220,246,koreanmythology;figure;traditional,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+figures-collectibles,25,한국 동물 캐릭터 피규어,Korean Animal Character Figure,텐바이텐,15,6000,55,70,246,koreananimal;character;figure,0,lottemart-com-toysrus;domeggook-com;ownerclan-com
+figures-collectibles,26,한국 건축물 미니어처,Korean Architecture Miniature,하비팩토리,25,10000,55,180,246,koreanarchitecture;miniature;model,0,dometopia-com;sellmoa-com
+figures-collectibles,27,한국 음식 미니어처 세트,Korean Food Miniature Set,애니플러스,20,8000,60,100,246,koreanfood;miniature;foodmodel,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+figures-collectibles,28,한국 스포츠 스타 피규어,Korean Sports Star Figure,논노21,45,18000,50,300,246,koreansports;figure;athlete,0,lottemart-com-toysrus;domeggook-com;ownerclan-com
+figures-collectibles,29,한국 아이돌 굿즈 피규어,Korean Idol Goods Figure,매니아하우스,30,12000,55,150,246,koreanidol;goods;figure,0,dometopia-com;sellmoa-com
+figures-collectibles,30,한국 캐릭터 아트토이,Korean Character Art Toy,팝마트,28,11000,55,180,246,koreancharacter;arttoy;designer,0,domemae-com;onchannel-co-kr;biz-wemakeprice-com
+lego-blocks,1,레고 시티 경찰차,LEGO City Police Car,레고코리아,25.99,12000,53,250,17201,lego city;police car;building blocks,0,domeggook-com;ownerclan-com;lottemart-com-toysrus
+lego-blocks,2,옥스포드 블록 타운 시리즈,Oxford Block Town Series,옥스포드,35,18000,48,400,17201,oxford blocks;korean toy;building set,0,domeggook-com;dometopia-com;lottemart-com-toysrus
+lego-blocks,3,코리아보드게임즈 루미큐브 클래식,Korea Boardgames Rummikub Classic,코리아보드게임즈,30,15000,50,500,17201,rummikub;board game;korean game,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+lego-blocks,4,아이코닉스 뽀로로 코딩 블록,Iconix Pororo Coding Blocks,아이코닉스,45,22000,51,450,17201,pororo toy;coding blocks;korean character,0,domeggook-com;sellmoa-com;onchannel-co-kr
+lego-blocks,5,지나월드 아기상어 블록,Ginaworld Baby Shark Blocks,지나월드,28,13000,53,350,17201,baby shark;korean blocks;toddler toy,0,domeggook-com;domemae-com;lottemart-com-toysrus
+lego-blocks,6,토이트론 실바니안 패밀리,Toytron Sylvanian Families,토이트론,55,28000,49,500,17201,sylvanian families;korean dollhouse;toy figures,0,domeggook-com;ownerclan-com;gmarket-co-kr
+lego-blocks,7,영실업 시크릿쥬쥬 블록,Youngtoys Secret Jouju Blocks,영실업,38,19000,50,420,17201,secret jouju;korean girl toy;building set,0,domeggook-com;dometopia-com;b2b-coupang-com
+lego-blocks,8,미미월드 미미 인형의 집,Mimiworld Mimi Dollhouse,미미월드,60,30000,50,500,17201,mimi doll;korean dollhouse;girl toy,0,domeggook-com;ownerclan-com;lottemart-com-toysrus
+lego-blocks,9,클릭스 베이직 세트,Clics Basic Set,클릭스,22,10000,55,300,17201,clics blocks;educational toy;korean toy,0,domeggook-com;domemae-com;biz-wemakeprice-com
+lego-blocks,10,몰펀 주니어 세트,Morphun Junior Set,몰펀,32,15000,53,380,17201,morphun blocks;creative toy;korean educational,0,domeggook-com;sellmoa-com;onchannel-co-kr
+lego-blocks,11,맥포머스 브레인 마스터,Magformers Brain Master,맥포머스,80,40000,50,500,17201,magformers;magnetic blocks;educational toy,0,domeggook-com;ownerclan-com;lottemart-com-toysrus
+lego-blocks,12,블록코 동물 블록 세트,Blocko Animal Block Set,블록코,20,9000,55,280,17201,blocko;animal blocks;korean toy,0,domeggook-com;dometopia-com;domemae-com
+lego-blocks,13,스콜라스 3D 퍼즐,Scholas 3D Puzzle,스콜라스,15,7000,53,200,17201,3d puzzle;korean puzzle;educational toy,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+lego-blocks,14,플레이팩토 수학 블록,Playfacto Math Blocks,플레이팩토,40,20000,50,480,17201,math blocks;playfacto;korean educational,0,domeggook-com;sellmoa-com;onchannel-co-kr
+lego-blocks,15,로보티즈 로봇 키트,Robotis Robot Kit,로보티즈,90,45000,50,500,17201,robot kit;robotis;korean robotics,0,domeggook-com;ownerclan-com;gmarket-co-kr
+lego-blocks,16,레고 프렌즈 하트레이크 시티,LEGO Friends Heartlake City,레고코리아,49.99,25000,50,480,17201,lego friends;heartlake city;girl toys,0,domeggook-com;lottemart-com-toysrus;b2b-coupang-com
+lego-blocks,17,옥스포드 밀리터리 블록,Oxford Military Blocks,옥스포드,42,21000,50,450,17201,oxford military;army blocks;korean toy,0,domeggook-com;dometopia-com;domemae-com
+lego-blocks,18,코리아보드게임즈 보드게임,Korea Boardgames Board Game,코리아보드게임즈,28,14000,50,380,17201,korean boardgame;family game;strategy game,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+lego-blocks,19,아이코닉스 타요 주차장 놀이,Iconix Tayo Parking Lot Play Set,아이코닉스,39,19500,50,400,17201,tayo toy;parking lot;korean character,0,domeggook-com;sellmoa-com;onchannel-co-kr
+lego-blocks,20,지나월드 핑크퐁 사운드 블록,Ginaworld Pinkfong Sound Blocks,지나월드,33,16500,50,350,17201,pinkfong toy;sound blocks;korean toddler,0,domeggook-com;domemae-com;lottemart-com-toysrus
+lego-blocks,21,토이트론 아쿠아비즈,Toytron Aquabeads,토이트론,25,12500,50,280,17201,aquabeads;craft kit;korean toy,0,domeggook-com;ownerclan-com;gmarket-co-kr
+lego-blocks,22,영실업 콩순이 인형,Youngtoys Kongsuni Doll,영실업,30,15000,50,300,17201,kongsuni doll;korean girl toy;talking doll,0,domeggook-com;dometopia-com;b2b-coupang-com
+lego-blocks,23,미미월드 리틀미미,Mimiworld Little Mimi,미미월드,18,8000,55,150,17201,little mimi;korean doll;mini doll,0,domeggook-com;ownerclan-com;lottemart-com-toysrus
+lego-blocks,24,클릭스 건설 블록,Clics Construction Blocks,클릭스,27,12000,56,320,17201,clics;construction toy;building blocks,0,domeggook-com;domemae-com;biz-wemakeprice-com
+lego-blocks,25,몰펀 창의력 블록,Morphun Creative Blocks,몰펀,35,17000,51,400,17201,morphun;creative toy;educational blocks,0,domeggook-com;sellmoa-com;onchannel-co-kr
+lego-blocks,26,맥포머스 다이내믹 휠,Magformers Dynamic Wheel,맥포머스,65,32000,51,480,17201,magformers;dynamic wheel;magnetic toy,0,domeggook-com;ownerclan-com;lottemart-com-toysrus
+lego-blocks,27,블록코 캐릭터 블록,Blocko Character Blocks,블록코,23,10000,57,250,17201,blocko;character toy;korean blocks,0,domeggook-com;dometopia-com;domemae-com
+lego-blocks,28,스콜라스 건축물 모형,Scholas Architectural Model,스콜라스,17,7500,56,220,17201,architectural model;korean puzzle;3d building,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+lego-blocks,29,플레이팩토 코딩 로봇,Playfacto Coding Robot,플레이팩토,50,25000,50,400,17201,coding robot;playfacto;educational robot,0,domeggook-com;sellmoa-com;onchannel-co-kr
+lego-blocks,30,로보티즈 스마트 로봇,Robotis Smart Robot,로보티즈,120,60000,50,500,17201,smart robot;robotis;korean educational,0,domeggook-com;ownerclan-com;gmarket-co-kr
+drones,1,DJI 미니 3 프로 드론,DJI Mini 3 Pro Drone,DJI (코리아),750,380000,49,400,179697,dji mini;camera drone;folding drone,0,domeggook-com;ownerclan-com;helsel-co-kr
+drones,2,바이로봇 드론파이터,Byrobot Drone Fighter,바이로봇,120,60000,50,250,179697,byrobot;drone fighter;mini drone,0,domeggook-com;dometopia-com;domemae-com
+drones,3,유비파이 교육용 드론,Ubifly Educational Drone,유비파이,80,40000,50,180,179697,educational drone;ubifly;beginner drone,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+drones,4,파블로항공 배송 드론,Pablo Air Delivery Drone,파블로항공,1500,750000,50,500,179697,delivery drone;pablo air;commercial drone,0,domeggook-com;sellmoa-com;onchannel-co-kr
+drones,5,두산모빌리티이노베이션 수소 드론,Doosan Mobility Innovation Hydrogen Drone,두산모빌리티이노베이션,2500,1250000,50,500,179697,hydrogen drone;doosan drone;long endurance,0,domeggook-com;helsel-co-kr;gmarket-co-kr
+drones,6,네온테크 산업용 드론,Neontech Industrial Drone,네온테크,1800,900000,50,500,179697,industrial drone;neontech;survey drone,0,domeggook-com;ownerclan-com;b2b-coupang-com
+drones,7,한빛드론 레이싱 드론,Hanbit Drone Racing Drone,한빛드론,300,150000,50,300,179697,racing drone;hanbit drone;fpv drone,0,domeggook-com;helsel-co-kr;domemae-com
+drones,8,헬셀 입문용 드론,Helsel Beginner Drone,헬셀,70,35000,50,150,179697,beginner drone;helsel;toy drone,0,domeggook-com;dometopia-com;helsel-co-kr
+drones,9,피씨디렉트 촬영용 드론,PCDirect Photography Drone,피씨디렉트,500,250000,50,450,179697,photography drone;pcdirect;4k drone,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+drones,10,아스트로엑스 미니 드론,AstroX Mini Drone,아스트로엑스,60,30000,50,100,179697,mini drone;astrox;indoor drone,0,domeggook-com;sellmoa-com;domemae-com
+drones,11,드론월드 어린이 드론,Drone World Kids Drone,드론월드,45,20000,55,80,179697,kids drone;drone world;toy drone,0,domeggook-com;onchannel-co-kr;gmarket-co-kr
+drones,12,엑스드론 농업용 드론,X-Drone Agricultural Drone,엑스드론,2000,1000000,50,500,179697,agricultural drone;x-drone;farming drone,0,domeggook-com;helsel-co-kr;b2b-coupang-com
+drones,13,유콘시스템 정찰 드론,UCON System Surveillance Drone,유콘시스템,1800,900000,50,500,179697,surveillance drone;ucon system;military drone,0,domeggook-com;ownerclan-com;domemae-com
+drones,14,숨비 해양 드론,Soombi Marine Drone,숨비,2200,1100000,50,500,179697,marine drone;soombi;underwater drone,-2,domeggook-com;dometopia-com;biz-wemakeprice-com
+drones,15,케바드론 교육용 드론 키트,Kevadron Educational Drone Kit,케바드론,95,45000,53,200,179697,drone kit;kevadron;stem toy,0,domeggook-com;sellmoa-com;onchannel-co-kr
+drones,16,DJI 매빅 에어 2,DJI Mavic Air 2,DJI (코리아),650,320000,51,450,179697,dji mavic;air 2;camera drone,0,domeggook-com;ownerclan-com;helsel-co-kr
+drones,17,바이로봇 드론 레이서,Byrobot Drone Racer,바이로봇,150,75000,50,280,179697,drone racer;byrobot;fpv drone,0,domeggook-com;dometopia-com;domemae-com
+drones,18,유비파이 코딩 드론,Ubifly Coding Drone,유비파이,100,50000,50,200,179697,coding drone;ubifly;stem education,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+drones,19,파블로항공 군집 드론,Pablo Air Swarm Drone,파블로항공,3000,1500000,50,500,179697,swarm drone;pablo air;drone show,0,domeggook-com;sellmoa-com;onchannel-co-kr
+drones,20,두산모빌리티이노베이션 산업용 수소 드론,Doosan Mobility Innovation Industrial Hydrogen Drone,두산모빌리티이노베이션,2800,1400000,50,500,179697,industrial hydrogen;doosan drone;long flight,0,domeggook-com;helsel-co-kr;gmarket-co-kr
+drones,21,네온테크 건설 현장 드론,Neontech Construction Site Drone,네온테크,1900,950000,50,500,179697,construction drone;neontech;site monitoring,0,domeggook-com;ownerclan-com;b2b-coupang-com
+drones,22,한빛드론 FPV 고글,Hanbit Drone FPV Goggles,한빛드론,200,100000,50,300,179697,fpv goggles;drone accessory;racing drone,0,domeggook-com;helsel-co-kr;domemae-com
+drones,23,헬셀 드론 배터리,Helsel Drone Battery,헬셀,40,20000,50,100,179697,drone battery;helsel;drone parts,0,domeggook-com;dometopia-com;helsel-co-kr
+drones,24,피씨디렉트 드론 컨트롤러,PCDirect Drone Controller,피씨디렉트,180,90000,50,250,179697,drone controller;pcdirect;remote control,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+drones,25,아스트로엑스 드론 프로펠러,AstroX Drone Propeller,아스트로엑스,15,7000,53,30,179697,drone propeller;astrox;drone parts,0,domeggook-com;sellmoa-com;domemae-com
+drones,26,드론월드 드론 가방,Drone World Drone Bag,드론월드,50,25000,50,350,179697,drone bag;drone case;drone accessory,0,domeggook-com;onchannel-co-kr;gmarket-co-kr
+drones,27,엑스드론 방제 드론,X-Drone Pest Control Drone,엑스드론,2500,1250000,50,500,179697,pest control drone;x-drone;agricultural drone,0,domeggook-com;helsel-co-kr;b2b-coupang-com
+drones,28,유콘시스템 재난 구조 드론,UCON System Disaster Relief Drone,유콘시스템,2000,1000000,50,500,179697,disaster drone;ucon system;rescue drone,0,domeggook-com;ownerclan-com;domemae-com
+drones,29,숨비 수중 드론,Soombi Underwater Drone,숨비,1500,750000,50,500,179697,underwater drone;soombi;marine exploration,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+drones,30,케바드론 드론 부품 세트,Kevadron Drone Parts Set,케바드론,70,35000,50,150,179697,drone parts;kevadron;diy drone,0,domeggook-com;sellmoa-com;onchannel-co-kr
+k-fashion,1,무신사 스탠다드 슬랙스,Musinsa Standard Slacks,무신사,45,22000,51,350,15724,korean fashion;musinsa;mens slacks,0,domeggook-com;ownerclan-com;sinsangmarket-kr
+k-fashion,2,W컨셉 여성 블라우스,W Concept Women's Blouse,W컨셉,60,30000,50,250,15724,w concept;korean blouse;womens fashion,0,domeggook-com;dometopia-com;linkshops-com
+k-fashion,3,29CM 디자이너 티셔츠,29CM Designer T-shirt,29CM,55,28000,49,200,15724,29cm;korean designer;graphic tee,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+k-fashion,4,크림 (KREAM) 한정판 스니커즈,KREAM Limited Edition Sneakers,크림 (KREAM),200,100000,50,500,15724,kream;limited sneakers;korean resell,0,domeggook-com;sellmoa-com;b2b-coupang-com
+k-fashion,5,스타일난다 립스틱,Stylenanda Lipstick,스타일난다,20,9000,55,50,15724,stylenanda;korean lipstick;3ce,0,domeggook-com;domemae-com;onchannel-co-kr
+k-fashion,6,앤더슨벨 유니섹스 후드티,Andersson Bell Unisex Hoodie,앤더슨벨,90,45000,50,400,15724,andersson bell;korean streetwear;unisex hoodie,0,domeggook-com;ownerclan-com;sinsangmarket-kr
+k-fashion,7,아더에러 맨투맨,ADER ERROR Sweatshirt,아더에러,150,75000,50,380,15724,ader error;korean fashion;designer sweatshirt,0,domeggook-com;dometopia-com;linkshops-com
+k-fashion,8,젠틀몬스터 선글라스,Gentle Monster Sunglasses,젠틀몬스터,250,120000,52,150,15724,gentle monster;korean sunglasses;designer eyewear,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+k-fashion,9,커버낫 로고 티셔츠,Covernat Logo T-shirt,커버낫,35,17000,51,180,15724,covernat;korean streetwear;logo tee,0,domeggook-com;sellmoa-com;b2b-coupang-com
+k-fashion,10,마르디 메크르디 플라워 티셔츠,Mardi Mercredi Flower T-shirt,마르디 메크르디,70,35000,50,220,15724,mardi mercredi;korean fashion;flower tee,0,domeggook-com;domemae-com;onchannel-co-kr
+k-fashion,11,thisisneverthat 후드티,thisisneverthat Hoodie,thisisneverthat,85,42000,51,400,15724,thisisneverthat;korean streetwear;hooded sweatshirt,-6,domeggook-com;ownerclan-com;sinsangmarket-kr
+k-fashion,12,LMC 로고 맨투맨,LMC Logo Sweatshirt,LMC,75,37000,51,350,15724,lmc;korean fashion;logo sweatshirt,-4,domeggook-com;dometopia-com;linkshops-com
+k-fashion,13,솔드아웃 한정판 의류,Soldout Limited Edition Apparel,솔드아웃,180,90000,50,450,15724,soldout;korean resell;limited apparel,0,domeggook-com;sellmoa-com;b2b-coupang-com
+k-fashion,14,코드그라피 조거 팬츠,CodeGraphy Jogger Pants,코드그라피,50,25000,50,300,15724,codegraphy;korean joggers;streetwear pants,0,domeggook-com;domemae-com;onchannel-co-kr
+k-fashion,15,예일 로고 볼캡,Yale Logo Ball Cap,예일,30,14000,53,100,15724,yale cap;korean fashion;logo hat,0,domeggook-com;ownerclan-com;sinsangmarket-kr
+k-fashion,16,무신사 스탠다드 데님 팬츠,Musinsa Standard Denim Pants,무신사,55,27000,51,450,15724,musinsa denim;korean jeans;mens fashion,0,domeggook-com;ownerclan-com;sinsangmarket-kr
+k-fashion,17,W컨셉 여성 원피스,W Concept Women's Dress,W컨셉,70,35000,50,300,15724,w concept dress;korean dress;womens apparel,0,domeggook-com;dometopia-com;linkshops-com
+k-fashion,18,29CM 에코백,29CM Eco Bag,29CM,25,12000,52,150,15724,29cm bag;korean eco bag;canvas tote,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+k-fashion,19,크림 (KREAM) 한정판 의류,KREAM Limited Edition Apparel,크림 (KREAM),180,90000,50,400,15724,kream apparel;limited fashion;korean resell,0,domeggook-com;sellmoa-com;b2b-coupang-com
+k-fashion,20,스타일난다 아이섀도우 팔레트,Stylenanda Eyeshadow Palette,스타일난다,30,14000,53,80,15724,stylenanda;korean eyeshadow;3ce makeup,0,domeggook-com;domemae-com;onchannel-co-kr
+k-fashion,21,앤더슨벨 니트 스웨터,Andersson Bell Knit Sweater,앤더슨벨,110,55000,50,420,15724,andersson bell;korean knitwear;designer sweater,0,domeggook-com;ownerclan-com;sinsangmarket-kr
+k-fashion,22,아더에러 볼캡,ADER ERROR Ball Cap,아더에러,80,40000,50,120,15724,ader error cap;korean fashion;designer hat,0,domeggook-com;dometopia-com;linkshops-com
+k-fashion,23,젠틀몬스터 안경테,Gentle Monster Eyeglass Frames,젠틀몬스터,200,100000,50,100,15724,gentle monster;korean eyewear;designer frames,0,domeggook-com;ownerclan-com;biz-wemakeprice-com
+k-fashion,24,커버낫 백팩,Covernat Backpack,커버낫,60,30000,50,480,15724,covernat bag;korean backpack;streetwear accessory,0,domeggook-com;sellmoa-com;b2b-coupang-com
+k-fashion,25,마르디 메크르디 스웨트셔츠,Mardi Mercredi Sweatshirt,마르디 메크르디,95,47000,51,380,15724,mardi mercredi;korean sweatshirt;flower design,0,domeggook-com;domemae-com;onchannel-co-kr
+k-fashion,26,thisisneverthat 반팔 티셔츠,thisisneverthat Short Sleeve T-shirt,thisisneverthat,40,20000,50,180,15724,thisisneverthat tee;korean streetwear;graphic t-shirt,0,domeggook-com;ownerclan-com;sinsangmarket-kr
+k-fashion,27,LMC 반팔 티셔츠,LMC Short Sleeve T-shirt,LMC,38,19000,50,170,15724,lmc tee;korean fashion;logo t-shirt,-8,domeggook-com;dometopia-com;linkshops-com
+k-fashion,28,솔드아웃 한정판 스니커즈,Soldout Limited Edition Sneakers,솔드아웃,220,110000,50,500,15724,soldout sneakers;korean resell;rare shoes,0,domeggook-com;sellmoa-com;b2b-coupang-com
+k-fashion,29,코드그라피 후드티,CodeGraphy Hoodie,코드그라피,65,32000,51,400,15724,codegraphy hoodie;korean streetwear;oversized hoodie,0,domeggook-com;domemae-com;onchannel-co-kr
+k-fashion,30,예일 로고 맨투맨,Yale Logo Sweatshirt,예일,50,25000,50,350,15724,yale sweatshirt;korean fashion;logo crewneck,0,domeggook-com;ownerclan-com;sinsangmarket-kr
+inner-beauty,1,정관장 홍삼정 에브리타임,Cheong Kwan Jang Red Ginseng Extract Everytime,정관장,70,35000,50,200,183484,red ginseng;cheong kwan jang;korean supplement,3,domeggook-com;ownerclan-com;hfoodmall-com
+inner-beauty,2,뉴트리원 루테인 지아잔틴,Nutrione Lutein Zeaxanthin,뉴트리원,35,17000,51,100,183484,lutein;nutrione;eye health,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+inner-beauty,3,종근당건강 락토핏 생유산균 골드,Chong Kun Dang Health Lacto-Fit Probiotics Gold,종근당건강,40,20000,50,150,183484,probiotics;lacto-fit;gut health,-1,domeggook-com;ownerclan-com;b2b-coupang-com
+inner-beauty,4,에버콜라겐 인앤업 플러스,Evercollagen In&Up Plus,에버콜라겐,50,25000,50,180,183484,collagen;evercollagen;skin beauty,7,domeggook-com;sellmoa-com;onchannel-co-kr
+inner-beauty,5,바이탈뷰티 메타그린 슬림,Vitalbeautie Metagreen Slim,바이탈뷰티,60,30000,50,120,183484,metagreen;vitalbeautie;diet supplement,0,domeggook-com;domemae-com;gmarket-co-kr
+inner-beauty,6,세노비스 트리플러스,Cenovis Triplus,세노비스,45,22000,51,150,183484,multivitamin;cenovis;daily supplement,0,domeggook-com;ownerclan-com;hfoodmall-com
+inner-beauty,7,grn+ 초록이 분홍이,grn+ Green & Pink Diet,grn+,55,27000,51,200,183484,grn plus;diet pills;weight loss,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+inner-beauty,8,덴프스 덴마크 유산균 이야기,Denps Denmark Probiotics Story,덴프스,48,24000,50,160,183484,denps;danish probiotics;gut health,0,domeggook-com;ownerclan-com;b2b-coupang-com
+inner-beauty,9,비비랩 저분자 콜라겐,BB Lab Low Molecular Collagen,비비랩,30,15000,50,100,183484,bb lab;collagen powder;korean beauty,-8,domeggook-com;sellmoa-com;onchannel-co-kr
+inner-beauty,10,닥터린 퓨어 오메가3,Dr. Lynn Pure Omega-3,닥터린,38,19000,50,120,183484,omega 3;dr lynn;fish oil,0,domeggook-com;domemae-com;gmarket-co-kr
+inner-beauty,11,푸드올로지 콜레올로지 컷,Foodology Coleology Cut,푸드올로지,42,21000,50,150,183484,foodology;coleology;diet supplement,0,domeggook-com;ownerclan-com;hfoodmall-com
+inner-beauty,12,뉴오리진 이너플라,New Origin Inner Flora,뉴오리진,65,32000,51,180,183484,inner flora;new origin;womens health,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+inner-beauty,13,칼로바이 다이어트 쉐이크,Calobye Diet Shake,칼로바이,30,15000,50,250,183484,calobye;diet shake;meal replacement,0,domeggook-com;ownerclan-com;b2b-coupang-com
+inner-beauty,14,오쏘몰 이뮨,Orthomol Immun,오쏘몰,90,45000,50,300,183484,orthomol;immun;multivitamin liquid,0,domeggook-com;sellmoa-com;onchannel-co-kr
+inner-beauty,15,고려은단 비타민C 1000,Korea Eundan Vitamin C 1000,고려은단,20,9000,55,80,183484,vitamin c;korea eundan;immune support,-10,domeggook-com;domemae-com;gmarket-co-kr
+inner-beauty,16,정관장 홍삼원,Cheong Kwan Jang Hongsamwon,정관장,55,27000,51,250,183484,red ginseng drink;cheong kwan jang;energy drink,0,domeggook-com;ownerclan-com;hfoodmall-com
+inner-beauty,17,뉴트리원 비타민 D,Nutrione Vitamin D,뉴트리원,25,12000,52,80,183484,vitamin d;nutrione;bone health,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+inner-beauty,18,종근당건강 아쿠아셀 히알루론산,Chong Kun Dang Health Aquacell Hyaluronic Acid,종근당건강,38,19000,50,100,183484,hyaluronic acid;chong kun dang;skin hydration,0,domeggook-com;ownerclan-com;b2b-coupang-com
+inner-beauty,19,에버콜라겐 타임,Evercollagen Time,에버콜라겐,45,22000,51,150,183484,collagen stick;evercollagen;anti-aging,0,domeggook-com;sellmoa-com;onchannel-co-kr
+inner-beauty,20,바이탈뷰티 슈퍼콜라겐,Vitalbeautie Super Collagen,바이탈뷰티,70,35000,50,200,183484,super collagen;vitalbeautie;skin elasticity,0,domeggook-com;domemae-com;gmarket-co-kr
+inner-beauty,21,세노비스 프로바이오틱스,Cenovis Probiotics,세노비스,30,15000,50,100,183484,probiotics;cenovis;digestive health,0,domeggook-com;ownerclan-com;hfoodmall-com
+inner-beauty,22,grn+ 가르시니아,grn+ Garcinia,grn+,35,17000,51,120,183484,garcinia;grn plus;fat burner,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+inner-beauty,23,덴프스 비타민 B군,Denps Vitamin B Complex,덴프스,28,14000,50,90,183484,vitamin b;denps;energy supplement,0,domeggook-com;ownerclan-com;b2b-coupang-com
+inner-beauty,24,비비랩 유산균,BB Lab Probiotics,비비랩,25,12000,52,80,183484,probiotics;bb lab;korean health,0,domeggook-com;sellmoa-com;onchannel-co-kr
+inner-beauty,25,닥터린 밀크씨슬,Dr. Lynn Milk Thistle,닥터린,32,16000,50,100,183484,milk thistle;dr lynn;liver health,0,domeggook-com;domemae-com;gmarket-co-kr
+inner-beauty,26,푸드올로지 맨올로지 컷,Foodology Manology Cut,푸드올로지,48,24000,50,160,183484,manology;foodology;mens diet,0,domeggook-com;ownerclan-com;hfoodmall-com
+inner-beauty,27,뉴오리진 멀티비타민,New Origin Multivitamin,뉴오리진,55,27000,51,180,183484,multivitamin;new origin;daily health,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+inner-beauty,28,칼로바이 프로틴,Calobye Protein,칼로바이,35,17000,51,300,183484,protein powder;calobye;fitness supplement,0,domeggook-com;ownerclan-com;b2b-coupang-com
+inner-beauty,29,오쏘몰 바이탈 F,Orthomol Vital F,오쏘몰,80,40000,50,280,183484,orthomol;vital f;womens multivitamin,0,domeggook-com;sellmoa-com;onchannel-co-kr
+inner-beauty,30,고려은단 메가도스 비타민C,Korea Eundan Megadose Vitamin C,고려은단,28,13000,54,100,183484,megadose vitamin c;korea eundan;high strength,0,domeggook-com;domemae-com;gmarket-co-kr
+character-goods,1,카카오프렌즈 라이언 인형,Kakao Friends Ryan Plush Doll,카카오프렌즈,30,15000,50,200,18460,kakao friends;ryan doll;korean character,0,domeggook-com;ownerclan-com;1000za-kr
+character-goods,2,라인프렌즈 브라운 에어팟 케이스,Line Friends Brown Airpods Case,라인프렌즈,20,9000,55,50,18460,line friends;brown case;airpods cover,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+character-goods,3,BT21 타타 쿠션,BT21 Tata Cushion,BT21,35,17000,51,300,18460,bt21;tata cushion;kpop merch,0,domeggook-com;ownerclan-com;b2b-coupang-com
+character-goods,4,뽀로로 아기 변기,Pororo Baby Potty,뽀로로,40,20000,50,400,18460,pororo toy;baby potty;korean character,0,domeggook-com;sellmoa-com;onchannel-co-kr
+character-goods,5,핑크퐁 아기상어 사운드북,Pinkfong Baby Shark Sound Book,핑크퐁,25,12000,52,150,18460,pinkfong;baby shark;sound book,0,domeggook-com;domemae-com;gmarket-co-kr
+character-goods,6,타요 버스 장난감,Tayo Bus Toy,타요,22,10000,55,180,18460,tayo toy;bus toy;korean animation,0,domeggook-com;ownerclan-com;1000za-kr
+character-goods,7,아트박스 다이어리,Artbox Diary,아트박스,15,7000,53,100,18460,artbox;korean stationery;diary planner,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+character-goods,8,버터(BUTTER) 캐릭터 머그컵,BUTTER Character Mug Cup,버터(BUTTER),18,8000,56,250,18460,butter shop;korean mug;character cup,0,domeggook-com;ownerclan-com;b2b-coupang-com
+character-goods,9,텐바이텐 디자인 문구,10x10 Design Stationery,텐바이텐,12,5000,58,80,18460,10x10;korean stationery;design goods,0,domeggook-com;sellmoa-com;onchannel-co-kr
+character-goods,10,오버액션토끼 인형,Overaction Rabbit Plush Doll,오버액션토끼,28,13000,53,220,18460,overaction rabbit;korean plush;cute character,0,domeggook-com;domemae-com;gmarket-co-kr
+character-goods,11,최고심 스티커 팩,Choigosim Sticker Pack,최고심,10,4000,60,30,18460,choigosim;korean sticker;cute sticker,0,domeggook-com;ownerclan-com;1000za-kr
+character-goods,12,조구만 스튜디오 폰케이스,Joguman Studio Phone Case,조구만 스튜디오,25,11000,56,60,18460,joguman studio;korean phone case;designer case,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+character-goods,13,무직타이거 젤리 케이스,Muziktiger Jelly Case,무직타이거,20,9000,55,50,18460,muziktiger;korean phone case;tiger character,0,domeggook-com;ownerclan-com;b2b-coupang-com
+character-goods,14,네이버 웹툰 굿즈,Naver Webtoon Goods,네이버 웹툰,18,8000,56,100,18460,naver webtoon;korean webtoon;character merch,0,domeggook-com;sellmoa-com;onchannel-co-kr
+character-goods,15,젤리크루 스티커,Jellycrew Sticker,젤리크루,8,3000,62,20,18460,jellycrew;korean sticker;cute stationery,0,domeggook-com;domemae-com;gmarket-co-kr
+character-goods,16,카카오프렌즈 어피치 키링,Kakao Friends Apeach Keychain,카카오프렌즈,15,7000,53,40,18460,kakao friends;apeach keychain;korean character,0,domeggook-com;ownerclan-com;1000za-kr
+character-goods,17,라인프렌즈 샐리 파우치,Line Friends Sally Pouch,라인프렌즈,18,8000,56,80,18460,line friends;sally pouch;korean merch,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+character-goods,18,BT21 쿠키 인형,BT21 Cooky Plush Doll,BT21,32,16000,50,250,18460,bt21;cooky doll;kpop plush,0,domeggook-com;ownerclan-com;b2b-coupang-com
+character-goods,19,뽀로로 스티커북,Pororo Sticker Book,뽀로로,10,4000,60,50,18460,pororo sticker;kids activity;korean character,0,domeggook-com;sellmoa-com;onchannel-co-kr
+character-goods,20,핑크퐁 아기상어 인형,Pinkfong Baby Shark Plush Doll,핑크퐁,28,13000,53,200,18460,pinkfong;baby shark doll;korean plush,0,domeggook-com;domemae-com;gmarket-co-kr
+character-goods,21,타요 미니카 세트,Tayo Minicar Set,타요,30,15000,50,250,18460,tayo minicar;korean toy;car set,0,domeggook-com;ownerclan-com;1000za-kr
+character-goods,22,아트박스 캐릭터 볼펜,Artbox Character Ballpoint Pen,아트박스,8,3000,62,30,18460,artbox pen;korean stationery;cute pen,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+character-goods,23,버터(BUTTER) 캐릭터 양말,BUTTER Character Socks,버터(BUTTER),10,4000,60,40,18460,butter socks;korean socks;cute socks,0,domeggook-com;ownerclan-com;b2b-coupang-com
+character-goods,24,텐바이텐 일러스트 포스터,10x10 Illustration Poster,텐바이텐,15,7000,53,100,18460,10x10 poster;korean illustration;art print,0,domeggook-com;sellmoa-com;onchannel-co-kr
+character-goods,25,오버액션토끼 파우치,Overaction Rabbit Pouch,오버액션토끼,17,7500,56,70,18460,overaction rabbit;korean pouch;cute bag,0,domeggook-com;domemae-com;gmarket-co-kr
+character-goods,26,최고심 폰 그립톡,Choigosim Phone Griptok,최고심,12,5000,58,30,18460,choigosim;korean griptok;phone holder,0,domeggook-com;ownerclan-com;1000za-kr
+character-goods,27,조구만 스튜디오 에코백,Joguman Studio Eco Bag,조구만 스튜디오,28,13000,53,150,18460,joguman studio;korean eco bag;canvas tote,0,domeggook-com;dometopia-com;biz-wemakeprice-com
+character-goods,28,무직타이거 노트북 파우치,Muziktiger Laptop Pouch,무직타이거,35,17000,51,200,18460,muziktiger;laptop pouch;korean design,0,domeggook-com;ownerclan-com;b2b-coupang-com
+character-goods,29,네이버 웹툰 피규어,Naver Webtoon Figure,네이버 웹툰,25,12000,52,120,18460,naver webtoon;korean figure;character collectible,0,domeggook-com;sellmoa-com;onchannel-co-kr
+character-goods,30,젤리크루 키링,Jellycrew Keychain,젤리크루,10,4000,60,30,18460,jellycrew;korean keychain;cute accessory,0,domeggook-com;domemae-com;gmarket-co-kr
+k-food,1,농심 신라면 멀티팩,Nongshim Shin Ramyun Multi-pack,농심,15.99,6500,50,600,18361,korean ramen;shin ramyun;nongshim,0,domeggook-com;ownerclan-com;foodn-co-kr
+k-food,2,오리온 초코파이 정,Orion Choco Pie,오리온,12.5,4800,55,450,18362,korean snack;choco pie;orion,0,domeggook-com;supercat-co-kr;foodn-co-kr
+k-food,3,롯데웰푸드 빼빼로 아몬드,Lotte Pepero Almond,롯데웰푸드,9.99,3500,60,180,18362,pepero;korean cookie;lotte,0,ownerclan-com;dometopia-com;sjjang-co-kr
+k-food,4,삼양식품 불닭볶음면,Samyang Buldak Ramen,삼양식품,14.99,6000,52,550,18361,buldak;spicy ramen;samyang,0,domeggook-com;sellmoa-com;foodn-co-kr
+k-food,5,빙그레 바나나맛우유,Binggrae Banana Milk,빙그레,25,10000,45,1500,18363,korean milk;banana milk;binggrae,0,ownerclan-com;domemae-com;onchannel-co-kr
+k-food,6,오뚜기 진라면 매운맛,Ottogi Jin Ramen Spicy,오뚜기,13.99,5500,53,580,18361,jin ramen;ottogi;korean instant noodles,0,domeggook-com;supercat-co-kr;foodn-co-kr
+k-food,7,CJ제일제당 비비고 만두,CJ Bibigo Dumplings,CJ제일제당,29.99,12000,48,1000,18364,bibigo;korean dumplings;cj food,0,ownerclan-com;domemae-com;onchannel-co-kr
+k-food,8,팔도 비빔면,Paldo Bibim Men,팔도,12.99,5000,55,500,18361,bibim men;paldo;cold noodles,0,domeggook-com;sellmoa-com;sjjang-co-kr
+k-food,9,동원F&B 양반김,Dongwon Yangban Seaweed,동원F&B,18,7500,48,300,18365,korean seaweed;dongwon;gim,0,ownerclan-com;dometopia-com;foodn-co-kr
+k-food,10,청우식품 쫀득초코칩,Chungwoo Chewy Chocochip,청우식품,8.99,3200,60,200,18362,korean cookies;chewy chocochip;chungwoo,0,domeggook-com;supercat-co-kr;domemae-com
+k-food,11,크라운 버터와플,Crown Butter Waffle,크라운,10.5,4000,58,250,18362,korean waffle;crown snack;butter waffle,0,ownerclan-com;sellmoa-com;sjjang-co-kr
+k-food,12,해태 허니버터칩,Haitai Honey Butter Chip,해태,11.99,4500,57,150,18362,honey butter chip;korean potato chips;haitai,0,domeggook-com;dometopia-com;foodn-co-kr
+k-food,13,코스모스제과 왕소라형 과자,Cosmos Wang Sora Snack,코스모스제과,9.5,3800,55,300,18362,korean traditional snack;sora snack;cosmos,0,ownerclan-com;supercat-co-kr;domemae-com
+k-food,14,노브랜드 버터쿠키,No Brand Butter Cookies,노브랜드,10.99,4200,58,350,18362,no brand snack;korean cookies;butter cookies,0,domeggook-com;onchannel-co-kr;domewh-com
+k-food,15,마켓오 리얼 브라우니,Market O Real Brownie,마켓오,14,5500,55,280,18362,market o;korean brownie;real brownie,0,ownerclan-com;sellmoa-com;foodn-co-kr
+k-food,16,농심 새우깡,Nongshim Saewookkang,농심,8.5,3000,60,100,18362,shrimp crackers;korean snack;nongshim,0,domeggook-com;ownerclan-com;sjjang-co-kr
+k-food,17,오리온 포카칩,Orion Poca Chip,오리온,9,3300,58,120,18362,potato chips;korean snack;orion,0,dometopia-com;supercat-co-kr;foodn-co-kr
+k-food,18,롯데웰푸드 자일리톨 껌,Lotte Xylitol Gum,롯데웰푸드,7.5,2800,55,80,18366,xylitol gum;korean gum;lotte,0,domeggook-com;sellmoa-com;domemae-com
+k-food,19,삼양식품 까르보불닭볶음면,Samyang Carbo Buldak Ramen,삼양식품,16.99,7000,50,600,18361,carbo buldak;spicy noodles;samyang,0,ownerclan-com;foodn-co-kr;onchannel-co-kr
+k-food,20,빙그레 메로나 아이스크림,Binggrae Melona Ice Cream,빙그레,35,15000,40,2000,18363,melona;korean ice cream;binggrae,0,domeggook-com;domemae-com;domewh-com
+k-food,21,오뚜기 밥,Ottogi Cooked Rice,오뚜기,20,8000,45,1000,18364,korean instant rice;ottogi rice;cooked rice,0,ownerclan-com;supercat-co-kr;foodn-co-kr
+k-food,22,CJ제일제당 햇반,CJ Hetbahn Cooked Rice,CJ제일제당,22,9000,45,1100,18364,hetbahn;korean instant rice;cj food,0,domeggook-com;dometopia-com;onchannel-co-kr
+k-food,23,팔도 뽀로로 음료,Paldo Pororo Drink,팔도,15,6000,50,1200,18363,pororo drink;korean kids drink;paldo,0,ownerclan-com;sellmoa-com;sjjang-co-kr
+k-food,24,동원F&B 참치캔,Dongwon Tuna Can,동원F&B,19.99,8000,48,800,18364,korean tuna;dongwon tuna;canned food,0,domeggook-com;foodn-co-kr;domemae-com
+k-food,25,청우식품 찹쌀선과,Chungwoo Chapssal Seon-gwa,청우식품,11,4000,60,250,18362,korean rice snack;chapssal;chungwoo,0,ownerclan-com;supercat-co-kr;domewh-com
+k-food,26,크라운 마이쮸,Crown Mychew Candy,크라운,7.99,2800,60,150,18366,korean candy;mychew;crown,0,domeggook-com;dometopia-com;sjjang-co-kr
+k-food,27,해태 맛동산,Haitai Matdongsan,해태,10,3800,55,200,18362,korean traditional snack;matdongsan;haitai,0,ownerclan-com;sellmoa-com;foodn-co-kr
+k-food,28,코스모스제과 고구마형 과자,Cosmos Sweet Potato Snack,코스모스제과,9,3500,55,280,18362,sweet potato snack;korean snack;cosmos,0,domeggook-com;supercat-co-kr;onchannel-co-kr
+k-food,29,노브랜드 미니 쌀과자,No Brand Mini Rice Crackers,노브랜드,8.5,3000,60,150,18362,rice crackers;korean snack;no brand,0,ownerclan-com;domemae-com;domewh-com
+k-food,30,마켓오 초코 크래커,Market O Choco Cracker,마켓오,12,4500,55,200,18362,chocolate cracker;korean snack;market o,0,domeggook-com;dometopia-com;foodn-co-kr
+computer-parts,1,삼성전자 970 EVO Plus NVMe SSD 1TB,Samsung 970 EVO Plus NVMe SSD 1TB,삼성전자,99.99,45000,55,50,170075,nvme ssd;samsung ssd;1tb ssd,0,domeggook-com;compuzone-co-kr;icoda-co-kr
+computer-parts,2,SK하이닉스 Gold P31 NVMe SSD 1TB,SK Hynix Gold P31 NVMe SSD 1TB,SK하이닉스,95,42000,56,50,170075,sk hynix ssd;gold p31;nvme ssd,1,ownerclan-com;dometopia-com;compuzone-co-kr
+computer-parts,3,LG전자 울트라기어 게이밍 모니터 27인치,LG Ultragear Gaming Monitor 27 inch,LG전자,299.99,130000,56,4500,80053,lg monitor;gaming monitor;ultragear,0,domeggook-com;icoda-co-kr;onchannel-co-kr
+computer-parts,4,앱코 HACKER K660 기계식 키보드,ABKO HACKER K660 Mechanical Keyboard,앱코,79.99,35000,56,1200,170073,abko keyboard;mechanical keyboard;korean keyboard,4,ownerclan-com;sellmoa-com;compuzone-co-kr
+computer-parts,5,마이크로닉스 Classic II 750W 파워,Micronics Classic II 750W PSU,마이크로닉스,89.99,40000,55,2000,170076,power supply;micronics psu;750w power,0,domeggook-com;supercat-co-kr;icoda-co-kr
+computer-parts,6,잘만 CNPS10X OPTIMA II CPU 쿨러,Zalman CNPS10X OPTIMA II CPU Cooler,잘만,49.99,22000,56,800,170074,cpu cooler;zalman cooler;air cooler,-1,ownerclan-com;dometopia-com;compuzone-co-kr
+computer-parts,7,이엠텍 지포스 RTX 4070 그래픽카드,EMTEK GeForce RTX 4070 Graphics Card,이엠텍,699.99,300000,57,1500,27386,rtx 4070;emtek graphics card;gpu,0,domeggook-com;icoda-co-kr;onchannel-co-kr
+computer-parts,8,3RSYS L700 RGB 미들타워 케이스,3RSYS L700 RGB Mid-Tower Case,3RSYS,119.99,50000,58,7000,42012,pc case;3rsys case;rgb case,5,ownerclan-com;sellmoa-com;compuzone-co-kr
+computer-parts,9,레오폴드 FC750R PD 기계식 키보드,Leopold FC750R PD Mechanical Keyboard,레오폴드,149.99,65000,56,1000,170073,leopold keyboard;fc750r;mechanical keyboard,0,domeggook-com;supercat-co-kr;icoda-co-kr
+computer-parts,10,제닉스 TITAN G AIR 무선 게이밍 마우스,Xenics TITAN G AIR Wireless Gaming Mouse,제닉스,69.99,30000,57,200,170072,gaming mouse;xenics mouse;wireless mouse,0,ownerclan-com;dometopia-com;compuzone-co-kr
+computer-parts,11,한성컴퓨터 TFG ART 게이밍 헤드셋,Hansung Computer TFG ART Gaming Headset,한성컴퓨터,59.99,25000,58,400,170071,gaming headset;hansung headset;korean headset,0,domeggook-com;sellmoa-com;icoda-co-kr
+computer-parts,12,주연테크 캐리북 T10 게이밍 노트북,Jooyontech Carrybook T10 Gaming Laptop,주연테크,799.99,350000,56,2500,177,gaming laptop;jooyontech;korean laptop,0,ownerclan-com;onchannel-co-kr;domewh-com
+computer-parts,13,아이리버 블루투스 이어폰,IRIVER Bluetooth Earphones,아이리버,39.99,18000,55,100,112332,iriver earphones;bluetooth earbuds;korean audio,0,domeggook-com;supercat-co-kr;domemae-com
+computer-parts,14,갤럭시코리아 GALAX RTX 4060 그래픽카드,GALAX RTX 4060 Graphics Card,갤럭시코리아,499.99,220000,56,1000,27386,galax rtx;rtx 4060;graphics card,0,ownerclan-com;dometopia-com;icoda-co-kr
+computer-parts,15,디앤디컴 애즈락 B760M PRO RS 메인보드,DNDCOM ASRock B760M PRO RS Motherboard,디앤디컴,159.99,70000,56,1000,170078,asrock motherboard;b760m;dndcom,0,domeggook-com;compuzone-co-kr;onchannel-co-kr
+computer-parts,16,삼성전자 DDR5 16GB RAM,Samsung DDR5 16GB RAM,삼성전자,75,33000,56,30,170079,ddr5 ram;samsung ram;16gb memory,0,ownerclan-com;icoda-co-kr;domemae-com
+computer-parts,17,SK하이닉스 DDR4 8GB RAM,SK Hynix DDR4 8GB RAM,SK하이닉스,35,15000,57,30,170079,ddr4 ram;sk hynix memory;8gb ram,0,domeggook-com;supercat-co-kr;compuzone-co-kr
+computer-parts,18,LG전자 24인치 IPS 모니터,LG 24 inch IPS Monitor,LG전자,179.99,80000,55,3000,80053,lg monitor;ips monitor;24 inch monitor,0,ownerclan-com;dometopia-com;onchannel-co-kr
+computer-parts,19,앱코 게이밍 마우스패드,ABKO Gaming Mouse Pad,앱코,25,10000,60,300,170072,gaming mousepad;abko accessory;large mousepad,0,domeggook-com;sellmoa-com;icoda-co-kr
+computer-parts,20,마이크로닉스 게이밍 헤드셋 스탠드,Micronics Gaming Headset Stand,마이크로닉스,35,15000,57,250,170071,headset stand;gaming accessory;micronics,0,ownerclan-com;supercat-co-kr;compuzone-co-kr
+computer-parts,21,잘만 CPU 쿨러 서멀 그리스,Zalman CPU Cooler Thermal Grease,잘만,15,6000,60,50,170074,thermal paste;cpu cooling;zalman,0,domeggook-com;dometopia-com;domemae-com
+computer-parts,22,이엠텍 그래픽카드 지지대,EMTEK Graphics Card Holder,이엠텍,29.99,12000,60,150,27386,gpu holder;graphics card support;emtek,0,ownerclan-com;icoda-co-kr;onchannel-co-kr
+computer-parts,23,3RSYS 시스템 쿨러 120mm,3RSYS System Fan 120mm,3RSYS,19.99,8000,60,100,170074,pc fan;case fan;3rsys,0,domeggook-com;sellmoa-com;compuzone-co-kr
+computer-parts,24,레오폴드 키캡 세트,Leopold Keycap Set,레오폴드,45,20000,55,150,170073,keycaps;leopold keycaps;pbt keycaps,0,ownerclan-com;supercat-co-kr;icoda-co-kr
+computer-parts,25,제닉스 게이밍 의자,Xenics Gaming Chair,제닉스,250,110000,56,20000,170077,gaming chair;xenics chair;ergonomic chair,0,domeggook-com;dometopia-com;onchannel-co-kr
+computer-parts,26,한성컴퓨터 게이밍 마우스,Hansung Computer Gaming Mouse,한성컴퓨터,45,20000,55,180,170072,gaming mouse;hansung mouse;wired mouse,0,ownerclan-com;sellmoa-com;compuzone-co-kr
+computer-parts,27,주연테크 웹캠,Jooyontech Webcam,주연테크,30,12000,60,100,170071,webcam;jooyontech camera;hd webcam,0,domeggook-com;icoda-co-kr;domemae-com
+computer-parts,28,아이리버 USB 허브,IRIVER USB Hub,아이리버,20,8000,60,80,170071,usb hub;iriver accessory;multiport hub,0,ownerclan-com;supercat-co-kr;domewh-com
+computer-parts,29,갤럭시코리아 SSD 방열판,GALAX SSD Heatsink,갤럭시코리아,25,10000,60,70,170075,ssd heatsink;nvme cooler;galax accessory,0,domeggook-com;dometopia-com;compuzone-co-kr
+computer-parts,30,디앤디컴 SATA 케이블,DNDCOM SATA Cable,디앤디컴,10,4000,60,30,170071,sata cable;pc cable;dndcom,0,ownerclan-com;sellmoa-com;icoda-co-kr
+k-beauty-makeup,1,클리오 킬커버 파운웨어 쿠션,Clio Kill Cover Founwear Cushion,클리오,28,12000,57,150,11863,clio cushion;korean cushion;kill cover,0,domeggook-com;koreacospack-com;beautynview-co-kr
+k-beauty-makeup,2,롬앤 쥬시 래스팅 틴트,Romand Juicy Lasting Tint,롬앤,15,6500,57,50,11863,romand tint;juicy lasting tint;korean lip tint,0,ownerclan-com;dometopia-com;koreacospack-com
+k-beauty-makeup,3,에뛰드 플레이 컬러 아이즈 팔레트,Etude Play Color Eyes Palette,에뛰드,25,11000,56,100,11863,etude eyeshadow;play color eyes;korean eye makeup,0,domeggook-com;beautynview-co-kr;domemae-com
+k-beauty-makeup,4,페리페라 잉크 더 에어리 벨벳 틴트,Peripera Ink Airy Velvet Tint,페리페라,12,5000,58,40,11863,peripera tint;airy velvet;korean lip makeup,0,ownerclan-com;sellmoa-com;koreacospack-com
+k-beauty-makeup,5,3CE 벨벳 립 틴트,3CE Velvet Lip Tint,3CE,20,9000,55,60,11863,3ce tint;velvet lip tint;korean cosmetics,-1,domeggook-com;supercat-co-kr;beautynview-co-kr
+k-beauty-makeup,6,헤라 블랙 쿠션,Hera Black Cushion,헤라,45,20000,55,180,11863,hera cushion;black cushion;korean luxury makeup,0,ownerclan-com;dometopia-com;onchannel-co-kr
+k-beauty-makeup,7,이니스프리 노세범 미네랄 파우더,Innisfree No Sebum Mineral Powder,이니스프리,10,4000,60,30,11863,innisfree powder;no sebum;korean setting powder,0,domeggook-com;koreacospack-com;domemae-com
+k-beauty-makeup,8,미샤 M 퍼펙트 커버 비비 크림,Missha M Perfect Cover BB Cream,미샤,18,7500,58,80,11863,missha bb cream;perfect cover;korean bb cream,0,ownerclan-com;sellmoa-com;beautynview-co-kr
+k-beauty-makeup,9,힌스 무드 인핸서 리퀴드 글로우,Hince Mood Enhancer Liquid Glow,힌스,22,9500,57,70,11863,hince lip gloss;liquid glow;korean lip makeup,0,domeggook-com;supercat-co-kr;koreacospack-com
+k-beauty-makeup,10,데이지크 섀도우 팔레트,Dasique Shadow Palette,데이지크,30,13000,57,120,11863,dasique palette;korean eyeshadow;eye makeup,0,ownerclan-com;dometopia-com;beautynview-co-kr
+k-beauty-makeup,11,어뮤즈 듀 틴트,Amuse Dew Tint,어뮤즈,19,8000,58,50,11863,amuse tint;dew tint;korean lip gloss,0,domeggook-com;onchannel-co-kr;domemae-com
+k-beauty-makeup,12,에스쁘아 프로 테일러 파운데이션 비 실크,Espoir Pro Tailor Foundation Be Silk,에스쁘아,35,15000,57,100,11863,espoir foundation;pro tailor;korean foundation,0,ownerclan-com;koreacospack-com;domewh-com
+k-beauty-makeup,13,라네즈 네오 쿠션 매트,Laneige Neo Cushion Matte,라네즈,32,14000,56,160,11863,laneige cushion;neo cushion;korean matte cushion,0,domeggook-com;beautynview-co-kr;supercat-co-kr
+k-beauty-makeup,14,투쿨포스쿨 아트클래스 바이 로댕 쉐이딩,Too Cool For School Artclass By Rodin Shading,투쿨포스쿨,20,8500,58,80,11863,too cool for school;rodin shading;korean contour,0,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-makeup,15,릴리바이레드 러브빔 치크,Lilybyred Luv Beam Cheek,릴리바이레드,14,6000,57,40,11863,lilybyred blush;luv beam cheek;korean blush,0,domeggook-com;koreacospack-com;onchannel-co-kr
+k-beauty-makeup,16,클리오 프로 아이 팔레트,Clio Pro Eye Palette,클리오,30,13000,57,120,11863,clio palette;pro eye palette;korean eyeshadow,0,ownerclan-com;beautynview-co-kr;domemae-com
+k-beauty-makeup,17,롬앤 베어 레이어 팔레트,Romand Bare Layer Palette,롬앤,27,11500,57,110,11863,romand palette;bare layer;korean makeup,0,domeggook-com;supercat-co-kr;koreacospack-com
+k-beauty-makeup,18,에뛰드 드로잉 아이 브로우,Etude Drawing Eye Brow,에뛰드,8,3000,62,20,11863,etude eyebrow;drawing eyebrow;korean brow pencil,0,ownerclan-com;dometopia-com;beautynview-co-kr
+k-beauty-makeup,19,페리페라 올테이크 무드 팔레트,Peripera All Take Mood Palette,페리페라,22,9000,59,100,11863,peripera palette;all take mood;korean eye makeup,0,domeggook-com;sellmoa-com;onchannel-co-kr
+k-beauty-makeup,20,3CE 멀티 아이 컬러 팔레트,3CE Multi Eye Color Palette,3CE,38,17000,55,130,11863,3ce palette;multi eye color;korean eyeshadow,-1,ownerclan-com;koreacospack-com;domemae-com
+k-beauty-makeup,21,헤라 센슈얼 파우더 매트 립스틱,Hera Sensual Powder Matte Lipstick,헤라,30,13000,57,50,11863,hera lipstick;powder matte;korean matte lip,0,domeggook-com;beautynview-co-kr;supercat-co-kr
+k-beauty-makeup,22,이니스프리 트윙클 글리터,Innisfree Twinkle Glitter,이니스프리,12,5000,58,30,11863,innisfree glitter;twinkle glitter;korean eye glitter,0,ownerclan-com;dometopia-com;sellmoa-com
+k-beauty-makeup,23,미샤 글리터 프리즘 섀도우,Missha Glitter Prism Shadow,미샤,15,6500,57,40,11863,missha glitter;prism shadow;korean single shadow,0,domeggook-com;koreacospack-com;onchannel-co-kr
+k-beauty-makeup,24,힌스 세컨드 스킨 파운데이션,Hince Second Skin Foundation,힌스,33,14500,56,100,11863,hince foundation;second skin;korean liquid foundation,0,ownerclan-com;beautynview-co-kr;domewh-com
+k-beauty-makeup,25,데이지크 블렌딩 무드 치크,Dasique Blending Mood Cheek,데이지크,25,11000,56,80,11863,dasique blush;blending mood;korean cheek palette,0,domeggook-com;dometopia-com;supercat-co-kr
+k-beauty-makeup,26,어뮤즈 아이 컬러 팔레트,Amuse Eye Color Palette,어뮤즈,30,13000,57,110,11863,amuse palette;eye color;korean eyeshadow,0,ownerclan-com;sellmoa-com;koreacospack-com
+k-beauty-makeup,27,에스쁘아 립스틱 노웨어 쉬폰 매트,Espoir Lipstick Nowear Chiffon Matte,에스쁘아,23,10000,56,50,11863,espoir lipstick;chiffon matte;korean matte lipstick,0,domeggook-com;onchannel-co-kr;beautynview-co-kr
+k-beauty-makeup,28,라네즈 립 슬리핑 마스크,Laneige Lip Sleeping Mask,라네즈,20,8500,58,80,11863,laneige lip mask;sleeping mask;korean lip care,0,ownerclan-com;domemae-com;supercat-co-kr
+k-beauty-makeup,29,투쿨포스쿨 태그 원더랜드 아이 팔레트,Too Cool For School Tag Wonderland Eye Palette,투쿨포스쿨,28,12000,57,120,11863,too cool for school palette;wonderland palette;korean eye makeup,0,domeggook-com;dometopia-com;koreacospack-com
+k-beauty-makeup,30,릴리바이레드 스키니 메스 브로우 카라,Lilybyred Skinny Mess Brow Cara,릴리바이레드,10,4000,60,30,11863,lilybyred brow;brow mascara;korean brow makeup,0,ownerclan-com;sellmoa-com;beautynview-co-kr
+kdrama-goods,1,스튜디오드래곤 드라마 OST 앨범,Studio Dragon Drama OST Album,스튜디오드래곤,35,15000,57,300,176980,k-drama ost;studio dragon;korean drama music,0,domeggook-com;ownerclan-com;gotomall-kr
+kdrama-goods,2,tvN 드라마 대본집,tvN Drama Script Book,tvN,40,18000,55,400,176980,tvn drama;k-drama script;korean drama book,0,dometopia-com;sellmoa-com;ndm-kr
+kdrama-goods,3,JTBC 드라마 포토카드 세트,JTBC Drama Photo Card Set,JTBC,20,8000,60,50,176980,jtbc drama;k-drama photocards;korean celebrity goods,0,supercat-co-kr;domemae-com;onchannel-co-kr
+kdrama-goods,4,위드뮤 드라마 굿즈 키링,Withmuu Drama Goods Keyring,위드뮤,15,6000,60,30,176980,k-drama keyring;withmuu goods;korean drama souvenir,0,domeggook-com;ownerclan-com;gotomall-kr
+kdrama-goods,5,SBS 드라마 공식 포스터,SBS Drama Official Poster,SBS,25,10000,60,100,176980,sbs drama;k-drama poster;korean drama merchandise,0,dometopia-com;sellmoa-com;ndm-kr
+kdrama-goods,6,KBS 드라마 명대사 캘리그라피 엽서,KBS Drama Famous Lines Calligraphy Postcards,KBS,18,7000,61,80,176980,kbs drama;k-drama postcards;korean calligraphy,0,supercat-co-kr;domemae-com;onchannel-co-kr
+kdrama-goods,7,CJ온스타일 드라마 굿즈 머그컵,CJ Onstyle Drama Goods Mug Cup,CJ온스타일,22,9000,59,350,176980,k-drama mug;cj onstyle;korean drama gift,0,domeggook-com;ownerclan-com;gotomall-kr
+kdrama-goods,8,케이타운포유 드라마 스페셜 에디션 DVD,Ktown4u Drama Special Edition DVD,케이타운포유,60,25000,58,500,176980,k-drama dvd;ktown4u;korean drama collection,0,dometopia-com;sellmoa-com;ndm-kr
+kdrama-goods,9,MBC 드라마 명장면 포토북,MBC Drama Famous Scenes Photobook,MBC,38,16000,58,450,176980,mbc drama;k-drama photobook;korean drama moments,0,supercat-co-kr;domemae-com;onchannel-co-kr
+kdrama-goods,10,메이크스타 드라마 OST LP,Makestar Drama OST LP,메이크스타,70,30000,57,1000,176980,k-drama lp;makestar ost;korean drama vinyl,0,domeggook-com;ownerclan-com;gotomall-kr
+kdrama-goods,11,마플샵 드라마 캐릭터 인형,Marpple Shop Drama Character Doll,마플샵,45,20000,55,300,176980,k-drama doll;marpple shop;korean drama plush,0,dometopia-com;sellmoa-com;ndm-kr
+kdrama-goods,12,에버라인 드라마 포토 에세이,Everline Drama Photo Essay,에버라인,30,13000,57,350,176980,k-drama essay;everline goods;korean drama book,0,supercat-co-kr;domemae-com;onchannel-co-kr
+kdrama-goods,13,사운드웨이브 드라마 사운드트랙 CD,Soundwave Drama Soundtrack CD,사운드웨이브,28,12000,57,200,176980,k-drama cd;soundwave ost;korean soundtrack,0,domeggook-com;ownerclan-com;gotomall-kr
+kdrama-goods,14,와디즈 드라마 펀딩 한정판 굿즈,Wadiz Drama Crowdfunding Limited Edition Goods,와디즈,50,22000,56,400,176980,k-drama limited edition;wadiz goods;korean crowdfunding,0,dometopia-com;sellmoa-com;ndm-kr
+kdrama-goods,15,텐바이텐 드라마 명장면 퍼즐,10x10 Drama Famous Scene Puzzle,텐바이텐,25,10000,60,250,176980,k-drama puzzle;10x10 goods;korean drama gift,0,supercat-co-kr;domemae-com;onchannel-co-kr
+kdrama-goods,16,스튜디오드래곤 드라마 포토카드,Studio Dragon Drama Photo Card,스튜디오드래곤,12,5000,58,20,176980,k-drama pc;studio dragon;korean drama collectible,0,domeggook-com;ownerclan-com;gotomall-kr
+kdrama-goods,17,tvN 드라마 스티커 세트,tvN Drama Sticker Set,tvN,10,4000,60,30,176980,tvn drama;k-drama stickers;korean stationery,0,dometopia-com;sellmoa-com;ndm-kr
+kdrama-goods,18,JTBC 드라마 핀뱃지,JTBC Drama Pin Badge,JTBC,14,5500,61,20,176980,jtbc drama;k-drama pin;korean accessory,0,supercat-co-kr;domemae-com;onchannel-co-kr
+kdrama-goods,19,위드뮤 드라마 캐릭터 볼펜,Withmuu Drama Character Ballpoint Pen,위드뮤,8,3000,62,20,176980,k-drama pen;withmuu goods;korean stationery,0,domeggook-com;ownerclan-com;gotomall-kr
+kdrama-goods,20,SBS 드라마 대본 리딩 포토,SBS Drama Script Reading Photo,SBS,18,7500,58,40,176980,sbs drama;k-drama photo;korean celebrity,0,dometopia-com;sellmoa-com;ndm-kr
+kdrama-goods,21,KBS 드라마 명장면 마그넷,KBS Drama Famous Scene Magnet,KBS,12,5000,58,30,176980,kbs drama;k-drama magnet;korean souvenir,0,supercat-co-kr;domemae-com;onchannel-co-kr
+kdrama-goods,22,CJ온스타일 드라마 로고 티셔츠,CJ Onstyle Drama Logo T-shirt,CJ온스타일,30,13000,57,200,176980,k-drama t-shirt;cj onstyle;korean fashion,0,domeggook-com;ownerclan-com;gotomall-kr
+kdrama-goods,23,케이타운포유 드라마 포스터 캘린더,Ktown4u Drama Poster Calendar,케이타운포유,25,10000,60,150,176980,k-drama calendar;ktown4u;korean drama poster,0,dometopia-com;sellmoa-com;ndm-kr
+kdrama-goods,24,MBC 드라마 캐릭터 스티커,MBC Drama Character Stickers,MBC,9,3500,61,20,176980,mbc drama;k-drama stickers;korean character,0,supercat-co-kr;domemae-com;onchannel-co-kr
+kdrama-goods,25,메이크스타 드라마 OST 포토카드,Makestar Drama OST Photocard,메이크스타,15,6000,60,20,176980,k-drama ost;makestar pc;korean celebrity,0,domeggook-com;ownerclan-com;gotomall-kr
+kdrama-goods,26,마플샵 드라마 대사 노트,Marpple Shop Drama Dialogue Notebook,마플샵,18,7500,58,100,176980,k-drama notebook;marpple shop;korean stationery,0,dometopia-com;sellmoa-com;ndm-kr
+kdrama-goods,27,에버라인 드라마 포토카드 홀더,Everline Drama Photocard Holder,에버라인,20,8000,60,50,176980,k-drama pc holder;everline goods;korean collectible,0,supercat-co-kr;domemae-com;onchannel-co-kr
+kdrama-goods,28,사운드웨이브 드라마 포스터,Soundwave Drama Poster,사운드웨이브,25,10000,60,100,176980,k-drama poster;soundwave goods;korean drama art,0,domeggook-com;ownerclan-com;gotomall-kr
+kdrama-goods,29,와디즈 드라마 펀딩 뱃지 세트,Wadiz Drama Crowdfunding Badge Set,와디즈,22,9000,59,40,176980,k-drama badge;wadiz goods;korean collectible,0,dometopia-com;sellmoa-com;ndm-kr
+kdrama-goods,30,텐바이텐 드라마 명장면 폰케이스,10x10 Drama Famous Scene Phone Case,텐바이텐,28,12000,57,80,176980,k-drama phone case;10x10 goods;korean drama accessory,0,supercat-co-kr;domemae-com;onchannel-co-kr
+webtoon-goods,1,네이버웹툰 캐릭터 피규어,Naver Webtoon Character Figure,네이버웹툰,45,20000,55,250,176980,webtoon figure;naver webtoon;korean webtoon goods,0,domeggook-com;ownerclan-com;gotomall-kr
+webtoon-goods,2,카카오엔터테인먼트 웹툰 OST 앨범,Kakao Entertainment Webtoon OST Album,카카오엔터테인먼트,35,15000,57,300,176980,webtoon ost;kakao webtoon;korean webtoon music,0,dometopia-com;sellmoa-com;ndm-kr
+webtoon-goods,3,웹툰프렌즈 캐릭터 인형,Webtoon Friends Character Plush Doll,웹툰프렌즈,30,13000,57,200,176980,webtoon plush;webtoon friends;korean webtoon character,0,supercat-co-kr;domemae-com;onchannel-co-kr
+webtoon-goods,4,디앤씨미디어 웹툰 단행본,D&C Media Webtoon Comic Book,디앤씨미디어,25,10000,60,400,176980,webtoon comic;d&c media;korean webtoon book,0,domeggook-com;ownerclan-com;gotomall-kr
+webtoon-goods,5,마플샵 웹툰 일러스트 폰케이스,Marpple Shop Webtoon Illustration Phone Case,마플샵,28,12000,57,80,176980,webtoon phone case;marpple shop;korean webtoon art,0,dometopia-com;sellmoa-com;ndm-kr
+webtoon-goods,6,와디즈 웹툰 펀딩 한정판 굿즈,Wadiz Webtoon Crowdfunding Limited Edition Goods,와디즈,50,22000,56,400,176980,webtoon limited edition;wadiz goods;korean crowdfunding,0,supercat-co-kr;domemae-com;onchannel-co-kr
+webtoon-goods,7,애니메이트코리아 웹툰 아크릴 스탠드,Animate Korea Webtoon Acrylic Stand,애니메이트코리아,20,8000,60,100,176980,webtoon acrylic stand;animate korea;korean webtoon display,0,domeggook-com;ownerclan-com;gotomall-kr
+webtoon-goods,8,YES24 웹툰 스페셜 에디션,YES24 Webtoon Special Edition,YES24,40,18000,55,500,176980,webtoon special edition;yes24 book;korean webtoon collectible,0,dometopia-com;sellmoa-com;ndm-kr
+webtoon-goods,9,텀블벅 웹툰 굿즈 뱃지 세트,Tumblbug Webtoon Goods Badge Set,텀블벅,22,9000,59,40,176980,webtoon badge;tumblbug goods;korean crowdfunding,0,supercat-co-kr;domemae-com;onchannel-co-kr
+webtoon-goods,10,KW북스 스토어 웹툰 일러스트 포스터,KW Books Store Webtoon Illustration Poster,KW북스 스토어,25,10000,60,100,176980,webtoon poster;kw books;korean webtoon art,0,domeggook-com;ownerclan-com;gotomall-kr
+webtoon-goods,11,모펀 웹툰 캐릭터 머그컵,Mofun Webtoon Character Mug Cup,모펀,22,9000,59,350,176980,webtoon mug;mofun goods;korean webtoon gift,0,dometopia-com;sellmoa-com;ndm-kr
+webtoon-goods,12,알라딘 웹툰 스페셜 굿즈,Aladdin Webtoon Special Goods,알라딘,30,13000,57,200,176980,webtoon goods;aladdin book;korean webtoon merchandise,0,supercat-co-kr;domemae-com;onchannel-co-kr
+webtoon-goods,13,교보문고 웹툰 단행본 세트,Kyobo Book Centre Webtoon Comic Set,교보문고,60,25000,58,1000,176980,webtoon comic set;kyobo book;korean webtoon collection,0,domeggook-com;ownerclan-com;gotomall-kr
+webtoon-goods,14,더쿠통신 웹툰 캐릭터 스티커,Theqoo Tongsin Webtoon Character Stickers,더쿠통신,10,4000,60,30,176980,webtoon stickers;theqoo tongsin;korean stationery,0,dometopia-com;sellmoa-com;ndm-kr
+webtoon-goods,15,코믹플라자 웹툰 일러스트 엽서 세트,Comic Plaza Webtoon Illustration Postcard Set,코믹플라자,15,6000,60,50,176980,webtoon postcards;comic plaza;korean webtoon art,0,supercat-co-kr;domemae-com;onchannel-co-kr
+webtoon-goods,16,네이버웹툰 캐릭터 키링,Naver Webtoon Character Keyring,네이버웹툰,15,6000,60,30,176980,webtoon keyring;naver webtoon;korean webtoon accessory,0,domeggook-com;ownerclan-com;gotomall-kr
+webtoon-goods,17,카카오엔터테인먼트 웹툰 캐릭터 뱃지,Kakao Entertainment Webtoon Character Badge,카카오엔터테인먼트,12,5000,58,20,176980,webtoon badge;kakao webtoon;korean webtoon collectible,0,dometopia-com;sellmoa-com;ndm-kr
+webtoon-goods,18,웹툰프렌즈 캐릭터 볼펜,Webtoon Friends Character Ballpoint Pen,웹툰프렌즈,8,3000,62,20,176980,webtoon pen;webtoon friends;korean stationery,0,supercat-co-kr;domemae-com;onchannel-co-kr
+webtoon-goods,19,디앤씨미디어 웹툰 일러스트 노트,D&C Media Webtoon Illustration Notebook,디앤씨미디어,18,7500,58,100,176980,webtoon notebook;d&c media;korean stationery,0,domeggook-com;ownerclan-com;gotomall-kr
+webtoon-goods,20,마플샵 웹툰 캐릭터 에코백,Marpple Shop Webtoon Character Eco Bag,마플샵,25,10000,60,150,176980,webtoon eco bag;marpple shop;korean fashion accessory,0,dometopia-com;sellmoa-com;ndm-kr
+webtoon-goods,21,와디즈 웹툰 펀딩 스티커,Wadiz Webtoon Crowdfunding Stickers,와디즈,10,4000,60,30,176980,webtoon stickers;wadiz goods;korean crowdfunding,0,supercat-co-kr;domemae-com;onchannel-co-kr
+webtoon-goods,22,애니메이트코리아 웹툰 캐릭터 캔뱃지,Animate Korea Webtoon Character Can Badge,애니메이트코리아,12,5000,58,20,176980,webtoon can badge;animate korea;korean collectible,0,domeggook-com;ownerclan-com;gotomall-kr
+webtoon-goods,23,YES24 웹툰 캐릭터 마우스패드,YES24 Webtoon Character Mousepad,YES24,18,7500,58,100,176980,webtoon mousepad;yes24 goods;korean webtoon accessory,0,dometopia-com;sellmoa-com;ndm-kr
+webtoon-goods,24,텀블벅 웹툰 굿즈 폰스트랩,Tumblbug Webtoon Goods Phone Strap,텀블벅,15,6000,60,30,176980,webtoon phone strap;tumblbug goods;korean accessory,0,supercat-co-kr;domemae-com;onchannel-co-kr
+webtoon-goods,25,KW북스 스토어 웹툰 일러스트 북마크,KW Books Store Webtoon Illustration Bookmark,KW북스 스토어,8,3000,62,10,176980,webtoon bookmark;kw books;korean stationery,0,domeggook-com;ownerclan-com;gotomall-kr
+webtoon-goods,26,모펀 웹툰 캐릭터 아크릴 키링,Mofun Webtoon Character Acrylic Keyring,모펀,16,6500,59,30,176980,webtoon acrylic keyring;mofun goods;korean collectible,0,dometopia-com;sellmoa-com;ndm-kr
+webtoon-goods,27,알라딘 웹툰 일러스트 컵받침,Aladdin Webtoon Illustration Coaster,알라딘,12,5000,58,50,176980,webtoon coaster;aladdin goods;korean home decor,0,supercat-co-kr;domemae-com;onchannel-co-kr
+webtoon-goods,28,교보문고 웹툰 스페셜 엽서,Kyobo Book Centre Webtoon Special Postcard,교보문고,10,4000,60,20,176980,webtoon postcard;kyobo book;korean art print,0,domeggook-com;ownerclan-com;gotomall-kr
+webtoon-goods,29,더쿠통신 웹툰 캐릭터 마스킹 테이프,Theqoo Tongsin Webtoon Character Masking Tape,더쿠통신,9,3500,61,20,176980,webtoon masking tape;theqoo tongsin;korean stationery,0,dometopia-com;sellmoa-com;ndm-kr
+webtoon-goods,30,코믹플라자 웹툰 일러스트 파일 폴더,Comic Plaza Webtoon Illustration File Folder,코믹플라자,14,5500,61,50,176980,webtoon file folder;comic plaza;korean stationery,0,supercat-co-kr;domemae-com;onchannel-co-kr
+k-stationery,1,카카오프렌즈 어피치 젤펜,Kakao Friends Apeach Gel Pen,카카오프렌즈,8.99,3500,50,30,17721,korean pen;kakao friends;gel pen,0,domeggook-com;ownerclan-com;1000za-kr
+k-stationery,2,라인프렌즈 브라운 노트,Line Friends Brown Notebook,라인프렌즈,12.5,5000,45,150,17720,korean notebook;line friends;cute stationery,0,domeggook-com;ownerclan-com;mgmall-co-kr
+k-stationery,3,모나미 153 볼펜 세트,Monami 153 Ballpoint Pen Set,모나미,15,6000,40,80,17721,monami pen;korean ballpoint;stationery set,2,domeggook-com;alphamall-co-kr;1000za-kr
+k-stationery,4,모닝글로리 캐릭터 스티커,Morning Glory Character Stickers,모닝글로리,6.99,2800,55,40,17724,korean stickers;morning glory;planner decor,0,domeggook-com;ownerclan-com;mgmall-co-kr
+k-stationery,5,아트박스 디자인 마스킹 테이프,Artbox Design Masking Tape,아트박스,9.99,4000,48,50,17724,korean masking tape;artbox;washi tape,0,domeggook-com;dometopia-com;sellmoa-com
+k-stationery,6,텐바이텐 다이어리 꾸미기 세트,10x10 Diary Decoration Set,텐바이텐,22,9000,40,200,17720,korean diary;planner kit;stationery gift,0,domeggook-com;ownerclan-com;dometopia-com
+k-stationery,7,오브젝트 감성 스티커팩,Object Aesthetic Sticker Pack,오브젝트,10.5,4200,50,60,17724,korean aesthetic;planner stickers;journal supplies,0,domeggook-com;sellmoa-com;domemae-com
+k-stationery,8,포인트오브뷰 디자인 펜슬,Point of View Design Pencil,포인트오브뷰,7.5,3000,45,20,17721,korean pencil;designer stationery;drawing supplies,0,domeggook-com;ownerclan-com;dometopia-com
+k-stationery,9,루카랩 아카이브 다이어리,Lucalab Archive Diary,루카랩,25,10000,40,300,17720,korean diary;lucalab;planner journal,0,domeggook-com;sellmoa-com;domemae-com
+k-stationery,10,라이브워크 컬러 젤펜 세트,Livework Color Gel Pen Set,라이브워크,18,7200,42,120,17721,korean gel pens;livework;color pens,0,domeggook-com;ownerclan-com;1000za-kr
+k-stationery,11,인디고 디자인 노트,Indigo Design Notebook,인디고,11,4400,48,180,17720,korean notebook;indigo stationery;journal,0,domeggook-com;dometopia-com;mgmall-co-kr
+k-stationery,12,데일리라이크 패턴 마스킹 테이프,Dailylike Pattern Masking Tape,데일리라이크,8.5,3400,50,50,17724,korean washi tape;dailylike;planner supplies,0,domeggook-com;sellmoa-com;domemae-com
+k-stationery,13,아르디움 플래너,Ardiem Planner,아르디움,28,11200,40,350,17720,korean planner;ardiem;yearly planner,0,domeggook-com;ownerclan-com;dometopia-com
+k-stationery,14,핫트랙스 디자인 연필깎이,Hottracks Design Pencil Sharpener,핫트랙스,14,5600,45,100,17721,korean sharpener;hottracks;stationery tools,0,domeggook-com;alphamall-co-kr;1000za-kr
+k-stationery,15,버터(BUTTER) 캐릭터 포스트잇,BUTTER Character Post-it Notes,버터(BUTTER),7.99,3200,50,40,17724,korean postit;butter stationery;memo pads,0,domeggook-com;ownerclan-com;mgmall-co-kr
+k-stationery,16,모나미 플러스펜 3000,Monami Plus Pen 3000,모나미,10,4000,45,70,17721,monami pluspen;korean felt pen;coloring pen,0,domeggook-com;alphamall-co-kr;1000za-kr
+k-stationery,17,모닝글로리 스프링 노트,Morning Glory Spiral Notebook,모닝글로리,9.5,3800,48,180,17720,korean spiral notebook;morning glory;school supplies,0,domeggook-com;mgmall-co-kr;dometopia-com
+k-stationery,18,카카오프렌즈 라이언 펜케이스,Kakao Friends Ryan Pen Case,카카오프렌즈,16,6400,40,100,17721,korean pen case;kakao ryan;pencil pouch,0,domeggook-com;ownerclan-com;sellmoa-com
+k-stationery,19,라인프렌즈 샐리 파일 홀더,Line Friends Sally File Holder,라인프렌즈,11.5,4600,45,120,17720,korean file holder;line sally;document organizer,0,domeggook-com;ownerclan-com;domemae-com
+k-stationery,20,아트박스 캐릭터 지우개,Artbox Character Eraser,아트박스,5.99,2400,55,30,17721,korean eraser;artbox;cute stationery,0,domeggook-com;dometopia-com;1000za-kr
+k-stationery,21,텐바이텐 디자인 캘린더,10x10 Design Calendar,텐바이텐,19,7600,40,250,17720,korean calendar;desk calendar;planner,0,domeggook-com;ownerclan-com;dometopia-com
+k-stationery,22,오브젝트 감성 엽서 세트,Object Aesthetic Postcard Set,오브젝트,13,5200,45,80,17724,korean postcard;aesthetic decor;journal supplies,0,domeggook-com;sellmoa-com;domemae-com
+k-stationery,23,루카랩 아카이브 스티커,Lucalab Archive Stickers,루카랩,9,3600,50,40,17724,korean stickers;lucalab;planner decor,0,domeggook-com;sellmoa-com;domemae-com
+k-stationery,24,라이브워크 데스크 매트,Livework Desk Mat,라이브워크,35,14000,40,400,17720,korean desk mat;livework;office decor,1,domeggook-com;ownerclan-com;dometopia-com
+k-stationery,25,인디고 북마크 세트,Indigo Bookmark Set,인디고,7,2800,50,30,17724,korean bookmark;indigo stationery;reading accessories,0,domeggook-com;dometopia-com;mgmall-co-kr
+k-stationery,26,데일리라이크 패브릭 파우치,Dailylike Fabric Pouch,데일리라이크,20,8000,45,150,17721,korean pouch;dailylike;stationery organizer,-2,domeggook-com;sellmoa-com;domemae-com
+k-stationery,27,아르디움 스티커 다이어리,Ardiem Sticker Diary,아르디움,23,9200,40,280,17720,korean diary;ardiem;sticker journal,0,domeggook-com;ownerclan-com;dometopia-com
+k-stationery,28,핫트랙스 디자인 클립 세트,Hottracks Design Clip Set,핫트랙스,8,3200,50,50,17724,korean clips;hottracks;paper clips,0,domeggook-com;alphamall-co-kr;1000za-kr
+k-stationery,29,버터(BUTTER) 캐릭터 자석,BUTTER Character Magnet,버터(BUTTER),6.5,2600,55,40,17724,korean magnet;butter stationery;fridge magnet,0,domeggook-com;ownerclan-com;mgmall-co-kr
+k-stationery,30,모나미 유성매직,Monami Oil-Based Marker,모나미,7.5,3000,45,60,17721,monami marker;korean permanent marker;art supplies,0,domeggook-com;alphamall-co-kr;1000za-kr
+smartphone-acc,1,슈피겐 아이폰 케이스,Spigen iPhone Case,슈피겐,25.99,10500,40,80,9394,spigen case;iphone cover;korean phone case,0,domeggook-com;ownerclan-com;supercat-co-kr
+smartphone-acc,2,삼성전자 갤럭시 충전기,Samsung Galaxy Charger,삼성전자,19.99,8000,45,100,9395,samsung charger;galaxy accessory;fast charger,0,domeggook-com;ownerclan-com;domemae-com
+smartphone-acc,3,링케 갤럭시 S23 케이스,Ringke Galaxy S23 Case,링케,18.5,7500,42,70,9394,ringke case;galaxy s23;clear case,0,domeggook-com;supercat-co-kr;phonecase-co-kr
+smartphone-acc,4,카카오프렌즈 스마트톡,Kakao Friends Smart Tok,카카오프렌즈,14,5600,50,50,9394,kakao smarttok;phone grip;korean character,0,domeggook-com;ownerclan-com;sellmoa-com
+smartphone-acc,5,화이트스톤 돔글라스,Whitestone Dome Glass,화이트스톤,45,18000,40,150,9394,whitestone screen;dome glass;galaxy screen protector,0,domeggook-com;dometopia-com;supercat-co-kr
+smartphone-acc,6,힐링쉴드 아이폰 강화유리,Healing Shield iPhone Tempered Glass,힐링쉴드,16.99,6800,45,60,9394,healing shield;iphone screen protector;tempered glass,0,domeggook-com;ownerclan-com;domemae-com
+smartphone-acc,7,신지모루 맥세이프 카드지갑,Sinjimoru Magsafe Card Wallet,신지모루,22,8800,42,90,9394,sinjimoru magsafe;card wallet;iphone accessory,-1,domeggook-com;sellmoa-com;domemall-co-kr
+smartphone-acc,8,라인프렌즈 브라운 에어팟 케이스,Line Friends Brown Airpods Case,라인프렌즈,17.5,7000,50,60,9394,line friends airpods;brown case;earbuds cover,0,domeggook-com;ownerclan-com;phonecase-co-kr
+smartphone-acc,9,베루스 갤럭시 워치 스트랩,Verus Galaxy Watch Strap,베루스,29,11600,40,70,9394,verus watch strap;galaxy watch band;smartwatch accessory,0,domeggook-com;supercat-co-kr;domemae-com
+smartphone-acc,10,디자인스킨 아이폰 카드 슬롯 케이스,Designskin iPhone Card Slot Case,디자인스킨,24,9600,42,90,9394,designskin case;iphone wallet case;card holder,0,domeggook-com;dometopia-com;phonecase-co-kr
+smartphone-acc,11,아라리 아이폰 15 프로 케이스,Ararii iPhone 15 Pro Case,아라리,27,10800,40,80,9394,ararii case;iphone 15 pro;protective case,0,domeggook-com;ownerclan-com;supercat-co-kr
+smartphone-acc,12,팝소켓코리아 팝그립,Popsockets Korea PopGrip,팝소켓코리아,15,6000,50,40,9394,popsockets grip;phone stand;korean accessory,0,domeggook-com;sellmoa-com;domemall-co-kr
+smartphone-acc,13,빅쏘 갤럭시 Z 플립 케이스,Bigso Galaxy Z Flip Case,빅쏘,32,12800,40,100,9394,bigso case;galaxy z flip;foldable phone case,0,domeggook-com;supercat-co-kr;phonecase-co-kr
+smartphone-acc,14,엘라고 에어팟 프로 케이스,Elago Airpods Pro Case,엘라고,19,7600,45,60,9394,elago airpods;airpods pro cover;silicone case,0,domeggook-com;ownerclan-com;domemae-com
+smartphone-acc,15,아이페이스 아이폰 14 케이스,iFace iPhone 14 Case,아이페이스,28,11200,40,90,9394,iface case;iphone 14;shockproof case,0,domeggook-com;dometopia-com;supercat-co-kr
+smartphone-acc,16,슈피겐 갤럭시 워치 충전 스탠드,Spigen Galaxy Watch Charging Stand,슈피겐,21,8400,42,120,9395,spigen stand;galaxy watch charger;charging dock,0,domeggook-com;ownerclan-com;supercat-co-kr
+smartphone-acc,17,삼성전자 무선 충전 패드,Samsung Wireless Charging Pad,삼성전자,35,14000,40,180,9395,samsung wireless charger;charging pad;qi charger,0,domeggook-com;ownerclan-com;domemae-com
+smartphone-acc,18,링케 아이폰 15 강화유리,Ringke iPhone 15 Tempered Glass,링케,17,6800,45,60,9394,ringke screen protector;iphone 15;tempered glass,0,domeggook-com;supercat-co-kr;phonecase-co-kr
+smartphone-acc,19,카카오프렌즈 무선 이어폰 케이스,Kakao Friends Wireless Earbuds Case,카카오프렌즈,16.5,6600,50,70,9394,kakao earbuds case;wireless earphone;character case,0,domeggook-com;ownerclan-com;sellmoa-com
+smartphone-acc,20,화이트스톤 갤럭시 폴드 강화유리,Whitestone Galaxy Fold Tempered Glass,화이트스톤,55,22000,40,180,9394,whitestone fold;galaxy fold screen;flexible screen protector,0,domeggook-com;dometopia-com;supercat-co-kr
+smartphone-acc,21,힐링쉴드 노트북 보호필름,Healing Shield Laptop Screen Protector,힐링쉴드,28,11200,40,150,9394,healing shield laptop;screen film;anti-glare,0,domeggook-com;ownerclan-com;domemae-com
+smartphone-acc,22,신지모루 차량용 스마트폰 거치대,Sinjimoru Car Phone Holder,신지모루,20,8000,45,150,9394,sinjimoru car mount;phone holder;car accessory,0,domeggook-com;sellmoa-com;domemall-co-kr
+smartphone-acc,23,라인프렌즈 충전 케이블,Line Friends Charging Cable,라인프렌즈,13,5200,50,80,9395,line friends cable;usb charger;cute cable,0,domeggook-com;ownerclan-com;phonecase-co-kr
+smartphone-acc,24,베루스 아이폰 13 케이스,Verus iPhone 13 Case,베루스,23,9200,40,80,9394,verus iphone case;iphone 13;protective cover,0,domeggook-com;supercat-co-kr;domemae-com
+smartphone-acc,25,디자인스킨 갤럭시 S22 케이스,Designskin Galaxy S22 Case,디자인스킨,26,10400,42,90,9394,designskin galaxy;s22 case;fashion phone case,0,domeggook-com;dometopia-com;phonecase-co-kr
+smartphone-acc,26,아라리 갤럭시 버즈 케이스,Ararii Galaxy Buds Case,아라리,19.5,7800,45,70,9394,ararii buds case;galaxy buds cover;earphone case,0,domeggook-com;ownerclan-com;supercat-co-kr
+smartphone-acc,27,팝소켓코리아 팝그립 스탠드,Popsockets Korea PopGrip Stand,팝소켓코리아,16,6400,50,50,9394,popsockets stand;phone accessory;grip stand,0,domeggook-com;sellmoa-com;domemall-co-kr
+smartphone-acc,28,빅쏘 아이폰 12 강화유리,Bigso iPhone 12 Tempered Glass,빅쏘,15.5,6200,45,60,9394,bigso screen protector;iphone 12;tempered glass,0,domeggook-com;supercat-co-kr;phonecase-co-kr
+smartphone-acc,29,엘라고 애플워치 스탠드,Elago Apple Watch Stand,엘라고,24,9600,40,130,9395,elago apple watch;charging stand;watch dock,0,domeggook-com;ownerclan-com;domemae-com
+smartphone-acc,30,아이페이스 갤럭시 S24 케이스,iFace Galaxy S24 Case,아이페이스,29,11600,40,90,9394,iface galaxy;s24 case;protective cover,0,domeggook-com;dometopia-com;supercat-co-kr
+golf-gear,1,타이틀리스트 어패럴 골프 모자,Titleist Apparel Golf Cap,타이틀리스트 어패럴,39.99,16000,40,150,183486,titleist cap;golf hat;korean golf apparel,0,domeggook-com;ownerclan-com;golfzonmarket-com
+golf-gear,2,PXG 어패럴 골프 장갑,PXG Apparel Golf Glove,PXG 어패럴,29.5,11800,45,80,183486,pxg glove;golf accessory;premium golf,0,domeggook-com;dometopia-com;golf-friend-co-kr
+golf-gear,3,캘러웨이 어패럴 골프 티셔츠,Callaway Apparel Golf T-shirt,캘러웨이 어패럴,55,22000,40,250,183486,callaway golf shirt;men's golf wear;sportswear,0,domeggook-com;ownerclan-com;sellmoa-com
+golf-gear,4,와이드앵글 여성 골프 바지,Wide Angle Women's Golf Pants,와이드앵글,75,30000,40,400,183486,wide angle golf;women's golf pants;korean golf fashion,0,domeggook-com;golfzonmarket-com;domemae-com
+golf-gear,5,볼빅 골프공 컬러 세트,Volvik Golf Ball Color Set,볼빅,32,12800,45,300,183486,volvik golf balls;color golf balls;korean golf brand,0,domeggook-com;ownerclan-com;dometopia-com
+golf-gear,6,까스텔바작 골프 파우치,Castelbajac Golf Pouch,까스텔바작,48,19200,40,200,183486,castelbajac golf;golf accessory bag;designer golf,4,domeggook-com;sellmoa-com;golf-friend-co-kr
+golf-gear,7,핑 어패럴 남성 골프 조끼,Ping Apparel Men's Golf Vest,핑 어패럴,65,26000,40,350,183486,ping golf vest;men's golf apparel;outerwear,0,domeggook-com;golfzonmarket-com;domemae-com
+golf-gear,8,팬텀 골프 우산,Phantom Golf Umbrella,팬텀,38,15200,42,450,183486,phantom golf;golf umbrella;weather protection,0,domeggook-com;ownerclan-com;dometopia-com
+golf-gear,9,빈폴골프 여성 골프 스커트,Beanpole Golf Women's Golf Skirt,빈폴골프,85,34000,40,300,183486,beanpole golf;women's golf skirt;korean fashion,0,domeggook-com;sellmoa-com;golfzonmarket-com
+golf-gear,10,닥스골프 남성 골프 벨트,Daks Golf Men's Golf Belt,닥스골프,60,24000,40,200,183486,daks golf;golf belt;men's accessory,0,domeggook-com;ownerclan-com;domemae-com
+golf-gear,11,헤지스골프 여성 골프 니트,Hazzys Golf Women's Golf Knit,헤지스골프,90,36000,40,400,183486,hazzys golf;women's golf sweater;korean knitwear,0,domeggook-com;golf-friend-co-kr;dometopia-com
+golf-gear,12,JDX 남성 골프 팬츠,JDX Men's Golf Pants,JDX,70,28000,40,450,183486,jdx golf;men's golf trousers;performance wear,0,domeggook-com;ownerclan-com;sellmoa-com
+golf-gear,13,엘르골프 여성 골프 원피스,Elle Golf Women's Golf Dress,엘르골프,95,38000,40,400,183486,elle golf;women's golf dress;fashion golf,0,domeggook-com;golfzonmarket-com;domemae-com
+golf-gear,14,풋조이 코리아 골프화,FootJoy Korea Golf Shoes,풋조이 코리아,120,48000,40,1000,183486,footjoy golf shoes;korean golf shoes;golf footwear,0,domeggook-com;ownerclan-com;golf-friend-co-kr
+golf-gear,15,세인트나인 골프 거리측정기 케이스,Saintnine Golf Rangefinder Case,세인트나인,40,16000,40,150,183486,saintnine golf;rangefinder case;golf accessory,0,domeggook-com;dometopia-com;sellmoa-com
+golf-gear,16,타이틀리스트 어패럴 골프 스웨터,Titleist Apparel Golf Sweater,타이틀리스트 어패럴,80,32000,40,400,183486,titleist sweater;golf knitwear;men's golf apparel,0,domeggook-com;ownerclan-com;golfzonmarket-com
+golf-gear,17,PXG 어패럴 골프 바이저,PXG Apparel Golf Visor,PXG 어패럴,35,14000,45,100,183486,pxg visor;golf headwear;stylish golf,0,domeggook-com;dometopia-com;golf-friend-co-kr
+golf-gear,18,캘러웨이 어패럴 여성 골프 스커트,Callaway Apparel Women's Golf Skirt,캘러웨이 어패럴,68,27200,40,300,183486,callaway golf skirt;women's golf wear;sporty skirt,0,domeggook-com;ownerclan-com;sellmoa-com
+golf-gear,19,와이드앵글 남성 골프 셔츠,Wide Angle Men's Golf Shirt,와이드앵글,60,24000,40,280,183486,wide angle golf shirt;men's polo;korean golf fashion,0,domeggook-com;golfzonmarket-com;domemae-com
+golf-gear,20,볼빅 골프 장갑,Volvik Golf Glove,볼빅,25,10000,45,70,183486,volvik glove;golf accessory;comfortable grip,0,domeggook-com;ownerclan-com;dometopia-com
+golf-gear,21,까스텔바작 골프 볼 마커,Castelbajac Golf Ball Marker,까스텔바작,20,8000,50,30,183486,castelbajac marker;golf accessory;designer golf,0,domeggook-com;sellmoa-com;golf-friend-co-kr
+golf-gear,22,핑 어패럴 여성 골프 자켓,Ping Apparel Women's Golf Jacket,핑 어패럴,110,44000,40,500,183486,ping golf jacket;women's outerwear;golf fashion,0,domeggook-com;golfzonmarket-com;domemae-com
+golf-gear,23,팬텀 골프화 주머니,Phantom Golf Shoe Bag,팬텀,30,12000,42,200,183486,phantom golf bag;shoe carrier;golf accessory,0,domeggook-com;ownerclan-com;dometopia-com
+golf-gear,24,빈폴골프 남성 골프 점퍼,Beanpole Golf Men's Golf Jumper,빈폴골프,130,52000,40,500,183486,beanpole golf jumper;men's golf outerwear;korean fashion,0,domeggook-com;sellmoa-com;golfzonmarket-com
+golf-gear,25,닥스골프 여성 골프 모자,Daks Golf Women's Golf Cap,닥스골프,45,18000,40,150,183486,daks golf cap;women's golf hat;stylish headwear,0,domeggook-com;ownerclan-com;domemae-com
+golf-gear,26,헤지스골프 남성 골프 티셔츠,Hazzys Golf Men's Golf T-shirt,헤지스골프,70,28000,40,280,183486,hazzys golf shirt;men's polo;korean sportswear,0,domeggook-com;golf-friend-co-kr;dometopia-com
+golf-gear,27,JDX 여성 골프 스웨터,JDX Women's Golf Sweater,JDX,88,35200,40,400,183486,jdx golf sweater;women's golf knit;warm golf wear,0,domeggook-com;ownerclan-com;sellmoa-com
+golf-gear,28,엘르골프 남성 골프 바지,Elle Golf Men's Golf Pants,엘르골프,78,31200,40,450,183486,elle golf pants;men's golf trousers;comfortable fit,0,domeggook-com;golfzonmarket-com;domemae-com
+golf-gear,29,풋조이 코리아 골프 장갑,FootJoy Korea Golf Glove,풋조이 코리아,28,11200,45,80,183486,footjoy golf glove;premium glove;grip technology,0,domeggook-com;ownerclan-com;golf-friend-co-kr
+golf-gear,30,세인트나인 골프 타월,Saintnine Golf Towel,세인트나인,22,8800,40,150,183486,saintnine golf towel;microfiber towel;golf accessory,0,domeggook-com;dometopia-com;sellmoa-com
+camping-gear,1,코베아 구이바다,Kovea GUiBada All-in-One Grill,코베아,120,48000,40,2500,16036,kovea grill;portable stove;korean camping gear,0,domeggook-com;ownerclan-com;camptree-co-kr
+camping-gear,2,헬리녹스 체어원,Helinox Chair One,헬리녹스,100,40000,40,900,16036,helinox chair;portable camping chair;ultralight gear,0,domeggook-com;dometopia-com;campingon-co-kr
+camping-gear,3,코오롱스포츠 등산 배낭,Kolon Sport Hiking Backpack,코오롱스포츠,85,34000,40,1200,16036,kolon sport backpack;hiking bag;outdoor gear,3,domeggook-com;ownerclan-com;sellmoa-com
+camping-gear,4,K2 등산화,K2 Hiking Boots,K2,110,44000,40,1500,16036,k2 hiking boots;outdoor footwear;trekking shoes,3,domeggook-com;camptree-co-kr;domemae-com
+camping-gear,5,블랙야크 캠핑 텐트,Blackyak Camping Tent,블랙야크,250,100000,40,4000,16036,blackyak tent;camping shelter;outdoor tent,3,domeggook-com;ownerclan-com;dometopia-com
+camping-gear,6,미니멀웍스 파워 스토브,Minimal Works Power Stove,미니멀웍스,70,28000,40,600,16036,minimal works stove;portable burner;camping cooking,0,domeggook-com;campingon-co-kr;domewh-com
+camping-gear,7,카즈미 캠핑 테이블,Kazmi Camping Table,카즈미,90,36000,40,3000,16036,kazmi table;folding camping table;outdoor furniture,0,domeggook-com;ownerclan-com;camptree-co-kr
+camping-gear,8,스노우라인 캠핑 코펠 세트,Snowline Camping Cookware Set,스노우라인,60,24000,40,1000,16036,snowline cookware;camping pot set;outdoor cooking,0,domeggook-com;dometopia-com;sellmoa-com
+camping-gear,9,크레모아 캠핑 랜턴,Claymore Camping Lantern,크레모아,55,22000,40,300,16036,claymore lantern;led camping light;portable lantern,0,domeggook-com;campingon-co-kr;domemae-com
+camping-gear,10,네파 등산 자켓,Nepa Hiking Jacket,네파,100,40000,40,700,16036,nepa jacket;outdoor jacket;waterproof jacket,0,domeggook-com;ownerclan-com;supercat-co-kr
+camping-gear,11,루메나 캠핑 선풍기,Lumena Camping Fan,루메나,45,18000,40,500,16036,lumena fan;portable fan;camping cooling,0,domeggook-com;dometopia-com;camptree-co-kr
+camping-gear,12,노스피크 캠핑 매트,Northpeak Camping Mat,노스피크,70,28000,40,1500,16036,northpeak mat;sleeping pad;camping comfort,0,domeggook-com;ownerclan-com;campingon-co-kr
+camping-gear,13,제드코리아 캠핑 침낭,Jed Korea Camping Sleeping Bag,제드코리아,80,32000,40,1800,16036,jed korea sleeping bag;camping quilt;outdoor sleeping,0,domeggook-com;sellmoa-com;domemae-com
+camping-gear,14,지프 캠핑 릴렉스 체어,Jeep Camping Relax Chair,지프 캠핑,65,26000,40,2000,16036,jeep camping chair;folding chair;outdoor seating,0,domeggook-com;dometopia-com;camptree-co-kr
+camping-gear,15,내셔널지오그래픽 캠핑 웨건,National Geographic Camping Wagon,내셔널지오그래픽,150,60000,40,8000,16036,national geographic wagon;folding cart;camping transport,0,domeggook-com;ownerclan-com;campingon-co-kr
+camping-gear,16,코베아 캠핑 버너,Kovea Camping Burner,코베아,40,16000,40,400,16036,kovea burner;portable stove;gas stove,0,domeggook-com;ownerclan-com;camptree-co-kr
+camping-gear,17,헬리녹스 테이블원,Helinox Table One,헬리녹스,110,44000,40,700,16036,helinox table;ultralight table;camping furniture,0,domeggook-com;dometopia-com;campingon-co-kr
+camping-gear,18,코오롱스포츠 아웃도어 티셔츠,Kolon Sport Outdoor T-shirt,코오롱스포츠,50,20000,40,250,16036,kolon sport shirt;hiking tee;quick dry shirt,0,domeggook-com;ownerclan-com;sellmoa-com
+camping-gear,19,K2 캠핑 컵 세트,K2 Camping Cup Set,K2,30,12000,40,300,16036,k2 camping cups;outdoor tableware;stainless steel cups,0,domeggook-com;camptree-co-kr;domemae-com
+camping-gear,20,블랙야크 등산 스틱,Blackyak Hiking Poles,블랙야크,60,24000,40,500,16036,blackyak hiking poles;trekking poles;outdoor equipment,0,domeggook-com;ownerclan-com;dometopia-com
+camping-gear,21,미니멀웍스 인디언 행어,Minimal Works Indian Hanger,미니멀웍스,80,32000,40,1000,16036,minimal works hanger;camping organizer;gear stand,-2,domeggook-com;campingon-co-kr;domewh-com
+camping-gear,22,카즈미 캠핑 의자,Kazmi Camping Chair,카즈미,55,22000,40,1500,16036,kazmi chair;folding camping chair;outdoor seating,-4,domeggook-com;ownerclan-com;camptree-co-kr
+camping-gear,23,스노우라인 캠핑 랜턴 스탠드,Snowline Camping Lantern Stand,스노우라인,45,18000,40,800,16036,snowline lantern stand;camping light pole;outdoor lighting,0,domeggook-com;dometopia-com;sellmoa-com
+camping-gear,24,크레모아 헤드 랜턴,Claymore Headlamp,크레모아,40,16000,40,150,16036,claymore headlamp;camping head light;portable light,0,domeggook-com;campingon-co-kr;domemae-com
+camping-gear,25,네파 아웃도어 팬츠,Nepa Outdoor Pants,네파,75,30000,40,600,16036,nepa pants;hiking trousers;trekking pants,0,domeggook-com;ownerclan-com;supercat-co-kr
+camping-gear,26,루메나 무선 청소기,Lumena Cordless Vacuum Cleaner,루메나,65,26000,40,800,16036,lumena vacuum;portable vacuum;car camping,0,domeggook-com;dometopia-com;camptree-co-kr
+camping-gear,27,노스피크 캠핑 쉘프,Northpeak Camping Shelf,노스피크,90,36000,40,2000,16036,northpeak shelf;camping storage;folding shelf,0,domeggook-com;ownerclan-com;campingon-co-kr
+camping-gear,28,제드코리아 캠핑 타프,Jed Korea Camping Tarp,제드코리아,110,44000,40,2500,16036,jed korea tarp;camping shelter;sun shade,0,domeggook-com;sellmoa-com;domemae-com
+camping-gear,29,지프 캠핑 키친 테이블,Jeep Camping Kitchen Table,지프 캠핑,130,52000,40,5000,16036,jeep camping kitchen;outdoor cooking station;folding kitchen,0,domeggook-com;dometopia-com;camptree-co-kr
+camping-gear,30,내셔널지오그래픽 캠핑 컵,National Geographic Camping Cup,내셔널지오그래픽,25,10000,40,200,16036,national geographic cup;camping mug;outdoor cup,0,domeggook-com;ownerclan-com;campingon-co-kr
+auto-accessories,1,현대모비스 차량용 공기청정기,Hyundai Mobis Car Air Purifier,현대모비스,65,26000,40,500,6030,hyundai air purifier;car air cleaner;auto accessory,0,domeggook-com;ownerclan-com;carex-co-kr
+auto-accessories,2,불스원샷 연료첨가제,Bullsone Shot Fuel Additive,불스원,28,11200,45,400,6030,bullsone additive;fuel cleaner;car maintenance,0,domeggook-com;dometopia-com;car-mall-co-kr
+auto-accessories,3,아이나비 블랙박스,Thinkware Dash Cam,아이나비,150,60000,40,800,6030,thinkware dashcam;car blackbox;driving recorder,0,domeggook-com;ownerclan-com;sellmoa-com
+auto-accessories,4,파인뷰 네비게이션,FineVu Navigation System,파인뷰,180,72000,40,1000,6030,finevu navigation;car gps;korean navigation,0,domeggook-com;carex-co-kr;domemae-com
+auto-accessories,5,더클래스 차량용 방향제,The Class Car Air Freshener,더클래스,15,6000,50,100,6030,car air freshener;the class;auto fragrance,0,domeggook-com;ownerclan-com;dometopia-com
+auto-accessories,6,HL만도 차량용 공기압 측정기,HL Mando Car Tire Pressure Gauge,HL만도,35,14000,42,200,6030,hl mando gauge;tire pressure monitor;car safety,0,domeggook-com;sellmoa-com;domewh-com
+auto-accessories,7,카카오프렌즈 차량용 목쿠션,Kakao Friends Car Neck Pillow,카카오프렌즈,25,10000,45,300,6030,kakao car pillow;neck support;cute car accessory,0,domeggook-com;ownerclan-com;supercat-co-kr
+auto-accessories,8,기아 차량용 쓰레기통,Kia Car Trash Can,기아,20,8000,48,250,6030,kia trash can;car organizer;auto interior,0,domeggook-com;dometopia-com;carex-co-kr
+auto-accessories,9,메이튼 차량용 핸드폰 거치대,Mayton Car Phone Holder,메이튼,22,8800,45,150,6030,mayton phone holder;car mount;smartphone holder,0,domeggook-com;sellmoa-com;car-mall-co-kr
+auto-accessories,10,라인프렌즈 차량용 햇빛가리개,Line Friends Car Sun Shade,라인프렌즈,18,7200,50,200,6030,line friends sunshade;car window shade;cute car accessory,0,domeggook-com;ownerclan-com;domemae-com
+auto-accessories,11,아이로드 블랙박스,Iroad Dash Cam,아이로드,130,52000,40,700,6030,iroad dashcam;car blackbox;full hd recorder,0,domeggook-com;dometopia-com;supercat-co-kr
+auto-accessories,12,유라이브 블랙박스,Urive Dash Cam,유라이브,140,56000,40,750,6030,urive dashcam;car camera;driving safety,0,domeggook-com;carex-co-kr;domemae-com
+auto-accessories,13,훠링 차량용 방향제,Hworing Car Air Freshener,훠링,12,4800,50,80,6030,hworing air freshener;car scent;auto fragrance,0,domeggook-com;ownerclan-com;sellmoa-com
+auto-accessories,14,오토클로버 차량용 청소기,Autoclover Car Vacuum Cleaner,오토클로버,40,16000,40,800,6030,autoclover vacuum;car cleaner;portable vacuum,0,domeggook-com;dometopia-com;car-mall-co-kr
+auto-accessories,15,모티모 차량용 스마트폰 충전기,Motimo Car Smartphone Charger,모티모,25,10000,45,120,6030,motimo car charger;usb car charger;fast charger,0,domeggook-com;ownerclan-com;domewh-com
+auto-accessories,16,현대모비스 차량용 와이퍼,Hyundai Mobis Car Wiper Blades,현대모비스,30,12000,40,300,6030,hyundai wiper;car wiper blades;auto parts,0,domeggook-com;ownerclan-com;carex-co-kr
+auto-accessories,17,불스원 차량용 세정제,Bullsone Car Cleaner,불스원,20,8000,45,500,6030,bullsone cleaner;car wash;auto detailing,0,domeggook-com;dometopia-com;car-mall-co-kr
+auto-accessories,18,아이나비 차량용 HUD,Thinkware Car HUD,아이나비,90,36000,40,300,6030,thinkware hud;head up display;car display,0,domeggook-com;ownerclan-com;sellmoa-com
+auto-accessories,19,파인뷰 후방 카메라,FineVu Rear View Camera,파인뷰,70,28000,40,250,6030,finevu camera;backup camera;car safety camera,0,domeggook-com;carex-co-kr;domemae-com
+auto-accessories,20,더클래스 차량용 코일 매트,The Class Car Coil Mat,더클래스,50,20000,40,2000,6030,car coil mat;floor mat;auto interior,0,domeggook-com;ownerclan-com;dometopia-com
+auto-accessories,21,HL만도 차량용 스마트키 케이스,HL Mando Car Smart Key Case,HL만도,20,8000,45,80,6030,hl mando key case;smart key cover;car key accessory,0,domeggook-com;sellmoa-com;domewh-com
+auto-accessories,22,카카오프렌즈 차량용 컵홀더,Kakao Friends Car Cup Holder,카카오프렌즈,16,6400,50,150,6030,kakao cup holder;car organizer;cute car accessory,0,domeggook-com;ownerclan-com;supercat-co-kr
+auto-accessories,23,기아 차량용 시트 커버,Kia Car Seat Cover,기아,80,32000,40,1500,6030,kia seat cover;car interior;protective cover,0,domeggook-com;dometopia-com;carex-co-kr
+auto-accessories,24,메이튼 차량용 무선 충전기,Mayton Car Wireless Charger,메이튼,35,14000,42,200,6030,mayton wireless charger;car qi charger;phone charger,0,domeggook-com;sellmoa-com;car-mall-co-kr
+auto-accessories,25,라인프렌즈 차량용 스티어링 휠 커버,Line Friends Car Steering Wheel Cover,라인프렌즈,28,11200,45,300,6030,line friends steering wheel;car wheel cover;cute car accessory,0,domeggook-com;ownerclan-com;domemae-com
+auto-accessories,26,아이로드 차량용 보조배터리,Iroad Car Auxiliary Battery,아이로드,110,44000,40,1200,6030,iroad battery;car power bank;dashcam battery,0,domeggook-com;dometopia-com;supercat-co-kr
+auto-accessories,27,유라이브 차량용 하이패스,Urive Car Hi-Pass System,유라이브,60,24000,40,200,6030,urive hi-pass;toll pass;car payment system,0,domeggook-com;carex-co-kr;domemae-com
+auto-accessories,28,훠링 차량용 컵홀더 확장기,Hworing Car Cup Holder Expander,훠링,18,7200,45,180,6030,hworing cup holder;car organizer;cup holder adapter,0,domeggook-com;ownerclan-com;sellmoa-com
+auto-accessories,29,오토클로버 차량용 트렁크 정리함,Autoclover Car Trunk Organizer,오토클로버,45,18000,40,1000,6030,autoclover trunk organizer;car storage;trunk storage,0,domeggook-com;dometopia-com;car-mall-co-kr
+auto-accessories,30,모티모 차량용 헤드레스트 모니터,Motimo Car Headrest Monitor,모티모,95,38000,40,1500,6030,motimo headrest monitor;car entertainment;rear seat monitor,0,domeggook-com;ownerclan-com;domewh-com
+k-beauty-devices,1,메디큐브 에이지알 EMS 샷,Medicube Age-R EMS Shot Device,메디큐브,289,120000,58,450,18435,korean beauty device;ems massager;medicube,0,domeggook-com;ownerclan-com;beautyn-co-kr
+k-beauty-devices,2,LG 프라엘 더마 LED 마스크,LG Pra.L Derma LED Mask,LG 프라엘,650,280000,57,500,18435,lg pra.l;led mask;skin care device,0,ownerclan-com;dometopia-com;koreabeauty-co-kr
+k-beauty-devices,3,셀리턴 LED 마스크 프리미엄,Cellreturn LED Mask Premium,셀리턴,720,300000,60,480,18435,cellreturn;led therapy;anti-aging device,2,domeggook-com;sellmoa-com;beautyn-co-kr
+k-beauty-devices,4,듀얼소닉 맥시멈,Dualsonic Maximum HIFU Device,듀얼소닉,990,420000,57,400,18435,hifu device;dualsonic;face lifting,0,ownerclan-com;dometopia-com;koreabeauty-co-kr
+k-beauty-devices,5,바나브 UP6 멀티 디바이스,VANAV UP6 Multi Skincare Device,바나브,350,150000,57,380,18435,vanav;galvanic device;skin care tool,0,domeggook-com;beautyn-co-kr;domemae-com
+k-beauty-devices,6,메이크온 스킨 라이트 테라피,MakeON Skin Light Therapy,메이크온,180,75000,58,250,18435,makeon;light therapy;skin tone care,-3,ownerclan-com;sellmoa-com;supercat-co-kr
+k-beauty-devices,7,실큰 페이스타이트 2.0,Silk'n Facetite 2.0 RF Device,실큰,299,125000,58,300,18435,silkn;rf device;collagen boost,0,domeggook-com;dometopia-com;beautyn-co-kr
+k-beauty-devices,8,누페이스 트리니티,NuFACE Trinity Facial Toning Device,누페이스,325,135000,58,320,18435,nuface;microcurrent;facial toning,0,ownerclan-com;koreabeauty-co-kr;domemae-com
+k-beauty-devices,9,아띠베뷰티 울트라 리프팅,Attibe Beauty Ultra Lifting Device,아띠베뷰티,480,200000,58,400,18435,attibe beauty;lifting device;skin elasticity,0,domeggook-com;sellmoa-com;supercat-co-kr
+k-beauty-devices,10,DPC 스킨샷 LED 마스크,DPC Skinshot LED Mask,DPC,250,105000,58,350,18435,dpc;led mask;skin rejuvenation,0,ownerclan-com;dometopia-com;beautyn-co-kr
+k-beauty-devices,11,엘리닉 인텐시브 LED 마스크,Elinig Intensive LED Mask,엘리닉,550,230000,58,470,18435,elinig;led mask;anti-aging,0,domeggook-com;koreabeauty-co-kr;domemae-com
+k-beauty-devices,12,트리아뷰티 스킨 리뉴 레이저,Tria Beauty Skin Rejuvenating Laser,트리아뷰티,400,170000,57,300,18435,tria beauty;laser treatment;skin renewal,0,ownerclan-com;sellmoa-com;supercat-co-kr
+k-beauty-devices,13,리클레어 갈바닉 이온 마사지기,Reclar Galvanic Ion Massager,리클레어,150,60000,60,200,18435,reclar;galvanic device;ion therapy,0,domeggook-com;dometopia-com;beautyn-co-kr
+k-beauty-devices,14,야만 RF 보떼 포토플러스,Ya-Man RF Beaute Photo PLUS,야만,420,180000,57,380,18435,ya-man;rf device;photo rejuvenation,0,ownerclan-com;koreabeauty-co-kr;domemae-com
+k-beauty-devices,15,센텔리안24 마데카 프라임,Centellian24 Madeca Prime Device,센텔리안24,220,90000,59,280,18435,centellian24;madeca device;skin soothing,0,domeggook-com;sellmoa-com;supercat-co-kr
+k-beauty-devices,16,메디큐브 제로 모공 패드,Medicube Zero Pore Pad,메디큐브,25,10000,60,150,11233,pore care;korean skincare;medicube pad,0,domeggook-com;ownerclan-com;beautyn-co-kr
+k-beauty-devices,17,LG 프라엘 초음파 클렌저,LG Pra.L Ultrasonic Cleanser,LG 프라엘,120,50000,58,200,18435,ultrasonic cleanser;lg pra.l;deep cleansing,0,ownerclan-com;dometopia-com;koreabeauty-co-kr
+k-beauty-devices,18,셀리턴 넥클레이,Cellreturn Neckle Ray Neck Device,셀리턴,300,125000,58,350,18435,neck care;cellreturn;anti-wrinkle,0,domeggook-com;sellmoa-com;beautyn-co-kr
+k-beauty-devices,19,바나브 핫앤쿨 스킨 핏,VANAV Hot & Cool Skin Fit,바나브,190,80000,58,250,18435,hot & cool device;vanav;skin soothing,0,domeggook-com;beautyn-co-kr;domemae-com
+k-beauty-devices,20,메이크온 마그네틱 클렌저,MakeON Magnetic Cleanser,메이크온,90,35000,61,180,18435,magnetic cleanser;makeon;facial brush,0,ownerclan-com;sellmoa-com;supercat-co-kr
+k-beauty-devices,21,실큰 인피니티 제모기,Silk'n Infinity Hair Removal Device,실큰,280,115000,59,400,18435,ipl hair removal;silkn;home epilator,0,domeggook-com;dometopia-com;beautyn-co-kr
+k-beauty-devices,22,누페이스 젤 프라이머,NuFACE Gel Primer,누페이스,30,12000,60,100,11233,nuface gel;microcurrent primer;conductive gel,0,ownerclan-com;koreabeauty-co-kr;domemae-com
+k-beauty-devices,23,DPC 스킨 아이론,DPC Skin Iron Device,DPC,180,75000,58,250,18435,dpc;skin iron;wrinkle care,0,ownerclan-com;dometopia-com;beautyn-co-kr
+k-beauty-devices,24,엘리닉 LED 넥 마스크,Elinig LED Neck Mask,엘리닉,280,115000,59,380,18435,elinig;neck care;led therapy,0,domeggook-com;koreabeauty-co-kr;domemae-com
+k-beauty-devices,25,트리아뷰티 포지티브 스킨 퍼펙팅 세럼,Tria Beauty Positively Clear Skin Perfecting Serum,트리아뷰티,60,25000,58,120,11233,tria beauty;acne serum;skin perfecting,0,ownerclan-com;sellmoa-com;supercat-co-kr
+k-beauty-devices,26,리클레어 갈바닉 미스트,Reclar Galvanic Mist Sprayer,리클레어,80,30000,62,150,18435,reclar;galvanic mist;facial hydration,0,domeggook-com;dometopia-com;beautyn-co-kr
+k-beauty-devices,27,야만 RF 보떼 캐비스파,Ya-Man RF Beaute Cavispa RF Core,야만,380,160000,58,350,18435,ya-man;cavispa;body slimming,0,ownerclan-com;koreabeauty-co-kr;domemae-com
+k-beauty-devices,28,센텔리안24 마데카 크림,Centellian24 Madeca Cream,센텔리안24,28,11000,61,100,11233,madeca cream;centellian24;skin barrier,0,domeggook-com;sellmoa-com;supercat-co-kr
+k-beauty-devices,29,한국형 고주파 마사지기,Korean RF Facial Massager,아띠베뷰티,150,60000,60,250,18435,rf massager;korean beauty;skin tightening,0,domeggook-com;dometopia-com;beautyn-co-kr
+k-beauty-devices,30,휴대용 LED 피부 관리기,Portable LED Skin Care Device,메디큐브,70,28000,60,180,18435,portable led;skin therapy;mini beauty device,0,ownerclan-com;sellmoa-com;domemae-com
+pet-supplies,1,하림펫푸드 더리얼 그레인프리 사료,Harim Pet Food The Real Grain Free,하림펫푸드,45,18000,60,1200,1281,grain free dog food;korean pet food;harim,0,domeggook-com;ownerclan-com;petclub-co-kr
+pet-supplies,2,페스룸 릴렉스 샤워,Pethroom Relax Shower Head,페스룸,35,14000,60,300,1281,pet shower;pethroom;dog bathing,0,domeggook-com;dometopia-com;petmart-co-kr
+pet-supplies,3,바잇미 강아지 수제 간식 세트,Biteme Handmade Dog Treats Set,바잇미,28,11000,61,250,1281,dog treats;biteme;korean pet snacks,0,ownerclan-com;sellmoa-com;supercat-co-kr
+pet-supplies,4,하이포닉 저자극 샴푸,Hypoallergenic Pet Shampoo,하이포닉,22,9000,59,400,1281,pet shampoo;hypoallergenic;dog grooming,0,domeggook-com;petclub-co-kr;domemae-com
+pet-supplies,5,아르르 꿀잠 방석,Arrr Honey Sleep Pet Cushion,아르르,60,25000,58,800,1281,pet cushion;arrr;dog bed,0,ownerclan-com;dometopia-com;petmart-co-kr
+pet-supplies,6,도그아이 눈물 지우개,Dog Eye Tear Stain Remover,도그아이,18,7000,61,150,1281,tear stain remover;dog eye care;pet grooming,0,domeggook-com;sellmoa-com;supercat-co-kr
+pet-supplies,7,넬로 펫 드라이룸,Nello Pet Dry Room,넬로,400,160000,60,4000,1281,pet dryer;nello;dog grooming machine,0,ownerclan-com;dometopia-com;petclub-co-kr
+pet-supplies,8,브릿지독 하네스,Bridge Dog Harness,브릿지독,55,22000,60,200,1281,dog harness;bridge dog;pet walking,0,domeggook-com;petmart-co-kr;domemae-com
+pet-supplies,9,리카리카 강아지 옷,RicaRica Dog Clothes,리카리카,30,12000,60,150,1281,dog apparel;ricarica;pet fashion,0,ownerclan-com;sellmoa-com;supercat-co-kr
+pet-supplies,10,마이베프 영양제,Myvef Pet Supplement,마이베프,25,10000,60,100,1281,pet supplement;myvef;dog health,0,domeggook-com;petclub-co-kr;dometopia-com
+pet-supplies,11,어니스트밀 동결건조 간식,Honest Meal Freeze-Dried Treats,어니스트밀,20,8000,60,80,1281,freeze dried treats;honest meal;dog snacks,0,ownerclan-com;petmart-co-kr;domemae-com
+pet-supplies,12,네츄럴코어 유기농 사료,Natural Core Organic Dog Food,네츄럴코어,50,20000,60,1500,1281,organic dog food;natural core;premium pet food,0,domeggook-com;sellmoa-com;supercat-co-kr
+pet-supplies,13,강쥐님수라상 한방 보양식,Gangjunim Surasang Herbal Pet Food,강쥐님수라상,38,15000,61,300,1281,herbal pet food;korean pet cuisine;dog health food,0,ownerclan-com;petclub-co-kr;dometopia-com
+pet-supplies,14,펫프렌즈 배변패드,Petfriends Pet Training Pads,펫프렌즈,20,8000,60,500,1281,pet pads;petfriends;dog training,0,domeggook-com;petmart-co-kr;domemae-com
+pet-supplies,15,와우독 노즈워크 장난감,Wowdog Nose Work Toy,와우독,25,10000,60,200,1281,nose work toy;wowdog;dog puzzle toy,0,ownerclan-com;sellmoa-com;supercat-co-kr
+pet-supplies,16,강아지 자동 급식기,Automatic Dog Feeder,넬로,70,28000,60,1000,1281,auto pet feeder;dog food dispenser;smart feeder,0,domeggook-com;ownerclan-com;petclub-co-kr
+pet-supplies,17,고양이 스크래쳐 타워,Cat Scratching Tower,페스룸,80,32000,60,2500,1281,cat tree;scratching post;cat furniture,0,dometopia-com;petmart-co-kr;domemae-com
+pet-supplies,18,반려동물 이동 가방,Pet Carrier Bag,아르르,50,20000,60,700,1281,dog carrier;pet travel bag;cat carrier,0,sellmoa-com;supercat-co-kr;domeggook-com
+pet-supplies,19,강아지 치약 칫솔 세트,Dog Toothbrush & Toothpaste Set,하이포닉,15,6000,60,100,1281,dog dental care;pet oral hygiene;dog toothpaste,0,ownerclan-com;petclub-co-kr;dometopia-com
+pet-supplies,20,고양이 자동 장난감,Automatic Cat Toy,와우독,25,10000,60,180,1281,cat laser toy;interactive cat toy;pet play,0,domeggook-com;petmart-co-kr;domemae-com
+pet-supplies,21,반려동물 쿨매트,Pet Cooling Mat,아르르,30,12000,60,400,1281,dog cooling mat;pet summer;cooling pad,0,sellmoa-com;supercat-co-kr;domeggook-com
+pet-supplies,22,강아지 배변 봉투 디스펜서,Dog Poop Bag Dispenser,펫프렌즈,10,4000,60,50,1281,poop bag holder;dog waste bags;pet cleanup,0,ownerclan-com;petclub-co-kr;dometopia-com
+pet-supplies,23,고양이 정수기,Cat Water Fountain,페스룸,40,16000,60,600,1281,pet water dispenser;cat fountain;automatic waterer,0,domeggook-com;petmart-co-kr;domemae-com
+pet-supplies,24,반려동물 미용 가위 세트,Pet Grooming Scissors Set,하이포닉,28,11000,61,200,1281,pet scissors;dog grooming kit;pet clippers,0,sellmoa-com;supercat-co-kr;domeggook-com
+pet-supplies,25,강아지 뼈다귀 장난감,Dog Bone Chew Toy,와우독,12,5000,58,100,1281,dog chew toy;durable dog toy;pet play,0,ownerclan-com;petclub-co-kr;dometopia-com
+pet-supplies,26,고양이 캣닢 스프레이,Catnip Spray for Cats,바잇미,10,4000,60,80,1281,catnip;cat spray;cat enrichment,0,domeggook-com;petmart-co-kr;domemae-com
+pet-supplies,27,반려동물 탈취제,Pet Odor Eliminator,아르르,15,6000,60,250,1281,pet deodorizer;odor spray;home pet care,0,sellmoa-com;supercat-co-kr;domeggook-com
+pet-supplies,28,강아지 실리콘 밥그릇,Silicone Dog Bowl,브릿지독,18,7000,61,150,1281,dog bowl;collapsible bowl;pet feeding,0,ownerclan-com;petclub-co-kr;dometopia-com
+pet-supplies,29,고양이 낚싯대 장난감,Cat Wand Toy,리카리카,8,3000,62,30,1281,cat teaser;interactive cat toy;feather wand,0,domeggook-com;petmart-co-kr;domemae-com
+pet-supplies,30,반려동물 목욕 타월,Pet Bath Towel,페스룸,15,6000,60,200,1281,dog towel;pet drying;microfiber towel,0,sellmoa-com;supercat-co-kr;domeggook-com
+esports-merch,1,T1 2023 월즈 우승 기념 유니폼,T1 2023 Worlds Championship Jersey,T1,99,40000,59,300,183110,t1 jersey;worlds 2023;faker merch,0,domeggook-com;ownerclan-com;supercat-co-kr
+esports-merch,2,Gen.G 2024 시즌 공식 후드티,Gen.G 2024 Official Hoodie,Gen.G,75,30000,60,500,183110,gen.g hoodie;lck merch;esports apparel,0,dometopia-com;domemae-com;sellmoa-com
+esports-merch,3,Dplus KIA 팀 로고 티셔츠,Dplus KIA Team Logo T-Shirt,Dplus KIA,35,14000,60,200,183110,dplus kia;lck t-shirt;esports fanwear,0,ownerclan-com;pcbangdomae-com;compuzone-co-kr
+esports-merch,4,Hanwha Life Esports 마우스패드,Hanwha Life Esports Mouse Pad,Hanwha Life Esports,20,8000,60,150,183110,hle mousepad;gaming gear;esports accessories,0,domeggook-com;supercat-co-kr;domemae-com
+esports-merch,5,DRX 팀 스냅백 모자,DRX Team Snapback Cap,DRX,40,16000,60,120,183110,drx cap;esports hat;lck fan merch,0,ownerclan-com;sellmoa-com;dometopia-com
+esports-merch,6,KT Rolster 응원 타월,KT Rolster Cheering Towel,KT Rolster,15,6000,60,100,183110,kt rolster;esports towel;fan support,0,domeggook-com;pcbangdomae-com;domemall-co-kr
+esports-merch,7,LCK 공식 로고 스티커 팩,LCK Official Logo Sticker Pack,LCK,10,4000,60,30,183110,lck stickers;esports decals;league of legends,0,ownerclan-com;supercat-co-kr;domemae-com
+esports-merch,8,Riot Store Korea 챔피언 피규어,Riot Store Korea Champion Figure,Riot Store Korea,60,25000,58,300,183110,league of legends figure;riot games;collector's item,0,dometopia-com;sellmoa-com;compuzone-co-kr
+esports-merch,9,Nongshim RedForce 키링,Nongshim RedForce Keychain,Nongshim RedForce,12,5000,58,50,183110,nongshim redforce;esports keychain;lck merch,0,domeggook-com;ownerclan-com;pcbangdomae-com
+esports-merch,10,Kwangdong Freecs 게이밍 장갑,Kwangdong Freecs Gaming Gloves,Kwangdong Freecs,25,10000,60,80,183110,kwangdong freecs;gaming gloves;esports accessories,0,supercat-co-kr;domemae-com;sellmoa-com
+esports-merch,11,FearX 팀 로고 머그컵,FearX Team Logo Mug,FearX,18,7000,61,300,183110,fearx mug;esports cup;fan merchandise,0,ownerclan-com;dometopia-com;domemall-co-kr
+esports-merch,12,OKSavingsBank BRION 폰케이스,OKSavingsBank BRION Phone Case,OKSavingsBank BRION,22,9000,59,80,183110,brion phone case;lck phone accessory;esports fan,0,domeggook-com;pcbangdomae-com;compuzone-co-kr
+esports-merch,13,Superplay 게이밍 헤드셋,Superplay Gaming Headset,Superplay,80,32000,60,400,183110,gaming headset;superplay;esports audio,0,ownerclan-com;supercat-co-kr;domemae-com
+esports-merch,14,Team Korea (KeSPA) 국가대표 유니폼,Team Korea (KeSPA) National Team Jersey,Team Korea (KeSPA),85,35000,59,300,183110,team korea esports;kespa jersey;national team,0,dometopia-com;sellmoa-com;domemall-co-kr
+esports-merch,15,Overwatch League (Seoul Dynasty) 져지,Overwatch League (Seoul Dynasty) Jersey,Overwatch League (Seoul Dynasty),70,28000,60,280,183110,seoul dynasty;overwatch league;esports jersey,0,domeggook-com;ownerclan-com;pcbangdomae-com
+esports-merch,16,T1 로고 뱃지,T1 Logo Pin Badge,T1,8,3000,62,20,183110,t1 pin;esports badge;faker merch,0,domeggook-com;ownerclan-com;supercat-co-kr
+esports-merch,17,Gen.G 게이밍 키보드,Gen.G Gaming Keyboard,Gen.G,120,50000,58,800,183110,gaming keyboard;gen.g gear;mechanical keyboard,0,dometopia-com;domemae-com;compuzone-co-kr
+esports-merch,18,Dplus KIA 팀 스카프,Dplus KIA Team Scarf,Dplus KIA,25,10000,60,100,183110,dplus kia;esports scarf;fan accessory,0,ownerclan-com;pcbangdomae-com;sellmoa-com
+esports-merch,19,Hanwha Life Esports 텀블러,Hanwha Life Esports Tumbler,Hanwha Life Esports,20,8000,60,250,183110,hle tumbler;esports drinkware;fan gear,0,domeggook-com;supercat-co-kr;domemae-com
+esports-merch,20,DRX 게이밍 의자,DRX Gaming Chair,DRX,250,100000,60,15000,183110,gaming chair;drx chair;esports furniture,0,ownerclan-com;dometopia-com;domemall-co-kr
+esports-merch,21,KT Rolster 팀 로고 볼펜,KT Rolster Team Logo Ballpoint Pen,KT Rolster,8,3000,62,30,183110,kt rolster;esports pen;fan stationery,0,domeggook-com;pcbangdomae-com;sellmoa-com
+esports-merch,22,LCK 팀 로고 마스크,LCK Team Logo Face Mask,LCK,12,5000,58,50,183110,lck mask;esports face mask;fan accessory,0,ownerclan-com;supercat-co-kr;domemae-com
+esports-merch,23,Riot Store Korea 포로 인형,Riot Store Korea Poro Plush Toy,Riot Store Korea,30,12000,60,150,183110,poro plush;league of legends toy;riot games merch,0,dometopia-com;sellmoa-com;compuzone-co-kr
+esports-merch,24,Nongshim RedForce 게이밍 마우스,Nongshim RedForce Gaming Mouse,Nongshim RedForce,60,25000,58,200,183110,gaming mouse;nongshim redforce;esports peripheral,0,domeggook-com;ownerclan-com;pcbangdomae-com
+esports-merch,25,Kwangdong Freecs 팀 로고 후드티,Kwangdong Freecs Team Logo Hoodie,Kwangdong Freecs,70,28000,60,450,183110,kwangdong freecs;lck hoodie;esports apparel,0,supercat-co-kr;domemae-com;sellmoa-com
+esports-merch,26,FearX 팀 로고 에코백,FearX Team Logo Eco Bag,FearX,18,7000,61,100,183110,fearx eco bag;esports tote bag;fan accessory,0,ownerclan-com;dometopia-com;domemall-co-kr
+esports-merch,27,OKSavingsBank BRION 팀 로고 배지,OKSavingsBank BRION Team Logo Badge,OKSavingsBank BRION,8,3000,62,20,183110,brion badge;lck pin;esports collectible,0,domeggook-com;pcbangdomae-com;compuzone-co-kr
+esports-merch,28,Superplay 게이밍 마우스패드,Superplay Gaming Mouse Pad,Superplay,20,8000,60,150,183110,gaming mousepad;superplay;esports accessory,0,ownerclan-com;supercat-co-kr;domemae-com
+esports-merch,29,Team Korea (KeSPA) 팀 로고 티셔츠,Team Korea (KeSPA) Team Logo T-Shirt,Team Korea (KeSPA),35,14000,60,200,183110,team korea esports;kespa t-shirt;fanwear,0,dometopia-com;sellmoa-com;domemall-co-kr
+esports-merch,30,Overwatch League (Seoul Dynasty) 후드티,Overwatch League (Seoul Dynasty) Hoodie,Overwatch League (Seoul Dynasty),75,30000,60,500,183110,seoul dynasty hoodie;overwatch league;esports apparel,0,domeggook-com;ownerclan-com;pcbangdomae-com
+kitchen-ware,1,락앤락 비스프리 밀폐용기 세트,LocknLock Bisfree Food Container Set,락앤락,55,22000,60,800,20625,locknlock;food container;korean kitchenware,0,domeggook-com;ownerclan-com;jubangdomae-com
+kitchen-ware,2,해피콜 다이아몬드 프라이팬,Happycall Diamond Frying Pan,해피콜,40,16000,60,700,20625,happycall;frying pan;non-stick pan,1,dometopia-com;domemae-com;kitchenart-co-kr
+kitchen-ware,3,쿠쿠 10인용 IH 압력밥솥,Cuckoo 10-Cup IH Pressure Rice Cooker,쿠쿠,280,110000,61,5000,20625,cuckoo rice cooker;ih pressure cooker;korean appliance,0,ownerclan-com;sellmoa-com;supercat-co-kr
+kitchen-ware,4,쿠첸 6인용 전기밥솥,Cuchen 6-Cup Electric Rice Cooker,쿠첸,150,60000,60,3000,20625,cuchen rice cooker;electric cooker;small appliance,0,domeggook-com;jubangdomae-com;domemall-co-kr
+kitchen-ware,5,네오플램 피카 인덕션 냄비,Neoflam Fika Induction Pot,네오플램,65,26000,60,1000,20625,neoflam;induction pot;ceramic cookware,0,ownerclan-com;dometopia-com;kitchenart-co-kr
+kitchen-ware,6,PN풍년 스테인리스 찜기,PN Poongnyun Stainless Steel Steamer,PN풍년,30,12000,60,500,20625,pn poongnyun;steamer pot;stainless steel,0,domeggook-com;domemae-com;sellmoa-com
+kitchen-ware,7,글라스락 스마트 밀폐용기,Glasslock Smart Food Container,글라스락,25,10000,60,400,20625,glasslock;glass container;food storage,0,ownerclan-com;supercat-co-kr;jubangdomae-com
+kitchen-ware,8,키친아트 통3중 프라이팬,Kitchen Art 3-Ply Frying Pan,키친아트,35,14000,60,600,20625,kitchen art;3-ply pan;stainless steel cookware,0,dometopia-com;domemall-co-kr;kitchenart-co-kr
+kitchen-ware,9,한국도자기 홈세트,Hankook Chinaware Dinnerware Set,한국도자기,120,48000,60,3000,20625,korean dinnerware;hankook chinaware;tableware set,0,domeggook-com;ownerclan-com;sellmoa-com
+kitchen-ware,10,광주요 한식기 세트,Kwangjuyo Korean Tableware Set,광주요,90,36000,60,2000,20625,kwangjuyo;korean tableware;ceramic dishes,0,domemae-com;supercat-co-kr;jubangdomae-com
+kitchen-ware,11,오덴세 아틀리에 접시,Odense Atelier Plate,오덴세,20,8000,60,300,20625,odense;ceramic plate;nordic design,0,ownerclan-com;dometopia-com;kitchenart-co-kr
+kitchen-ware,12,도루코 마이셰프 칼 세트,Dorco My Chef Knife Set,도루코 마이셰프,45,18000,60,700,20625,dorco knife;chef knife set;kitchen knives,0,domeggook-com;domemall-co-kr;sellmoa-com
+kitchen-ware,13,퀸센스 에어프라이어,Queensense Air Fryer,퀸센스,100,40000,60,4000,20625,air fryer;queensense;kitchen appliance,0,ownerclan-com;supercat-co-kr;jubangdomae-com
+kitchen-ware,14,행남자기 커피잔 세트,Haengnam Chinaware Coffee Cup Set,행남자기,50,20000,60,800,20625,haengnam chinaware;coffee set;korean ceramics,0,dometopia-com;domemae-com;kitchenart-co-kr
+kitchen-ware,15,김성훈도자기 면기,Kim Sunghoon Ceramic Noodle Bowl,김성훈도자기,30,12000,60,500,20625,korean pottery;noodle bowl;handmade ceramic,0,domeggook-com;ownerclan-com;sellmoa-com
+kitchen-ware,16,락앤락 물병,LocknLock Water Bottle,락앤락,15,6000,60,150,20625,locknlock;water bottle;bpa free,0,domeggook-com;ownerclan-com;jubangdomae-com
+kitchen-ware,17,해피콜 양면팬,Happycall Double Sided Pan,해피콜,50,20000,60,900,20625,happycall;double pan;grill pan,1,dometopia-com;domemae-com;kitchenart-co-kr
+kitchen-ware,18,쿠쿠 전기 주전자,Cuckoo Electric Kettle,쿠쿠,40,16000,60,700,20625,cuckoo kettle;electric water heater;kitchen appliance,0,ownerclan-com;sellmoa-com;supercat-co-kr
+kitchen-ware,19,쿠첸 인덕션 레인지,Cuchen Induction Range,쿠첸,200,80000,60,4000,20625,cuchen induction;portable stove;kitchen cooktop,0,domeggook-com;jubangdomae-com;domemall-co-kr
+kitchen-ware,20,네오플램 도마,Neoflam Cutting Board,네오플램,20,8000,60,300,20625,neoflam;cutting board;kitchen prep,0,ownerclan-com;dometopia-com;kitchenart-co-kr
+kitchen-ware,21,PN풍년 압력솥,PN Poongnyun Pressure Cooker,PN풍년,70,28000,60,1500,20625,pn poongnyun;pressure cooker;cookware,0,domeggook-com;domemae-com;sellmoa-com
+kitchen-ware,22,글라스락 유리컵 세트,Glasslock Glass Cup Set,글라스락,25,10000,60,600,20625,glasslock;glass cups;drinkware,-5,ownerclan-com;supercat-co-kr;jubangdomae-com
+kitchen-ware,23,키친아트 냄비 세트,Kitchen Art Pot Set,키친아트,80,32000,60,2500,20625,kitchen art;cookware set;stainless steel pots,0,dometopia-com;domemall-co-kr;kitchenart-co-kr
+kitchen-ware,24,한국도자기 머그컵,Hankook Chinaware Mug Cup,한국도자기,18,7000,61,250,20625,korean mug;hankook chinaware;ceramic mug,0,domeggook-com;ownerclan-com;sellmoa-com
+kitchen-ware,25,광주요 막걸리잔,Kwangjuyo Makgeolli Cup,광주요,22,9000,59,180,20625,makgeolli cup;korean traditional;kwangjuyo,0,domemae-com;supercat-co-kr;jubangdomae-com
+kitchen-ware,26,오덴세 앞접시,Odense Side Plate,오덴세,15,6000,60,200,20625,odense;small plate;ceramic dish,0,ownerclan-com;dometopia-com;kitchenart-co-kr
+kitchen-ware,27,도루코 마이셰프 가위,Dorco My Chef Kitchen Scissors,도루코 마이셰프,12,5000,58,80,20625,kitchen scissors;dorco;utility shears,0,domeggook-com;domemall-co-kr;sellmoa-com
+kitchen-ware,28,퀸센스 믹서기,Queensense Blender,퀸센스,60,24000,60,1200,20625,blender;queensense;kitchen appliance,0,ownerclan-com;supercat-co-kr;jubangdomae-com
+kitchen-ware,29,행남자기 밥그릇 국그릇 세트,Haengnam Chinaware Rice & Soup Bowl Set,행남자기,40,16000,60,900,20625,korean bowls;haengnam chinaware;rice bowl,0,dometopia-com;domemae-com;kitchenart-co-kr
+kitchen-ware,30,김성훈도자기 컵,Kim Sunghoon Ceramic Cup,김성훈도자기,20,8000,60,250,20625,korean pottery;ceramic cup;handmade cup,0,domeggook-com;ownerclan-com;sellmoa-com
+mens-fashion,1,솔리드옴므 오버사이즈 맨투맨,Solid Homme Oversized Sweatshirt,솔리드옴므,250,100000,60,400,57991,solid homme;korean designer;oversized sweatshirt,0,domeggook-com;ownerclan-com;gotomall-kr
+mens-fashion,2,우영미 로고 티셔츠,Wooyoungmi Logo T-Shirt,우영미,180,72000,60,250,57991,wooyoungmi;korean fashion;designer t-shirt,0,dometopia-com;domemae-com;ndm-kr
+mens-fashion,3,젠틀몬스터 선글라스,Gentle Monster Sunglasses,젠틀몬스터,300,120000,60,150,57991,gentle monster;korean eyewear;designer sunglasses,0,ownerclan-com;sellmoa-com;supercat-co-kr
+mens-fashion,4,커버낫 아치 로고 후드티,Covernat Arch Logo Hoodie,커버낫,80,32000,60,500,57991,covernat;korean streetwear;arch logo hoodie,0,domeggook-com;gotomall-kr;domemall-co-kr
+mens-fashion,5,디스이즈네버댓 로고 캡,Thisisneverthat Logo Cap,디스이즈네버댓,50,20000,60,100,57991,thisisneverthat;korean streetwear;logo cap,17,ownerclan-com;dometopia-com;ndm-kr
+mens-fashion,6,앤더슨벨 니트 스웨터,Andersson Bell Knit Sweater,앤더슨벨,150,60000,60,400,57991,andersson bell;korean designer;knitwear,0,domeggook-com;domemae-com;sellmoa-com
+mens-fashion,7,MCM 비세토스 벨트,MCM Visetos Belt,MCM,220,88000,60,200,57991,mcm belt;luxury belt;visetos pattern,0,ownerclan-com;supercat-co-kr;gotomall-kr
+mens-fashion,8,LMC 로고 티셔츠,LMC Logo T-Shirt,LMC,45,18000,60,200,57991,lmc;korean streetwear;graphic tee,0,dometopia-com;domemall-co-kr;ndm-kr
+mens-fashion,9,로우로우 백팩,RAWROW Backpack,로우로우,100,40000,60,800,57991,rawrow;korean bag;minimalist backpack,0,domeggook-com;ownerclan-com;sellmoa-com
+mens-fashion,10,쿠어 미니멀 자켓,Coor Minimal Jacket,쿠어,180,72000,60,700,57991,coor;korean minimalist;mens jacket,0,domemae-com;supercat-co-kr;gotomall-kr
+mens-fashion,11,토니웩 오버핏 셔츠,Tonywack Oversized Shirt,토니웩,90,36000,60,300,57991,tonywack;korean fashion;oversized shirt,0,ownerclan-com;dometopia-com;ndm-kr
+mens-fashion,12,블랭코브 메신저백,Blankof Messenger Bag,블랭코브,130,52000,60,600,57991,blankof;korean bag;messenger bag,0,domeggook-com;domemall-co-kr;sellmoa-com
+mens-fashion,13,손신발 더비슈즈,Sonshinbal Derby Shoes,손신발,160,64000,60,1200,57991,sonshinbal;korean shoes;derby shoes,0,ownerclan-com;supercat-co-kr;gotomall-kr
+mens-fashion,14,비욘드클로젯 도그 패치 맨투맨,Beyond Closet Dog Patch Sweatshirt,비욘드클로젯,110,44000,60,350,57991,beyond closet;dog patch;korean fashion,0,dometopia-com;domemae-com;ndm-kr
+mens-fashion,15,프로젝트 프로덕트 안경테,Project Produkt Eyeglasses Frame,프로젝트 프로덕트,200,80000,60,100,57991,project produkt;korean eyewear;designer glasses,0,domeggook-com;ownerclan-com;sellmoa-com
+mens-fashion,16,솔리드옴므 슬랙스,Solid Homme Slacks,솔리드옴므,200,80000,60,350,57991,solid homme;mens trousers;korean designer pants,0,domeggook-com;ownerclan-com;gotomall-kr
+mens-fashion,17,우영미 백로고 후드티,Wooyoungmi Back Logo Hoodie,우영미,350,140000,60,500,57991,wooyoungmi hoodie;korean luxury;back logo,0,dometopia-com;domemae-com;ndm-kr
+mens-fashion,18,젠틀몬스터 안경,Gentle Monster Glasses,젠틀몬스터,280,112000,60,120,57991,gentle monster;korean optical;designer glasses,0,ownerclan-com;sellmoa-com;supercat-co-kr
+mens-fashion,19,커버낫 로고 반팔티,Covernat Logo T-Shirt,커버낫,40,16000,60,180,57991,covernat tee;korean streetwear;summer t-shirt,0,domeggook-com;gotomall-kr;domemall-co-kr
+mens-fashion,20,디스이즈네버댓 맨투맨,Thisisneverthat Sweatshirt,디스이즈네버댓,90,36000,60,400,57991,thisisneverthat;korean fashion;crewneck sweatshirt,0,ownerclan-com;dometopia-com;ndm-kr
+mens-fashion,21,앤더슨벨 청바지,Andersson Bell Jeans,앤더슨벨,160,64000,60,600,57991,andersson bell;designer jeans;korean denim,0,domeggook-com;domemae-com;sellmoa-com
+mens-fashion,22,MCM 지갑,MCM Wallet,MCM,180,72000,60,100,57991,mcm wallet;luxury wallet;mens accessories,0,ownerclan-com;supercat-co-kr;gotomall-kr
+mens-fashion,23,LMC 후드티,LMC Hoodie,LMC,85,34000,60,450,57991,lmc hoodie;korean streetwear;graphic hoodie,0,dometopia-com;domemall-co-kr;ndm-kr
+mens-fashion,24,로우로우 크로스백,RAWROW Crossbody Bag,로우로우,70,28000,60,300,57991,rawrow bag;crossbody bag;korean design,0,domeggook-com;ownerclan-com;sellmoa-com
+mens-fashion,25,쿠어 울 니트,Coor Wool Knit Sweater,쿠어,120,48000,60,380,57991,coor knit;wool sweater;korean minimalist,0,domemae-com;supercat-co-kr;gotomall-kr
+mens-fashion,26,토니웩 가디건,Tonywack Cardigan,토니웩,110,44000,60,350,57991,tonywack;mens cardigan;korean fashion,0,ownerclan-com;dometopia-com;ndm-kr
+mens-fashion,27,블랭코브 토트백,Blankof Tote Bag,블랭코브,150,60000,60,500,57991,blankof tote;korean bag;canvas tote,0,domeggook-com;domemall-co-kr;sellmoa-com
+mens-fashion,28,손신발 첼시 부츠,Sonshinbal Chelsea Boots,손신발,200,80000,60,1500,57991,sonshinbal;chelsea boots;korean leather shoes,0,ownerclan-com;supercat-co-kr;gotomall-kr
+mens-fashion,29,비욘드클로젯 티셔츠,Beyond Closet T-Shirt,비욘드클로젯,60,24000,60,200,57991,beyond closet;graphic tee;korean fashion,0,dometopia-com;domemae-com;ndm-kr
+mens-fashion,30,프로젝트 프로덕트 선글라스,Project Produkt Sunglasses,프로젝트 프로덕트,250,100000,60,150,57991,project produkt;korean eyewear;designer sunglasses,0,domeggook-com;ownerclan-com;sellmoa-com
+fishing-gear,1,바낙스 카이저 낚싯대,Banax Kaigen Fishing Rod,바낙스,75,35000,53,350,17992,korean fishing rod;banax;fishing gear,0,fishingdomae-com;ownerclan-com;domeggook-com
+fishing-gear,2,NS Black Hole 몬스터 낚싯대,NS Black Hole Monster Fishing Rod,NS Black Hole,95,45000,52,400,17992,ns black hole;korean fishing;spinning rod,0,fishingdomae-com;dometopia-com;domeggook-com
+fishing-gear,3,JS컴퍼니 빅쏘드 낚싯대,JS Company Bixod Fishing Rod,JS컴퍼니,88,40000,54,380,17992,js company;korean fishing tackle;bass rod,0,fishingdomae-com;domemae-com;ownerclan-com
+fishing-gear,4,HDF해동조구사 낚시릴,HDF Haedong Fishing Reel,HDF해동조구사,60,28000,53,250,17993,korean fishing reel;hdf fishing;spinning reel,0,fishingdomae-com;domeggook-com;dometopia-com
+fishing-gear,5,용성 낚시줄,Yongsung Fishing Line,용성,25,10000,60,80,17994,korean fishing line;yongsung;braided line,0,fishingdomae-com;ownerclan-com;domeggook-com
+fishing-gear,6,은성실스타 낚시바늘,Eunseong Silstar Fishing Hooks,은성실스타,15,6000,60,50,17995,korean fishing hooks;silstar;fishing tackle,0,fishingdomae-com;domemae-com;dometopia-com
+fishing-gear,7,아피스 낚시찌,Apis Fishing Floats,아피스,20,8000,60,40,17996,korean fishing floats;apis;fishing accessories,0,fishingdomae-com;domeggook-com;ownerclan-com
+fishing-gear,8,천류 낚시루어,Cheonryu Fishing Lures,천류,18,7000,61,60,17997,korean fishing lures;cheonryu;bass lures,0,fishingdomae-com;dometopia-com;domemae-com
+fishing-gear,9,기간이즘 낚시가방,Gigantism Fishing Bag,기간이즘,45,20000,56,450,17998,korean fishing bag;gigantism;tackle bag,0,fishingdomae-com;ownerclan-com;domeggook-com
+fishing-gear,10,머모피 낚시의류,Momopi Fishing Apparel,머모피,55,25000,55,300,17999,korean fishing apparel;momopi;fishing jacket,0,fishingdomae-com;dometopia-com;sellmoa-com
+fishing-gear,11,도요피싱 낚시태클박스,Doyo Fishing Tackle Box,도요피싱,35,15000,57,400,17998,korean tackle box;doyo fishing;fishing storage,0,fishingdomae-com;domeggook-com;ownerclan-com
+fishing-gear,12,슈어캐치 낚시집게,Surecatch Fishing Pliers,슈어캐치,22,9000,59,150,17999,korean fishing tool;surecatch;fishing pliers,0,fishingdomae-com;domemae-com;dometopia-com
+fishing-gear,13,아미고 낚시랜딩넷,Amigo Fishing Landing Net,아미고,40,18000,55,300,17999,korean landing net;amigo fishing;fishing accessories,0,fishingdomae-com;domeggook-com;ownerclan-com
+fishing-gear,14,금호조침 낚시추,Kumho Fishing Weights,금호조침,12,5000,58,100,17995,korean fishing weights;kumho fishing;sinkers,0,fishingdomae-com;dometopia-com;domemae-com
+fishing-gear,15,유정낚시 낚시의자,Yujeong Fishing Chair,유정낚시,65,30000,54,500,17999,korean fishing chair;yujeong fishing;camping chair,0,fishingdomae-com;ownerclan-com;domeggook-com
+fishing-gear,16,바낙스 낚시모자,Banax Fishing Hat,바낙스,28,12000,57,100,17999,korean fishing hat;banax apparel;sun hat,0,fishingdomae-com;domeggook-com;sellmoa-com
+fishing-gear,17,NS Black Hole 낚시장갑,NS Black Hole Fishing Gloves,NS Black Hole,30,13000,57,80,17999,korean fishing gloves;ns black hole;protective gear,0,fishingdomae-com;dometopia-com;ownerclan-com
+fishing-gear,18,JS컴퍼니 낚시조끼,JS Company Fishing Vest,JS컴퍼니,70,32000,54,400,17999,korean fishing vest;js company;fishing apparel,0,fishingdomae-com;domemae-com;domeggook-com
+fishing-gear,19,HDF해동조구사 낚시쿨러,HDF Haedong Fishing Cooler,HDF해동조구사,80,38000,53,500,17999,korean fishing cooler;hdf fishing;portable cooler,0,fishingdomae-com;domeggook-com;ownerclan-com
+fishing-gear,20,용성 낚시찌 세트,Yongsung Fishing Float Set,용성,32,14000,56,120,17996,korean fishing floats;yongsung;float set,0,fishingdomae-com;dometopia-com;sellmoa-com
+fishing-gear,21,은성실스타 낚시릴 오일,Eunseong Silstar Fishing Reel Oil,은성실스타,10,4000,60,30,17999,korean reel oil;silstar maintenance;fishing lubricant,0,fishingdomae-com;domeggook-com;ownerclan-com
+fishing-gear,22,아피스 낚시줄 커터,Apis Fishing Line Cutter,아피스,15,6000,60,50,17999,korean line cutter;apis fishing tool;fishing accessories,0,fishingdomae-com;domemae-com;dometopia-com
+fishing-gear,23,천류 낚시바늘 세트,Cheonryu Fishing Hook Set,천류,18,7000,61,70,17995,korean fishing hooks;cheonryu;hook assortment,0,fishingdomae-com;domeggook-com;ownerclan-com
+fishing-gear,24,기간이즘 낚시용 칼,Gigantism Fishing Knife,기간이즘,25,10000,60,150,17999,korean fishing knife;gigantism tool;fillet knife,0,fishingdomae-com;dometopia-com;sellmoa-com
+fishing-gear,25,머모피 낚시용 헤드램프,Momopi Fishing Headlamp,머모피,30,13000,57,100,17999,korean headlamp;momopi light;fishing light,0,fishingdomae-com;domeggook-com;ownerclan-com
+fishing-gear,26,도요피싱 낚시용 선글라스,Doyo Fishing Sunglasses,도요피싱,38,17000,55,70,17999,korean fishing sunglasses;doyo fishing;polarized glasses,0,fishingdomae-com;domemae-com;dometopia-com
+fishing-gear,27,슈어캐치 낚시용 장화,Surecatch Fishing Waders,슈어캐치,70,32000,54,500,17999,korean fishing waders;surecatch;waterproof boots,0,fishingdomae-com;domeggook-com;ownerclan-com
+fishing-gear,28,아미고 낚시용 보트,Amigo Fishing Boat,아미고,150,60000,60,500,17999,korean fishing boat;amigo;inflatable boat,0,fishingdomae-com;dometopia-com;sellmoa-com
+fishing-gear,29,금호조침 낚시용 미끼,Kumho Fishing Bait,금호조침,10,4000,60,50,17997,korean fishing bait;kumho;artificial bait,0,fishingdomae-com;domeggook-com;ownerclan-com
+fishing-gear,30,유정낚시 낚시용 텐트,Yujeong Fishing Tent,유정낚시,90,40000,56,500,17999,korean fishing tent;yujeong;shelter,0,fishingdomae-com;domemae-com;dometopia-com
+k-beauty-haircare,1,닥터포헤어 폴리젠 샴푸,Dr.FORHAIR Folligen Shampoo,닥터포헤어,28,12000,57,400,18347,korean shampoo;dr forhair;hair loss,4,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,2,쿤달 네이처 샴푸,KUNDAL Nature Shampoo,쿤달,22,9000,59,500,18347,kundal shampoo;korean haircare;natural shampoo,0,beautyn-co-kr;dometopia-com;domeggook-com
+k-beauty-haircare,3,미쟝센 퍼펙트 세럼,Mise en scène Perfect Serum,미쟝센,15,6000,60,120,18348,mise en scene;hair serum;korean hair oil,0,beautyn-co-kr;domemae-com;ownerclan-com
+k-beauty-haircare,4,려 자양윤모 샴푸,Ryo Jayangyunmo Shampoo,려,25,11000,56,450,18347,ryo shampoo;korean herbal shampoo;anti hair loss,0,beautyn-co-kr;domeggook-com;dometopia-com
+k-beauty-haircare,5,아모스프로페셔널 리페어포스 트리트먼트,AMOS Professional Repairforce Treatment,아모스프로페셔널,35,16000,54,300,18349,amos professional;hair treatment;korean salon,0,beautyn-co-kr;ownerclan-com;domeggook-com
+k-beauty-haircare,6,케라시스 데미지 클리닉 샴푸,Kerasys Damage Clinic Shampoo,케라시스,18,7500,58,400,18347,kerasys shampoo;korean hair repair;damage care,0,beautyn-co-kr;domemae-com;dometopia-com
+k-beauty-haircare,7,어노브 딥 데미지 트리트먼트,UNOVE Deep Damage Treatment,어노브,20,8500,58,200,18349,unove treatment;korean hair mask;deep conditioning,0,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,8,TS샴푸 TS탈모샴푸,TS Shampoo TS Hair Loss Shampoo,TS샴푸,30,13000,57,500,18347,ts shampoo;korean hair loss;anti hair fall,0,beautyn-co-kr;dometopia-com;domemae-com
+k-beauty-haircare,9,아윤채 프로페셔널 헤어 오일,AYUNCHE Professional Hair Oil,아윤채,40,18000,55,100,18348,ayunche hair oil;korean professional hair;shine serum,0,beautyn-co-kr;ownerclan-com;domeggook-com
+k-beauty-haircare,10,모레모 헤어 트리트먼트 미라클 2X,MOREMO Hair Treatment Miracle 2X,모레모,25,11000,56,200,18349,moremo treatment;korean hair mask;miracle hair,0,beautyn-co-kr;dometopia-com;sellmoa-com
+k-beauty-haircare,11,엘라스틴 퍼퓸 샴푸,Elastine Perfume Shampoo,엘라스틴,16,6500,59,400,18347,elastine shampoo;korean perfume shampoo;fragrant hair,0,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,12,달리프 베러 루트 샴푸,Daleeph Better Root Shampoo,달리프,27,11500,57,450,18347,daleeph shampoo;korean scalp care;root strengthening,0,beautyn-co-kr;domemae-com;dometopia-com
+k-beauty-haircare,13,그로우어스 데미지 테라피 샴푸,Growus Damage Therapy Shampoo,그로우어스,29,12500,57,500,18347,growus shampoo;korean damage care;hair growth,0,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,14,제이숲 힐링 픽서,JSOOP Healing Fixer,제이숲,20,8500,58,150,18350,jsoop fixer;korean hair spray;styling mist,0,beautyn-co-kr;dometopia-com;sellmoa-com
+k-beauty-haircare,15,헤드스파7 트리트먼트,HEADSPA 7 Treatment,헤드스파7,32,14000,56,250,18349,headspa7;korean scalp treatment;hair mask,0,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,16,닥터포헤어 씨솔트 스케일러,Dr.FORHAIR Sea Salt Scaler,닥터포헤어,26,11000,57,200,18351,korean scalp scaler;dr forhair;sea salt scrub,4,beautyn-co-kr;dometopia-com;domemae-com
+k-beauty-haircare,17,쿤달 헤어 트리트먼트,KUNDAL Hair Treatment,쿤달,19,8000,58,250,18349,kundal treatment;korean hair mask;protein treatment,7,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,18,미쟝센 헤어 미스트,Mise en scène Hair Mist,미쟝센,12,5000,58,100,18350,mise en scene;korean hair mist;fragrance mist,0,beautyn-co-kr;domemae-com;dometopia-com
+k-beauty-haircare,19,려 헤어 컨디셔너,Ryo Hair Conditioner,려,20,8500,58,400,18347,ryo conditioner;korean herbal;hair rinse,0,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,20,아모스프로페셔널 헤어 에센스,AMOS Professional Hair Essence,아모스프로페셔널,38,17000,55,120,18348,amos professional;korean hair essence;leave in treatment,0,beautyn-co-kr;dometopia-com;sellmoa-com
+k-beauty-haircare,21,케라시스 헤어팩,Kerasys Hair Pack,케라시스,17,7000,59,250,18349,kerasys hair pack;korean hair mask;deep repair,0,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,22,어노브 실크 오일 에센스,UNOVE Silk Oil Essence,어노브,23,9500,59,80,18348,unove hair oil;korean silk essence;shine serum,-6,beautyn-co-kr;domemae-com;dometopia-com
+k-beauty-haircare,23,TS샴푸 TS트리트먼트,TS Shampoo TS Treatment,TS샴푸,28,12000,57,300,18349,ts treatment;korean hair mask;hair loss care,0,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,24,아윤채 프로페셔널 헤어 스프레이,AYUNCHE Professional Hair Spray,아윤채,30,13000,57,200,18350,ayunche hair spray;korean professional styling;strong hold,0,beautyn-co-kr;dometopia-com;sellmoa-com
+k-beauty-haircare,25,모레모 워터 트리트먼트 미라클 10,MOREMO Water Treatment Miracle 10,모레모,26,11000,57,200,18349,moremo water treatment;korean hair liquid;10 second treatment,-15,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,26,엘라스틴 퍼퓸 컨디셔너,Elastine Perfume Conditioner,엘라스틴,16,6500,59,400,18347,elastine conditioner;korean perfume;fragrant hair,0,beautyn-co-kr;domemae-com;dometopia-com
+k-beauty-haircare,27,달리프 베러 루트 토닉,Daleeph Better Root Tonic,달리프,25,10500,58,150,18351,daleeph tonic;korean scalp tonic;hair growth,0,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,28,그로우어스 씨워터 샴푸,Growus Seawater Shampoo,그로우어스,29,12500,57,500,18347,growus shampoo;korean scalp care;seawater shampoo,0,beautyn-co-kr;dometopia-com;sellmoa-com
+k-beauty-haircare,29,제이숲 퍼퓸 헤어팩,JSOOP Perfume Hair Pack,제이숲,22,9000,59,200,18349,jsoop hair pack;korean perfume hair;fragrant mask,0,beautyn-co-kr;domeggook-com;ownerclan-com
+k-beauty-haircare,30,헤드스파7 헤어 앰플,HEADSPA 7 Hair Ampoule,헤드스파7,35,15000,57,100,18348,headspa7 ampoule;korean hair treatment;intensive care,0,beautyn-co-kr;domemae-com;dometopia-com
+home-decor,1,한샘 모던 거실장,Hanssem Modern Living Room Cabinet,한샘,120,50000,58,500,20448,korean furniture;hanssem;modern decor,0,hanssem-com;domeggook-com;ownerclan-com
+home-decor,2,모던하우스 디퓨저,Modern House Diffuser,모던하우스,25,10000,60,200,20449,korean diffuser;modern house;home fragrance,0,domeggook-com;dometopia-com;sellmoa-com
+home-decor,3,자주 (JAJU) 수납함,JAJU Storage Box,자주 (JAJU),30,13000,57,300,20450,korean storage;jaju;home organization,0,domeggook-com;domemae-com;ownerclan-com
+home-decor,4,일룸 모션베드,Illoom Motion Bed,일룸,150,60000,60,500,20448,korean bed;iloom;smart furniture,0,domeggook-com;ownerclan-com;dometopia-com
+home-decor,5,까사미아 소파,Casamia Sofa,까사미아,140,55000,61,500,20448,korean sofa;casamia;living room furniture,0,casamia-co-kr;domeggook-com;ownerclan-com
+home-decor,6,리바트 식탁,Livart Dining Table,리바트,130,52000,60,500,20448,korean dining table;livart;kitchen furniture,0,domeggook-com;domemae-com;dometopia-com
+home-decor,7,데스커 책상,Desker Desk,데스커,110,45000,59,500,20448,korean desk;desker;office furniture,0,domeggook-com;ownerclan-com;sellmoa-com
+home-decor,8,에이스침대 매트리스,Ace Bed Mattress,에이스침대,150,60000,60,500,20448,korean mattress;ace bed;bedroom furniture,0,domeggook-com;dometopia-com;domemae-com
+home-decor,9,시몬스 침대 프레임,Simmons Bed Frame,시몬스,145,58000,60,500,20448,korean bed frame;simmons;bedroom decor,0,domeggook-com;ownerclan-com;supercat-co-kr
+home-decor,10,마켓비 스탠드 조명,Market B Floor Lamp,마켓비,60,28000,53,400,20451,korean lamp;market b;floor lamp,0,domeggook-com;dometopia-com;sellmoa-com
+home-decor,11,두닷 책장,Dodot Bookshelf,두닷,90,40000,56,500,20448,korean bookshelf;dodot;storage furniture,0,domeggook-com;ownerclan-com;domemae-com
+home-decor,12,코코도르 디퓨저,Cocodor Diffuser,코코도르,20,8500,58,200,20449,korean diffuser;cocodor;reed diffuser,0,domeggook-com;dometopia-com;sellmoa-com
+home-decor,13,텐바이텐 벽시계,10x10 Wall Clock,텐바이텐,35,15000,57,300,20452,korean wall clock;10x10;home accessories,0,domeggook-com;ownerclan-com;domemae-com
+home-decor,14,버터 쿠션 커버,Butter Cushion Cover,버터,18,7500,58,150,20453,korean cushion;butter decor;throw pillow,0,domeggook-com;dometopia-com;sellmoa-com
+home-decor,15,쁘리엘르 암막 커튼,Prielle Blackout Curtains,쁘리엘르,50,22000,56,400,20454,korean curtains;prielle;blackout drapes,0,domeggook-com;ownerclan-com;domemae-com
+home-decor,16,한샘 주방 수납장,Hanssem Kitchen Storage Cabinet,한샘,115,48000,58,500,20448,korean kitchen;hanssem;storage solutions,4,hanssem-com;domeggook-com;ownerclan-com
+home-decor,17,모던하우스 인테리어 액자,Modern House Decorative Frame,모던하우스,28,12000,57,250,20455,korean picture frame;modern house;wall art,0,domeggook-com;dometopia-com;sellmoa-com
+home-decor,18,자주 (JAJU) 욕실 용품 세트,JAJU Bathroom Accessory Set,자주 (JAJU),40,18000,55,350,20456,korean bathroom;jaju;accessory set,0,domeggook-com;domemae-com;ownerclan-com
+home-decor,19,일룸 서랍장,Illoom Chest of Drawers,일룸,100,42000,58,500,20448,korean chest;iloom;bedroom storage,5,domeggook-com;ownerclan-com;dometopia-com
+home-decor,20,까사미아 침구 세트,Casamia Bedding Set,까사미아,95,40000,58,500,20457,korean bedding;casamia;duvet cover,-2,casamia-co-kr;domeggook-com;ownerclan-com
+home-decor,21,리바트 거실 테이블,Livart Living Room Table,리바트,85,36000,58,500,20448,korean coffee table;livart;living room furniture,0,domeggook-com;domemae-com;dometopia-com
+home-decor,22,데스커 의자,Desker Chair,데스커,70,30000,57,500,20448,korean office chair;desker;ergonomic chair,0,domeggook-com;ownerclan-com;sellmoa-com
+home-decor,23,에이스침대 베개,Ace Bed Pillow,에이스침대,45,20000,56,300,20457,korean pillow;ace bed;memory foam pillow,0,domeggook-com;dometopia-com;domemae-com
+home-decor,24,시몬스 토퍼,Simmons Mattress Topper,시몬스,80,35000,56,500,20457,korean mattress topper;simmons;bed comfort,0,domeggook-com;ownerclan-com;supercat-co-kr
+home-decor,25,마켓비 테이블 램프,Market B Table Lamp,마켓비,40,18000,55,300,20451,korean table lamp;market b;desk lamp,0,domeggook-com;dometopia-com;sellmoa-com
+home-decor,26,두닷 사이드 테이블,Dodot Side Table,두닷,55,24000,56,400,20448,korean side table;dodot;end table,0,domeggook-com;ownerclan-com;domemae-com
+home-decor,27,코코도르 차량용 디퓨저,Cocodor Car Diffuser,코코도르,15,6000,60,50,20449,korean car diffuser;cocodor;car air freshener,0,domeggook-com;dometopia-com;sellmoa-com
+home-decor,28,텐바이텐 다이어리,10x10 Diary,텐바이텐,20,8000,60,150,20458,korean diary;10x10;planner,0,domeggook-com;ownerclan-com;domemae-com
+home-decor,29,버터 주방 장갑,Butter Kitchen Gloves,버터,10,4000,60,80,20459,korean kitchen gloves;butter home;cooking gloves,0,domeggook-com;dometopia-com;sellmoa-com
+home-decor,30,쁘리엘르 블라인드,Prielle Window Blinds,쁘리엘르,65,28000,57,500,20454,korean blinds;prielle;window coverings,0,domeggook-com;ownerclan-com;domemae-com
+modern-hanbok,1,리슬 생활 한복 원피스,Leesle Modern Hanbok Dress,리슬,80,35000,56,300,63861,modern hanbok;leesle;korean dress,0,ownerclan-com;domeggook-com;gotomall-kr
+modern-hanbok,2,단하주단 모던 한복 저고리,Danha Judan Modern Hanbok Jeogori,단하주단,75,32000,57,250,63861,hanbok jeogori;danha judan;korean top,0,dometopia-com;domeggook-com;ndm-kr
+modern-hanbok,3,차이킴 모던 한복 치마,Tchaikim Modern Hanbok Skirt,차이킴,90,40000,56,350,63861,hanbok skirt;tchaikim;korean fashion,0,domemae-com;ownerclan-com;domeggook-com
+modern-hanbok,4,하플리 생활 한복 블라우스,Happly Modern Hanbok Blouse,하플리,65,28000,57,200,63861,hanbok blouse;happly;korean style top,0,sellmoa-com;domeggook-com;dometopia-com
+modern-hanbok,5,꼬레아노 모던 한복 자켓,Coreano Modern Hanbok Jacket,꼬레아노,100,45000,55,400,63861,hanbok jacket;coreano;korean outerwear,0,supercat-co-kr;ownerclan-com;domeggook-com
+modern-hanbok,6,서리나래 모던 한복 바지,Seorinarae Modern Hanbok Pants,서리나래,70,30000,57,300,63861,hanbok pants;seorinarae;korean trousers,2,gotomall-kr;domeggook-com;domemae-com
+modern-hanbok,7,기로에 모던 한복 코트,Giroe Modern Hanbok Coat,기로에,120,50000,58,500,63861,hanbok coat;giroe;korean long coat,0,ndm-kr;ownerclan-com;dometopia-com
+modern-hanbok,8,한복린 모던 한복 두루마기,Hanbok Lynn Modern Hanbok Durumagi,한복린,130,55000,58,500,63861,hanbok durumagi;hanbok lynn;korean traditional coat,0,domemae-com;domeggook-com;sellmoa-com
+modern-hanbok,9,사임당by이혜미 모던 한복 원피스,Saimdang by Lee Hyemi Modern Hanbok Dress,사임당by이혜미,95,42000,56,350,63861,saimdang hanbok;korean dress;designer hanbok,0,ownerclan-com;dometopia-com;supercat-co-kr
+modern-hanbok,10,이노주단 모던 한복 철릭 원피스,Inno Judan Modern Hanbok Cheollik Dress,이노주단,110,48000,56,400,63861,cheollik dress;inno judan;korean modern dress,0,domeggook-com;gotomall-kr;ndm-kr
+modern-hanbok,11,오늘하루한복 모던 한복 셔츠,Oneul Haru Hanbok Modern Hanbok Shirt,오늘하루한복,60,25000,58,200,63861,hanbok shirt;oneul haru;korean casual top,0,ownerclan-com;domemae-com;sellmoa-com
+modern-hanbok,12,다래원 모던 한복 조끼,Daraewon Modern Hanbok Vest,다래원,55,23000,58,180,63861,hanbok vest;daraewon;korean waistcoat,0,dometopia-com;domeggook-com;supercat-co-kr
+modern-hanbok,13,혜온 모던 한복 스커트,Hyeon Modern Hanbok Skirt,혜온,70,30000,57,280,63861,hanbok skirt;hyeon;korean fashion skirt,0,ownerclan-com;gotomall-kr;domemae-com
+modern-hanbok,14,아혼 모던 한복 블라우스,Ahon Modern Hanbok Blouse,아혼,68,29000,57,220,63861,hanbok blouse;ahon;korean top,0,ndm-kr;domeggook-com;sellmoa-com
+modern-hanbok,15,데일리한 모던 한복 세트,Daily Han Modern Hanbok Set,데일리한,120,50000,58,450,63861,hanbok set;daily han;korean outfit,0,dometopia-com;ownerclan-com;domeggook-com
+modern-hanbok,16,리슬 모던 한복 저고리,Leesle Modern Hanbok Jeogori,리슬,78,34000,56,280,63861,modern hanbok top;leesle;korean jacket,0,ownerclan-com;domeggook-com;gotomall-kr
+modern-hanbok,17,단하주단 모던 한복 원피스,Danha Judan Modern Hanbok Dress,단하주단,85,38000,55,320,63861,hanbok dress;danha judan;korean fashion,0,dometopia-com;domeggook-com;ndm-kr
+modern-hanbok,18,차이킴 모던 한복 바지,Tchaikim Modern Hanbok Pants,차이킴,88,39000,56,330,63861,hanbok pants;tchaikim;korean trousers,0,domemae-com;ownerclan-com;domeggook-com
+modern-hanbok,19,하플리 모던 한복 스커트,Happly Modern Hanbok Skirt,하플리,62,27000,56,250,63861,hanbok skirt;happly;korean midi skirt,0,sellmoa-com;domeggook-com;dometopia-com
+modern-hanbok,20,꼬레아노 모던 한복 원피스,Coreano Modern Hanbok Dress,꼬레아노,105,47000,55,380,63861,hanbok dress;coreano;korean fashion,0,supercat-co-kr;ownerclan-com;domeggook-com
+modern-hanbok,21,서리나래 모던 한복 저고리,Seorinarae Modern Hanbok Jeogori,서리나래,72,31000,57,260,63861,hanbok top;seorinarae;korean jacket,0,gotomall-kr;domeggook-com;domemae-com
+modern-hanbok,22,기로에 모던 한복 원피스,Giroe Modern Hanbok Dress,기로에,118,49000,58,420,63861,hanbok dress;giroe;korean long dress,0,ndm-kr;ownerclan-com;dometopia-com
+modern-hanbok,23,한복린 모던 한복 치마,Hanbok Lynn Modern Hanbok Skirt,한복린,92,41000,55,360,63861,hanbok skirt;hanbok lynn;korean traditional skirt,0,domemae-com;domeggook-com;sellmoa-com
+modern-hanbok,24,사임당by이혜미 모던 한복 저고리,Saimdang by Lee Hyemi Modern Hanbok Jeogori,사임당by이혜미,80,35000,56,290,63861,saimdang hanbok;korean top;designer hanbok,0,ownerclan-com;dometopia-com;supercat-co-kr
+modern-hanbok,25,이노주단 모던 한복 치마,Inno Judan Modern Hanbok Skirt,이노주단,98,43000,56,370,63861,hanbok skirt;inno judan;korean modern skirt,0,domeggook-com;gotomall-kr;ndm-kr
+modern-hanbok,26,오늘하루한복 모던 한복 원피스,Oneul Haru Hanbok Modern Hanbok Dress,오늘하루한복,85,37000,56,310,63861,hanbok dress;oneul haru;korean casual dress,0,ownerclan-com;domemae-com;sellmoa-com
+modern-hanbok,27,다래원 모던 한복 저고리,Daraewon Modern Hanbok Jeogori,다래원,60,26000,57,210,63861,hanbok top;daraewon;korean jacket,0,dometopia-com;domeggook-com;supercat-co-kr
+modern-hanbok,28,혜온 모던 한복 저고리,Hyeon Modern Hanbok Jeogori,혜온,68,29000,57,240,63861,hanbok top;hyeon;korean fashion top,0,ownerclan-com;gotomall-kr;domemae-com
+modern-hanbok,29,아혼 모던 한복 치마,Ahon Modern Hanbok Skirt,아혼,65,28000,57,260,63861,hanbok skirt;ahon;korean midi skirt,0,ndm-kr;domeggook-com;sellmoa-com
+modern-hanbok,30,데일리한 모던 한복 저고리,Daily Han Modern Hanbok Jeogori,데일리한,75,32000,57,270,63861,hanbok top;daily han;korean jacket,0,dometopia-com;ownerclan-com;domeggook-com
+traditional-craft,1,광주요 백자 달항아리,Kwangjuyo White Porcelain Moon Jar,광주요,120,50000,58,500,11802,korean pottery;kwangjuyo;moon jar,0,koreacraft-or-kr;domeggook-com;ownerclan-com
+traditional-craft,2,국립박물관문화재단 자개 명함 케이스,National Museum of Korea Mother-of-Pearl Business Card Case,국립박물관문화재단,45,20000,56,100,11803,korean mother of pearl;national museum;crafts,0,koreacraft-or-kr;dometopia-com;sellmoa-com
+traditional-craft,3,이도 (yido) 도자기 컵,Yido Pottery Cup,이도 (yido),35,15000,57,250,11802,korean ceramics;yido pottery;handmade cup,0,koreacraft-or-kr;domemae-com;ownerclan-com
+traditional-craft,4,놋담 유기 수저 세트,Notdam Yugi Spoon & Chopstick Set,놋담,60,28000,53,300,11804,korean brassware;notdam yugi;cutlery set,-1,koreacraft-or-kr;domeggook-com;dometopia-com
+traditional-craft,5,한국문화재재단 전통 부채,Korea Cultural Heritage Foundation Traditional Fan,한국문화재재단,25,10000,60,80,11805,korean fan;cultural heritage;hand fan,0,koreacraft-or-kr;ownerclan-com;domeggook-com
+traditional-craft,6,안성마춤유기공방 유기 그릇,Anseong Matchum Yugi Bowl,안성마춤유기공방,70,32000,54,400,11804,korean yugi bowl;anseong yugi;brass bowl,0,koreacraft-or-kr;domemae-com;dometopia-com
+traditional-craft,7,한국공예디자인문화진흥원 (KCDF) 한지 공예품,KCDF Hanji Craft Art,한국공예디자인문화진흥원 (KCDF),50,22000,56,200,11806,korean hanji;kcdf;paper craft,0,koreacraft-or-kr;domeggook-com;ownerclan-com
+traditional-craft,8,서울번드 백자 화병,Seoul Bund White Porcelain Vase,서울번드,80,35000,56,450,11802,korean vase;seoul bund;porcelain decor,0,koreacraft-or-kr;dometopia-com;sellmoa-com
+traditional-craft,9,채율 전통 문양 보석함,Chaeyul Traditional Pattern Jewelry Box,채율,65,28000,57,300,11803,korean jewelry box;chaeyul;traditional design,0,koreacraft-or-kr;ownerclan-com;domeggook-com
+traditional-craft,10,조선놋방 유기 찻잔 세트,Joseon Notbang Yugi Tea Cup Set,조선놋방,90,40000,56,400,11804,korean brassware;joseon notbang;tea set,0,koreacraft-or-kr;domemae-com;dometopia-com
+traditional-craft,11,챕터원 도자기 접시,Chapter One Ceramic Plate,챕터원,40,18000,55,300,11802,korean ceramic plate;chapter one;handmade dish,0,koreacraft-or-kr;domeggook-com;ownerclan-com
+traditional-craft,12,TWL (Things We Love) 한지 노트,TWL Hanji Notebook,TWL,20,8500,58,150,11806,korean hanji paper;twl;notebook,0,koreacraft-or-kr;dometopia-com;sellmoa-com
+traditional-craft,13,취 프로젝트 전통 매듭 팔찌,Chwi Project Traditional Knot Bracelet,취 프로젝트,28,12000,57,50,11807,korean knot art;chwi project;bracelet,0,koreacraft-or-kr;ownerclan-com;domeggook-com
+traditional-craft,14,진선유 전통 문양 스카프,Jinsunyu Traditional Pattern Scarf,진선유,38,17000,55,100,11808,korean scarf;jinsunyu;traditional pattern,0,koreacraft-or-kr;domemae-com;dometopia-com
+traditional-craft,15,무자기 전통 자수 파우치,Mujaki Traditional Embroidery Pouch,무자기,30,13000,57,80,11803,korean embroidery;mujaki;pouch bag,0,koreacraft-or-kr;domeggook-com;ownerclan-com
+traditional-craft,16,광주요 청자 다기 세트,Kwangjuyo Celadon Tea Set,광주요,150,60000,60,500,11802,korean celadon;kwangjuyo;tea ceremony set,0,koreacraft-or-kr;domeggook-com;ownerclan-com
+traditional-craft,17,국립박물관문화재단 전통 문양 컵받침,National Museum of Korea Traditional Pattern Coaster,국립박물관문화재단,18,7500,58,60,11803,korean coaster;national museum;traditional pattern,0,koreacraft-or-kr;dometopia-com;sellmoa-com
+traditional-craft,18,이도 (yido) 도자기 화병,Yido Pottery Vase,이도 (yido),55,24000,56,400,11802,korean ceramic vase;yido pottery;flower vase,0,koreacraft-or-kr;domemae-com;ownerclan-com
+traditional-craft,19,놋담 유기 막걸리잔,Notdam Yugi Makgeolli Cup,놋담,40,18000,55,200,11804,korean brassware;notdam yugi;makgeolli cup,0,koreacraft-or-kr;domeggook-com;dometopia-com
+traditional-craft,20,한국문화재재단 전통 문양 책갈피,Korea Cultural Heritage Foundation Traditional Bookmark,한국문화재재단,15,6000,60,30,11803,korean bookmark;cultural heritage;traditional gift,0,koreacraft-or-kr;ownerclan-com;domeggook-com
+traditional-craft,21,안성마춤유기공방 유기 젓가락,Anseong Matchum Yugi Chopsticks,안성마춤유기공방,30,13000,57,150,11804,korean yugi chopsticks;anseong yugi;brass chopsticks,0,koreacraft-or-kr;domemae-com;dometopia-com
+traditional-craft,22,한국공예디자인문화진흥원 (KCDF) 전통 문양 머그컵,KCDF Traditional Pattern Mug Cup,한국공예디자인문화진흥원 (KCDF),22,9000,59,250,11802,korean mug;kcdf;traditional design,0,koreacraft-or-kr;domeggook-com;ownerclan-com
+traditional-craft,23,서울번드 전통 문양 쟁반,Seoul Bund Traditional Pattern Tray,서울번드,50,22000,56,350,11803,korean tray;seoul bund;serving tray,0,koreacraft-or-kr;dometopia-com;sellmoa-com
+traditional-craft,24,채율 전통 문양 거울,Chaeyul Traditional Pattern Mirror,채율,35,15000,57,180,11803,korean mirror;chaeyul;hand mirror,0,koreacraft-or-kr;ownerclan-com;domeggook-com
+traditional-craft,25,조선놋방 유기 숟가락,Joseon Notbang Yugi Spoon,조선놋방,25,10000,60,120,11804,korean brassware;joseon notbang;yugi spoon,0,koreacraft-or-kr;domemae-com;dometopia-com
+traditional-craft,26,챕터원 도자기 컵받침,Chapter One Ceramic Coaster,챕터원,15,6000,60,70,11802,korean ceramic coaster;chapter one;handmade coaster,0,koreacraft-or-kr;domeggook-com;ownerclan-com
+traditional-craft,27,TWL (Things We Love) 한지 엽서,TWL Hanji Postcard,TWL,10,4000,60,30,11806,korean hanji postcard;twl;traditional paper,0,koreacraft-or-kr;dometopia-com;sellmoa-com
+traditional-craft,28,취 프로젝트 전통 매듭 키링,Chwi Project Traditional Knot Keychain,취 프로젝트,20,8500,58,40,11807,korean knot art;chwi project;keychain,0,koreacraft-or-kr;ownerclan-com;domeggook-com
+traditional-craft,29,진선유 전통 문양 손수건,Jinsunyu Traditional Pattern Handkerchief,진선유,18,7500,58,50,11808,korean handkerchief;jinsunyu;traditional textile,0,koreacraft-or-kr;domemae-com;dometopia-com
+traditional-craft,30,무자기 전통 자수 브로치,Mujaki Traditional Embroidery Brooch,무자기,25,10000,60,30,11803,korean embroidery;mujaki;brooch pin,0,koreacraft-or-kr;domeggook-com;ownerclan-com
